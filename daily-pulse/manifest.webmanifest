@@ -1,0 +1,16 @@
+{
+  "name": "Daily Pulse",
+  "short_name": "Pulse",
+  "description": "The top 10 stories of the day in the topics you care about, summarised in seconds.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0a0e1a",
+  "theme_color": "#0f172a",
+  "categories": ["news"],
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

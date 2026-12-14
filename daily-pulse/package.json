@@ -1,0 +1,13 @@
+{
+  "name": "daily-pulse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Top 10 news stories per topic, every day — a static PWA fed by free RSS feeds.",
+  "scripts": {
+    "fetch": "node scripts/fetch-news.js",
+    "serve": "npx --yes serve -l 8080 ."
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
