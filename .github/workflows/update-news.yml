@@ -29,7 +29,10 @@ jobs:
       run:
         working-directory: daily-pulse
     steps:
+      # Always start from the newest main (re-runs would otherwise check out the old commit).
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-node@v4
         with:
@@ -47,8 +50,13 @@ jobs:
             echo "No changes"
           else
             git commit -m "news: update $(date -u +'%Y-%m-%d %H:%M') UTC [skip ci]"
-            git pull --rebase --autostash
-            git push
+            # Data files are regenerated every run, so on conflict our fresh copy wins (-X theirs = the commit being replayed).
+            for attempt in 1 2 3; do
+              git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+              git rebase --abort 2>/dev/null || true
+              sleep 5
+            done
+            exit 1
           fi
 
       - uses: actions/configure-pages@v5
