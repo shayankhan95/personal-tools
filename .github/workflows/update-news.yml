@@ -1,12 +1,17 @@
 name: Update news & deploy
 
+# The site lives in the daily-pulse/ subfolder of this repo.
 on:
   schedule:
     - cron: '17 */3 * * *'   # every 3 hours
   workflow_dispatch:
   push:
     branches: [main]
-    paths-ignore: ['data/**', 'README.md']
+    paths:
+      - 'daily-pulse/**'
+      - '.github/workflows/update-news.yml'
+      - '!daily-pulse/data/**'
+      - '!daily-pulse/README.md'
 
 permissions:
   contents: write
@@ -20,6 +25,9 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: daily-pulse
     steps:
       - uses: actions/checkout@v4
 
@@ -47,7 +55,7 @@ jobs:
 
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: daily-pulse
 
   deploy:
     needs: update

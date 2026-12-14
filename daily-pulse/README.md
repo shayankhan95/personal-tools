@@ -27,18 +27,12 @@ GitHub Actions (every 3h) ──► scripts/fetch-news.js
 
 ## Deploy (about 5 minutes)
 
-1. Create a new GitHub repository and push this folder to its `main` branch:
-   ```bash
-   cd daily-pulse
-   git init -b main
-   git add .
-   git commit -m "Daily Pulse"
-   git remote add origin https://github.com/<you>/daily-pulse.git
-   git push -u origin main
-   ```
+The site lives in the `daily-pulse/` folder of the repo. The workflow is at the repo root in `.github/workflows/update-news.yml`, because GitHub only reads workflows from there.
+
+1. Push the repo to GitHub (`main` branch).
 2. In the repo, open **Settings → Pages** and set **Source** to **GitHub Actions**.
 3. Open the **Actions** tab and run **Update news & deploy** (it also runs on every push and every 3 hours).
-4. Visit `https://<you>.github.io/daily-pulse/` on desktop or phone. On a phone, choose **Add to Home Screen** to install it as an app.
+4. Visit `https://<you>.github.io/<repo>/` on desktop or phone. On a phone, choose **Add to Home Screen** to install it as an app.
 
 ## Run locally
 
@@ -53,7 +47,7 @@ GitHub Actions (every 3h) ──► scripts/fetch-news.js
 
 - **Add or change topics and feeds:** edit [`scripts/sources.js`](scripts/sources.js). Each topic has an `id`, `name`, `emoji`, `color`, `description` and a list of `feeds` (`{ name, url, weight? }`). Any RSS or Atom feed works.
 - **Default topics for new visitors:** `DEFAULT_TOPICS` in [`assets/app.js`](assets/app.js).
-- **Update frequency:** the `cron` line in [`.github/workflows/update-news.yml`](.github/workflows/update-news.yml).
+- **Update frequency:** the `cron` line in [`.github/workflows/update-news.yml`](../.github/workflows/update-news.yml).
 - **Archive length:** set the `KEEP_DAYS` environment variable (default 14).
 
 If a feed goes down, it's skipped and the other feeds still fill the topic. If fewer than 30 stories come back in total, the update is aborted and the previous data stays live.
