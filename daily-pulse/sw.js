@@ -1,6 +1,7 @@
-/* Offline support: app shell is cache-first, news data is network-first. */
-const VERSION = 'pulse-v1';
-const SHELL = ['./', 'index.html', 'assets/styles.css', 'assets/app.js', 'assets/icon.svg', 'manifest.webmanifest'];
+/* Offline support: app shell is cache-first, news data is network-first, web fonts are cached on first use. */
+const VERSION = 'pulse-v2';
+const SHELL = ['./', 'index.html', 'assets/styles.css', 'assets/app.js', 'assets/icon.svg', 'assets/wordmark.png', 'manifest.webmanifest'];
+const FONT_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -16,7 +17,21 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
-  if (e.request.method !== 'GET' || url.origin !== location.origin) return;
+  if (e.request.method !== 'GET') return;
+
+  if (FONT_HOSTS.includes(url.hostname)) {
+    e.respondWith(
+      caches.match(e.request).then((cached) => cached || fetch(e.request).then((res) => {
+        if (res.ok || res.type === 'opaque') {
+          const copy = res.clone();
+          caches.open(VERSION).then((c) => c.put(e.request, copy));
+        }
+        return res;
+      }))
+    );
+    return;
+  }
+  if (url.origin !== location.origin) return;
 
   if (url.pathname.includes('/data/')) {
     // Network-first; cache by path (ignoring the cache-busting query) for offline reading.

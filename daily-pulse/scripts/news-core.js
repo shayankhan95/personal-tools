@@ -371,17 +371,129 @@
   const STOP = new Set(('a an and are as at be been but by for from has have he her his how in into is it its ' +
     'more new not of on or our over says she so than that the their them they this to up was we were what when ' +
     'which who why will with after amid about could would should can just you your now first year years day says said ' +
-    'report reports video watch live update updates latest news here gets get set').split(' '));
+    'report reports video watch live update updates latest news here gets get set ' +
+    'say told week month people time make take also one two three last next back still may like other there some ' +
+    'been being had did does all any only out off per cent percent while where because before during under between ' +
+    'against through very most much many such him these those then').split(' '));
 
-  function tokens(title) {
-    return new Set(normalizeForCompare(title).split(' ').filter((w) => w.length > 2 && !STOP.has(w)));
+  /** Light suffix stripping so "bids"/"bid" and "rigged"/"rig" compare equal. */
+  function stem(w) {
+    if (/^\d+$/.test(w) || w.length <= 4) return w;
+    if (w.endsWith('ies') && w.length > 5) return w.slice(0, -3) + 'y';
+    if (w.endsWith('ing') && w.length > 6) return undouble(w.slice(0, -3));
+    if (w.endsWith('ed') && w.length > 5) return undouble(w.slice(0, -2));
+    if (/(ss|us|is)$/.test(w)) return w;
+    if (/(ches|shes|xes|sses)$/.test(w)) return w.slice(0, -2);
+    if (w.endsWith('s')) return w.slice(0, -1);
+    return w;
   }
 
-  function similarity(a, b) {
-    if (!a.size || !b.size) return { shared: 0, score: 0 };
-    let shared = 0;
-    for (const w of a) if (b.has(w)) shared++;
-    return { shared, score: shared / Math.min(a.size, b.size) };
+  function undouble(w) {
+    return /([b-df-hj-np-tv-z])\1$/.test(w) ? w.slice(0, -1) : w;
+  }
+
+  function tokens(text) {
+    return new Set(normalizeForCompare(text).split(' ')
+      .filter((w) => w.length > 2 && !STOP.has(w))
+      .map(stem)
+      .filter((w) => !STOP.has(w)));
+  }
+
+  // Previews/live blogs and finished reports are different developments even when the teams or names match.
+  const FORWARD_LOOKING = /\b(preview|predictions?|team news|how to watch|where to (?:watch|stream)|live stream|odds|what to expect|line-?ups?|head-to-head)\b/i;
+  const SCORE = /\b\d{1,3}\s*[-–]\s*\d{1,3}\b/g;
+  const MATCHUP = /^(.*?)\s(?:v|vs\.?|versus|\d{1,3}\s*[-–]\s*\d{1,3})\s(.*)$/i;
+  const SAME_EVENT_WINDOW = 48 * HOUR;
+
+  function scoresIn(title) {
+    return (title.match(SCORE) || []).map((s) => s.replace(/\s|–/g, (c) => (c === '–' ? '-' : '')));
+  }
+
+  /** Team/competitor words around "A v B" or "A 2-1 B", so different fixtures never merge. */
+  function matchupIn(title) {
+    const m = title.match(MATCHUP);
+    if (!m) return null;
+    const left = m[1].split(/[:|,–—]/).pop();
+    const right = m[2].split(/[:|,–—]/)[0];
+    const t = tokens(left + ' ' + right);
+    return t.size ? t : null;
+  }
+
+  /** Index of how many stories in a pool use each token; rare shared words are strong evidence. */
+  function documentFrequency(pool) {
+    const df = new Map();
+    for (const s of pool) for (const w of s.words) df.set(w, (df.get(w) || 0) + 1);
+    return df;
+  }
+
+  /** Measures how strongly two stories overlap. Exported for testing and tuning. */
+  function eventEvidence(a, b, df, poolSize) {
+    const e = { blocked: '' };
+    if (a.publishedAt && b.publishedAt && Math.abs(a.publishedAt - b.publishedAt) > SAME_EVENT_WINDOW) e.blocked = 'time';
+    else if (FORWARD_LOOKING.test(a.title) !== FORWARD_LOOKING.test(b.title)) e.blocked = 'preview';
+    else {
+      const sa = scoresIn(a.title), sb = scoresIn(b.title);
+      const ma = matchupIn(a.title), mb = matchupIn(b.title);
+      if (sa.length && sb.length && !sa.some((x) => sb.includes(x))) e.blocked = 'score';
+      else if (ma && mb && ![...ma].some((w) => mb.has(w))) e.blocked = 'fixture';
+    }
+    const weight = (w) => Math.log(1 + poolSize / (df.get(w) || 1));
+    const sum = (set) => { let n = 0; for (const w of set) n += weight(w); return n; };
+    const rareLimit = Math.max(2, Math.round(poolSize * 0.03));
+
+    let titleShared = 0, titleW = 0;
+    for (const w of a.tokens) if (b.tokens.has(w)) { titleShared++; titleW += weight(w); }
+    let sharedN = 0, sharedW = 0, rare = 0;
+    for (const w of a.words) {
+      if (!b.words.has(w)) continue;
+      sharedN++;
+      sharedW += weight(w);
+      if ((df.get(w) || 0) <= rareLimit) rare++;
+    }
+    const ta = sum(a.tokens), tb = sum(b.tokens), wa = sum(a.words), wb = sum(b.words);
+    e.titleShared = titleShared;
+    e.titleCover = titleW / (Math.min(ta, tb) || 1);
+    e.sharedN = sharedN;
+    e.rare = rare;
+    e.cover = sharedW / (Math.min(wa, wb) || 1);
+    e.coverBoth = sharedW / (Math.max(wa, wb) || 1);
+    return e;
+  }
+
+  /**
+   * Decides whether two stories report the same event. Headlines alone miss rewrites
+   * ("asks to be freed" vs "seeks to overturn conviction"), so the opening paragraph is
+   * compared too, with rare words (names, places, organisations) weighted most. Stories
+   * must still share at least two headline words, which keeps separate developments
+   * about the same person or company apart.
+   */
+  function sameEvent(a, b, df, poolSize) {
+    const e = eventEvidence(a, b, df, poolSize);
+    if (e.blocked || e.titleShared < 2) return false;
+    if (e.titleShared >= 3 && e.titleCover >= 0.5) return true;
+    if (e.titleCover >= 0.75) return true;
+    return e.titleCover >= 0.25 && e.rare >= 2 && e.sharedN >= 4 && e.cover >= 0.3;
+  }
+
+  /**
+   * Groups stories (sorted best-first) into clusters that each describe one event.
+   * Stories join only by matching the cluster's lead, so related-but-different
+   * follow-ups cannot chain together through an intermediate article.
+   */
+  function clusterStories(pool) {
+    for (const s of pool) {
+      const head = s.trend ? s.trend.query + ' ' + s.title : s.title;
+      s.tokens = tokens(head);
+      s.words = new Set([...s.tokens, ...tokens((s.text || '').slice(0, 320))]);
+    }
+    const df = documentFrequency(pool);
+    const clusters = [];
+    for (const s of pool) {
+      const home = clusters.find((c) => sameEvent(c.lead, s, df, pool.length));
+      if (home) home.members.push(s);
+      else clusters.push({ lead: s, members: [s] });
+    }
+    return clusters;
   }
 
   function hashId(s) {
@@ -421,23 +533,11 @@
     // Ignore items dated in the future (bad feed clocks) beyond a small tolerance.
     pool = pool.filter((s) => !s.publishedAt || s.publishedAt - now < 6 * HOUR);
 
-    for (const s of pool) {
-      s.score = scoreStory(s, now);
-      s.tokens = tokens(s.trend ? s.trend.query + ' ' + s.title : s.title);
-    }
+    for (const s of pool) s.score = scoreStory(s, now);
     pool.sort((a, b) => b.score - a.score);
 
-    // Cluster near-duplicate headlines; extra sources boost the story.
-    const clusters = [];
-    for (const s of pool) {
-      let home = null;
-      for (const c of clusters) {
-        const sim = similarity(c.lead.tokens, s.tokens);
-        if ((sim.shared >= 3 && sim.score >= 0.5) || (sim.shared >= 2 && sim.score >= 0.75)) { home = c; break; }
-      }
-      if (home) home.members.push(s);
-      else clusters.push({ lead: s, members: [s] });
-    }
+    // Group coverage of the same event; extra sources boost the story.
+    const clusters = clusterStories(pool);
     for (const c of clusters) {
       const sources = new Set(c.members.map((m) => m.source));
       c.score = c.lead.score + 0.9 * Math.min(sources.size - 1, 4);
@@ -554,5 +654,6 @@
 
   return {
     decodeEntities, plainText, summarize, splitSentences, parseFeed, rankStories, buildEdition, hashId,
+    clusterStories, eventEvidence,
   };
 });
