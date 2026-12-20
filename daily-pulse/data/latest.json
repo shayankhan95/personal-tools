@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-19T21:28:36.053Z",
- "date": "2026-12-19",
+ "generatedAt": "2026-12-20T05:16:16.555Z",
+ "date": "2026-12-20",
  "categories": [
   {
    "id": "world",
@@ -10,24 +10,109 @@
    "description": "Top headlines from around the globe",
    "items": [
     {
-     "id": "10bawad",
-     "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-     "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+     "id": "3ps98o",
+     "title": "Police officers injured as Israel anti-government protests turn violent",
+     "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
      "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg",
-     "publishedAt": "2026-12-19T12:37:58.000Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/78c9/live/fbda0080-fbfa-11f1-a6a6-97f6d8dcd804.jpg",
+     "publishedAt": "2026-12-20T00:05:23.000Z",
      "also": [
       {
-       "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss",
-       "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy"
+       "source": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government",
+       "title": "Twenty-nine police injured during Tel Aviv protests against new Israeli government"
       },
       {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+       "title": "Anti-govt protests erupt in Israel"
+      }
+     ]
+    },
+    {
+     "id": "bcqxf5",
+     "title": "Serbia seeks international help to investigate factory explosion",
+     "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+     "publishedAt": "2026-12-20T02:00:53.000Z",
+     "also": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+       "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions"
+      }
+     ]
+    },
+    {
+     "id": "1l4rsrm",
+     "title": "Australia’s Department of Home Affairs hit by cyberattack",
+     "summary": "Australia’s most powerful government department has come under cyber attack.",
+     "more": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss",
+     "source": "Al Jazeera",
+     "image": "https://i.guim.co.uk/img/media/5eaf1544f02bd8ec45b5f4b2624afa6699f028c9/583_580_2043_1634/master/2043.jpg?width=700&quality=85&auto=format&fit=max&s=97feab5aecf5a97ae780e32f11d53f32",
+     "publishedAt": "2026-12-20T03:55:02.000Z",
+     "also": [
+      {
        "source": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
-       "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment"
+       "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+       "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more"
+      }
+     ]
+    },
+    {
+     "id": "1vo2n15",
+     "title": "US Vice President JD Vance jeered at conservative convention",
+     "summary": "When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'.",
+     "more": "",
+     "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss",
+     "source": "Al Jazeera",
+     "image": "https://i.guim.co.uk/img/media/627dcb495558d289c7bb0dc46264ceb1c6fb31f8/242_0_2423_1939/master/2423.jpg?width=700&quality=85&auto=format&fit=max&s=13cfe0b73d9cd55e60848d2407b254f0",
+     "publishedAt": "2026-12-20T03:47:48.000Z",
+     "also": [
+      {
+       "source": "The Guardian",
+       "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+       "title": "Vance fights through jeers and boos to give populist speech at Turning Point convention"
+      }
+     ]
+    },
+    {
+     "id": "lseo38",
+     "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+     "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership. Get our breaking news email, free app or daily news podcast.",
+     "more": "Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize. William on Sunday revealed Sydney had been picked to host the 2027 Earthshot prize, an award founded by the prince that gives winners grants to continue their environmental work.",
+     "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/2779b51bbeeed458477a893a8d4bc6ee1d52447c/278_0_2777_2221/master/2777.jpg?width=700&quality=85&auto=format&fit=max&s=b1b14cf0e0e0bd75ef8335bc9598ad78",
+     "publishedAt": "2026-12-20T03:07:36.000Z",
+     "also": [
+      {
+       "source": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+       "title": "Sydney to host William's environmental Earthshot Prize in 2027"
+      }
+     ]
+    },
+    {
+     "id": "ihc1br",
+     "title": "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
+     "summary": "She was nominated for an Oscar for her portrayal of Anne Boleyn in “Anne of the Thousand Days.” She also starred in “King of Hearts” and David Cronenberg’s “Dead Ringers.”",
+     "more": "",
+     "url": "https://www.nytimes.com/2026/12/19/movies/genevieve-bujold-dead.html",
+     "source": "The New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/00bujold-bpgq/00bujold-bpgq-mediumSquareAt3X.jpg",
+     "publishedAt": "2026-12-19T23:59:51.000Z",
+     "also": [
+      {
+       "source": "The Guardian",
+       "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+       "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84"
       }
      ]
     },
@@ -49,6 +134,28 @@
      ]
     },
     {
+     "id": "1h0pt1",
+     "title": "A Model Immigrant in South Africa or Evidence of Fraud in a Broken System?",
+     "summary": "A Nigerian-born man’s struggle to stay in South Africa casts light on what some call an arcane, inefficient system that is fueling a backlash against immigration.",
+     "more": "",
+     "url": "https://www.nytimes.com/2026/12/20/world/africa/south-africa-immigration-fraud.html",
+     "source": "The New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20int-safrica-immigration-top-photo-qpjl/20int-safrica-immigration-top-photo-qpjl-mediumSquareAt3X.jpg",
+     "publishedAt": "2026-12-20T05:01:06.000Z",
+     "also": []
+    },
+    {
+     "id": "3cgm8e",
+     "title": "US strike on alleged drug boat in Caribbean kills four",
+     "summary": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
+     "more": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss",
+     "source": "Al Jazeera",
+     "image": "",
+     "publishedAt": "2026-12-20T04:32:33.000Z",
+     "also": []
+    },
+    {
      "id": "x96mx4",
      "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
      "summary": "A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. The carnival will not reopen for the rest of its winter season.",
@@ -64,83 +171,6 @@
        "title": "Glasgow indoor carnival to shut for winter after woman critically injured on ride"
       }
      ]
-    },
-    {
-     "id": "4yvt6b",
-     "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-     "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1f24/live/26393c40-fbdf-11f1-8a11-ef5424b11305.jpg",
-     "publishedAt": "2026-12-19T19:12:38.000Z",
-     "also": []
-    },
-    {
-     "id": "1rupw60",
-     "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-     "summary": "The mysterious disaster at one of Europe’s largest TNT producers killed at least 16 people and injured more than 1,700.",
-     "more": "",
-     "url": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
-     "source": "The New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
-     "publishedAt": "2026-12-19T20:04:12.000Z",
-     "also": []
-    },
-    {
-     "id": "p4wuiv",
-     "title": "Three survivors rescued after US boat strike in Pacific",
-     "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
-     "more": "",
-     "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss",
-     "source": "Al Jazeera",
-     "image": "",
-     "publishedAt": "2026-12-19T21:10:29.000Z",
-     "also": []
-    },
-    {
-     "id": "xv5fd3",
-     "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-     "summary": "Prime Minister Sébastien Lecornu survived several no-confidence votes on Friday to ensure the budget’s passage. On Saturday, thousands turned out to protest, amid a heavy police presence.",
-     "more": "",
-     "url": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-     "source": "The New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X-v2.jpg",
-     "publishedAt": "2026-12-19T19:21:33.000Z",
-     "also": []
-    },
-    {
-     "id": "epsh2h",
-     "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-     "summary": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
-     "more": "",
-     "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss",
-     "source": "Al Jazeera",
-     "image": "",
-     "publishedAt": "2026-12-19T20:56:48.000Z",
-     "also": []
-    },
-    {
-     "id": "mrwj2c",
-     "title": "Israel imposes sweeping movement restrictions across West Bank",
-     "summary": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
-     "more": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss",
-     "source": "Al Jazeera",
-     "image": "",
-     "publishedAt": "2026-12-19T20:52:16.000Z",
-     "also": []
-    },
-    {
-     "id": "1vs9jka",
-     "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
-     "summary": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities. Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño, Ecuador’s president, Daniel Noboa, has said.",
-     "more": "At least nine people died on Friday in San Vicente, in the western province of Manabí, after hours of continuous rainfall, overflowing streams and a flash flood that swept away several homes. Three also died in the nearby port city of Manta, also in Manabí.",
-     "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/75399dd701267a901971babd7435739eb68a0052/48_44_5609_4487/master/5609.jpg?width=700&quality=85&auto=format&fit=max&s=3b0294052cbdaf5c834055986e1b0339",
-     "publishedAt": "2026-12-19T18:33:08.000Z",
-     "also": []
     }
    ]
   },
@@ -152,36 +182,47 @@
    "description": "Gadgets, apps, startups and big tech",
    "items": [
     {
-     "id": "1j8j157",
-     "title": "4 useful tricks to get the most out of your Samsung Galaxy Watch's quick button",
-     "summary": "Change what the Galaxy Watch quick button does, from the stopwatch or flashlight to your favorite workout, using the watch or the Galaxy Wearable app.",
+     "id": "1c7ain0",
+     "title": "What do the different lines mean on Google Maps?",
+     "summary": "Google Maps uses colors to indicate how quickly traffic is moving, which are intuitive enough. But what do the thinner blue and green lines mean?",
      "more": "",
-     "url": "https://www.engadget.com/2345294/underrated-samsung-galaxy-watch-tricks-tips-quick-setup/",
+     "url": "https://www.engadget.com/2345348/google-maps-different-lines-meaning/",
      "source": "Engadget",
-     "image": "https://www.engadget.com/img/gallery/4-useful-tricks-to-get-the-most-out-of-your-samsung-galaxy-watchs-quick-button/l-intro-1796921709.jpg",
-     "publishedAt": "2026-12-19T21:00:00.000Z",
+     "image": "https://www.engadget.com/img/gallery/what-do-the-different-lines-mean-on-google-maps/l-intro-1796852259.jpg",
+     "publishedAt": "2026-12-20T01:30:00.000Z",
      "also": []
     },
     {
-     "id": "hg7tqe",
-     "title": "You can mass-delete all of your iCloud emails in only a few clicks",
-     "summary": "A cluttered inbox can eat into your iCloud storage fast. Here's how the Mail app on your iPhone or iPad can help you clean house in a few taps.",
+     "id": "1wljsh7",
+     "title": "These Chromebooks will stop getting updates in 2027",
+     "summary": "You can keep using your Chromebook, but there are some things to consider as updates end.",
      "more": "",
-     "url": "https://www.engadget.com/2345288/how-to-mass-delete-all-emails-icloud/",
+     "url": "https://www.engadget.com/2345332/chromebooks-stop-getting-updates-2027/",
      "source": "Engadget",
-     "image": "https://www.engadget.com/img/gallery/you-can-mass-delete-all-of-your-icloud-emails-in-only-a-few-clicks/l-intro-1796852551.jpg",
-     "publishedAt": "2026-12-19T20:30:00.000Z",
+     "image": "https://www.engadget.com/img/gallery/these-chromebooks-will-stop-getting-updates-in-2027/l-intro-1796920574.jpg",
+     "publishedAt": "2026-12-20T00:30:00.000Z",
      "also": []
     },
     {
-     "id": "16t541i",
-     "title": "You can measure your yard with Google Maps - here's how",
-     "summary": "If you need to get an idea of the dimensions of a plot of land, Google Maps and Google Earth can get you reasonable estimates.",
+     "id": "55y8kr",
+     "title": "9 things you should never do with lithium-ion batteries",
+     "summary": "Batteries can create major dangers if something goes wrong, so you should know how to treat them properly.",
      "more": "",
-     "url": "https://www.engadget.com/2345287/how-to-measure-yard-with-google-maps/",
+     "url": "https://www.engadget.com/2345023/lithium-ion-batteries-things-you-should-never-do/",
      "source": "Engadget",
-     "image": "https://www.engadget.com/img/gallery/you-can-measure-your-yard-with-google-maps-heres-how/l-intro-1797265741.jpg",
-     "publishedAt": "2026-12-19T20:00:00.000Z",
+     "image": "https://www.engadget.com/img/gallery/10-things-you-should-never-do-with-lithium-ion-batteries/l-intro-1796838265.jpg",
+     "publishedAt": "2026-12-20T00:15:00.000Z",
+     "also": []
+    },
+    {
+     "id": "b7h7mc",
+     "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+     "summary": "Director Denis Villeneuve read Frank Herbert’s Dune at 14 and dreamed of bringing the novel to the big screen on a suitably epic scale. And he succeeded, splitting the tome into two brilliantly visionary, critically acclaimed films and garnering a few Oscar nominations for good measure.",
+     "more": "But Villeneuve felt that the story of Paul Atreides (Timothee Chalamet) would be incomplete without a third film adapting Dune: Messiah. The problem is that Messiah is a really dense, sluggishly paced novel, where almost nothing happens until more than halfway through. So Villeneuve wisely did not attempt a faithful adaptation, drawing on the source material only occasionally to craft the final chapter of Paul's story. Dune: Part Three, while imperfect, is a better movie for it. (Spoilers below for Parts I and II, but no major reveals for Part III until after the gallery.",
+     "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+     "source": "Ars Technica",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
+     "publishedAt": "2026-12-19T21:46:30.000Z",
      "also": []
     },
     {
@@ -207,17 +248,6 @@
      "also": []
     },
     {
-     "id": "1gf46v2",
-     "title": "The Verge’s 2026 holiday gift guide for kids",
-     "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying",
-     "more": "",
-     "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "publishedAt": "2026-12-19T15:00:00.000Z",
-     "also": []
-    },
-    {
      "id": "y7tbzl",
      "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
      "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
@@ -229,25 +259,14 @@
      "also": []
     },
     {
-     "id": "1rbhdft",
-     "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
-     "summary": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+     "id": "1gf46v2",
+     "title": "The Verge’s 2026 holiday gift guide for kids",
+     "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying",
      "more": "",
-     "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
-     "source": "TechCrunch",
-     "image": "",
-     "publishedAt": "2026-12-19T18:00:00.000Z",
-     "also": []
-    },
-    {
-     "id": "1isgceh",
-     "title": "Trump aims to cement lax methane rules for oil and gas",
-     "summary": "Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming.",
-     "more": "If written the right way, they’d be good for business. Yet, at the federal level, no such rules have taken effect. Methane, an invisible gas, remains effectively unregulated, casually and routinely released by the ton from oilfield infrastructure even as the world continues to barrel past temperature records. The US government has failed for a decade to deliver a durable methane policy, derailed repeatedly by the flip-flopping priorities of changing presidential administrations. Now, the Trump Administration aims to finally cement long-sought standards much less stringent than others put forth by the Biden administration.",
-     "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-     "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
-     "publishedAt": "2026-12-19T12:15:32.000Z",
+     "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "publishedAt": "2026-12-19T15:00:00.000Z",
      "also": []
     },
     {
@@ -259,6 +278,17 @@
      "source": "Wired",
      "image": "https://media.wired.com/photos/6b1849b7aa20b95254e31062/master/pass/Dune-Review-Culture.jpg",
      "publishedAt": "2026-12-19T12:30:00.000Z",
+     "also": []
+    },
+    {
+     "id": "1isgceh",
+     "title": "Trump aims to cement lax methane rules for oil and gas",
+     "summary": "Even oil companies have acknowledged a need for rules on handling methane, the main component of natural gas and a significant driver of global warming.",
+     "more": "If written the right way, they’d be good for business. Yet, at the federal level, no such rules have taken effect. Methane, an invisible gas, remains effectively unregulated, casually and routinely released by the ton from oilfield infrastructure even as the world continues to barrel past temperature records. The US government has failed for a decade to deliver a durable methane policy, derailed repeatedly by the flip-flopping priorities of changing presidential administrations. Now, the Trump Administration aims to finally cement long-sought standards much less stringent than others put forth by the Biden administration.",
+     "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+     "source": "Ars Technica",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/GettyImages-506079846-1152x648.jpg",
+     "publishedAt": "2026-12-19T12:15:32.000Z",
      "also": []
     }
    ]
@@ -280,6 +310,23 @@
      "image": "",
      "publishedAt": "2026-12-19T20:43:28.000Z",
      "also": []
+    },
+    {
+     "id": "1impe0g",
+     "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+     "summary": "Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists.",
+     "more": "The company is inviting scientists to browse and conduct further research on these so-called “Claude conjectures”—and it’s giving out up to $100 million for them to do so. It’s a more collaborative approach to research than the frontier AI labs have taken with mathematics. The recent deluge of AI-generated math claims has incited a mix of awe and backlash from the field and plunged mathematicians into an existential crisis. Now, Anthropic is turning its attention to biology, but some scientists are uncomfortable with the idea of frontier AI labs and their agents dictating research priorities.",
+     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+     "source": "Ars Technica",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
+     "publishedAt": "2026-12-18T17:00:22.000Z",
+     "also": [
+      {
+       "source": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+       "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’"
+      }
+     ]
     },
     {
      "id": "1saodol",
@@ -304,23 +351,6 @@
      "also": []
     },
     {
-     "id": "1impe0g",
-     "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-     "summary": "Anthropic wants help from scientists. On Thursday, the AI giant released an open catalog of hundreds of potential discoveries generated by Claude and its in-house biologists.",
-     "more": "The company is inviting scientists to browse and conduct further research on these so-called “Claude conjectures”—and it’s giving out up to $100 million for them to do so. It’s a more collaborative approach to research than the frontier AI labs have taken with mathematics. The recent deluge of AI-generated math claims has incited a mix of awe and backlash from the field and plunged mathematicians into an existential crisis. Now, Anthropic is turning its attention to biology, but some scientists are uncomfortable with the idea of frontier AI labs and their agents dictating research priorities.",
-     "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-     "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2284782020-1152x648.jpg",
-     "publishedAt": "2026-12-18T17:00:22.000Z",
-     "also": [
-      {
-       "source": "The Verge",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-       "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’"
-      }
-     ]
-    },
-    {
      "id": "4jek68",
      "title": "Our favorite Installer things of 2026",
      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.)",
@@ -340,17 +370,6 @@
      "source": "Ars Technica",
      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2200734588-1152x648-1797630075.jpg",
      "publishedAt": "2026-12-18T21:59:31.000Z",
-     "also": []
-    },
-    {
-     "id": "138gytx",
-     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-     "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
-     "more": "",
-     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-     "source": "TechCrunch",
-     "image": "",
-     "publishedAt": "2026-12-19T20:05:57.000Z",
      "also": []
     },
     {
@@ -376,14 +395,25 @@
      "also": []
     },
     {
-     "id": "1oouxp4",
-     "title": "ChatGPT’s Skydive voice control is now on Windows",
-     "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
-     "more": "The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "publishedAt": "2026-12-18T23:04:08.000Z",
+     "id": "1wcvi6n",
+     "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+     "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+     "more": "",
+     "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+     "source": "TechCrunch",
+     "image": "",
+     "publishedAt": "2026-12-18T22:19:44.000Z",
+     "also": []
+    },
+    {
+     "id": "1ma4ssq",
+     "title": "These 10 charts show what changed in AI in 2026",
+     "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.",
+     "more": "At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+     "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+     "source": "MIT Technology Review",
+     "image": "",
+     "publishedAt": "2026-12-17T09:40:09.000Z",
      "also": []
     }
    ]
@@ -403,7 +433,7 @@
      "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
      "source": "The New York Times",
      "image": "https://static01.nyt.com/images/2026/12/20/multimedia/20biz-avengers-dune-tphv/20biz-avengers-dune-tphv-mediumSquareAt3X.jpg",
-     "publishedAt": "2026-12-19T19:29:36.000Z",
+     "publishedAt": "2026-12-19T21:38:35.000Z",
      "also": []
     },
     {
@@ -418,17 +448,6 @@
      "also": []
     },
     {
-     "id": "x9ow7q",
-     "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
-     "summary": "Residents of Nevis say plans for a ‘Monaco-Dubai’, with its own criminal procedure and security, would create a ‘state within a state’ Palatial villas cascade down the mountainside to meet the ocean, each with its own pool and floor-to-ceiling windows overlooking the sea.",
-     "more": "This is the Destiny project – a proposed vision of a climate-resilient, environmentally friendly paradise, thousands of homes seamlessly woven into the natural environment of the island of Nevis.",
-     "url": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/1eb4c1a5ffcf46478db26313f2b90972accd0f05/659_0_3682_2946/master/3682.jpg?width=700&quality=85&auto=format&fit=max&s=5fbc85ed013df5f2d7a38b086aac004e",
-     "publishedAt": "2026-12-19T17:46:33.000Z",
-     "also": []
-    },
-    {
      "id": "1gaz8ud",
      "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
      "summary": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say.",
@@ -440,14 +459,25 @@
      "also": []
     },
     {
-     "id": "uiupxu",
-     "title": "Shoplifter jailed for using homemade flame-thrower on supermarket staff",
-     "summary": "James Bexton blasted flames at staff as he stole from Co-op and Tesco Express in Nottingham. A shoplifter who used a homemade flame-thrower on two security guards in Nottingham has been jailed for eight years.",
-     "more": "James Bexton blasted flames at staff who challenged him while he was stealing items at a Co-op and a Tesco Express in the city. The 47-year-old used a lighter and an aerosol can to create the improvised flame-thrower, police said. Both incidents were captured on CCTV footage. Neither security guard suffered serious physical harm.",
-     "url": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
+     "id": "x9ow7q",
+     "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
+     "summary": "Residents of Nevis say plans for a ‘Monaco-Dubai’, with its own criminal procedure and security, would create a ‘state within a state’ Palatial villas cascade down the mountainside to meet the ocean, each with its own pool and floor-to-ceiling windows overlooking the sea.",
+     "more": "This is the Destiny project – a proposed vision of a climate-resilient, environmentally friendly paradise, thousands of homes seamlessly woven into the natural environment of the island of Nevis.",
+     "url": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
      "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/988f53c45fb638b5eabe82d87ca1deaa9756e451/717_154_2413_1931/master/2413.jpg?width=700&quality=85&auto=format&fit=max&s=5217eebacbd35e62d22d0ab8a0f9ff78",
-     "publishedAt": "2026-12-19T15:19:00.000Z",
+     "image": "https://i.guim.co.uk/img/media/1eb4c1a5ffcf46478db26313f2b90972accd0f05/659_0_3682_2946/master/3682.jpg?width=700&quality=85&auto=format&fit=max&s=5fbc85ed013df5f2d7a38b086aac004e",
+     "publishedAt": "2026-12-19T17:46:33.000Z",
+     "also": []
+    },
+    {
+     "id": "5ufl6w",
+     "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+     "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures.",
+     "more": "Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people advertising their clothes do not exist. A Guardian investigation has found the fashion retailer Asos has introduced some AI-generated models on its website without telling shoppers they are not real people.",
+     "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/1c9b166801e0c49e2bbada4d030d683e760d843c/0_334_1170_934/master/1170.jpg?width=700&quality=85&auto=format&fit=max&s=894f05fd3471e0b3e9bcfd102835fb1c",
+     "publishedAt": "2026-12-19T14:00:38.000Z",
      "also": []
     },
     {
@@ -495,14 +525,14 @@
      "also": []
     },
     {
-     "id": "1f4vgmo",
-     "title": "We have never seen this many cyber-attacks. This is why they're happening",
-     "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+     "id": "1q1w3el",
+     "title": "Late Christmas shopping surge 'essential' says retail association",
+     "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
      "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+     "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-     "publishedAt": "2026-12-18T16:25:48.000Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9501/live/449a53a0-fb0c-11f1-a65e-c357c97eeb8b.jpg",
+     "publishedAt": "2026-12-19T09:01:46.000Z",
      "also": []
     }
    ]
@@ -514,6 +544,28 @@
    "color": "#06b6d4",
    "description": "Discoveries, research and space exploration",
    "items": [
+    {
+     "id": "1sysrjb",
+     "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos)",
+     "summary": "SpaceX just took another step toward the first-ever launch of its Starship megarocket from Florida. On Friday (Dec. 18), the company fueled up a Starship Super Heavy booster on Pad 39A at NASA's Kennedy Space Center (KSC), which lies on Florida's Space Coast.",
+     "more": "The test — in which SpaceX pumped supercold liquid oxygen and liquid methane propellant into Super Heavy's tanks — is part of the prep work for the inaugural Starship launch from KSC, which is expected in January. Starship consists of Super Heavy and an upper-stage spacecraft known as Starship, or Ship for short. Both vehicles are designed to be fully and rapidly reusable, an innovation that SpaceX and its founder and CEO, Elon Musk, think will revolutionize spaceflight. Starship has flown 15 test flights to date and is gearing up for a 16th, which is scheduled to lift off on Sunday (Dec. 20).",
+     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-super-heavy-fueling-test-first-florida-launch",
+     "source": "Space.com",
+     "image": "https://cdn.mos.cms.futurecdn.net/yr5KUWqabunti4AkZ9LVB8-1920-80.jpg",
+     "publishedAt": "2026-12-20T05:00:00.000Z",
+     "also": []
+    },
+    {
+     "id": "1xhiw8t",
+     "title": "Discovering birdsong's secret language during my painful year",
+     "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f7d4/live/8eabfb90-fa41-11f1-857b-116d6e26972c.jpg",
+     "publishedAt": "2026-12-20T00:17:49.000Z",
+     "also": []
+    },
     {
      "id": "1xuxwga",
      "title": "Wales' longest drought in 20 years comes to an end",
@@ -548,28 +600,6 @@
      "also": []
     },
     {
-     "id": "m3xn5u",
-     "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos)",
-     "summary": "SpaceX has once again given a competitor a lift to orbit. A Falcon 9 rocket launched from Florida's Cape Canaveral Space Force Station today (Dec. 19) at 6:18 a.m.",
-     "more": "EST (1118 GMT), carrying 24 satellites for the broadband constellation that Amazon is building in low Earth orbit (LEO). That network — called, fittingly enough, Amazon Leo — will compete with SpaceX's own Starlink constellation, which currently beams internet service down to customers around the world using more than 11,000 spacecraft. Amazon Leo (formerly known as Project Kuiper) will eventually consist of more than 7,000 satellites, but it's still in the assembly phase. About 450 of the spacecraft have now reached orbit to date, across 16 successful launches by a variety of rockets — the Falcon 9, Arianespace's Ariane 6 and United Launch…",
-     "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-amazon-leo-internet-satellites-lf-4-launch",
-     "source": "Space.com",
-     "image": "https://cdn.mos.cms.futurecdn.net/rkUwvXhCGhvTJriAcLHQuT-1920-80.jpg",
-     "publishedAt": "2026-12-19T15:07:51.000Z",
-     "also": []
-    },
-    {
-     "id": "xhm3yp",
-     "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-     "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
-     "publishedAt": "2026-12-19T13:01:23.000Z",
-     "also": []
-    },
-    {
      "id": "1i3pfms",
      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
      "summary": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
@@ -581,14 +611,14 @@
      "also": []
     },
     {
-     "id": "ba5aga",
-     "title": "Designs sought for new public art trail",
-     "summary": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
+     "id": "xhm3yp",
+     "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+     "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
      "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
+     "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4f42/live/d0581400-fad4-11f1-9a3b-5d1eca5dc5f4.jpg",
-     "publishedAt": "2026-12-19T11:22:34.000Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
+     "publishedAt": "2026-12-19T13:01:23.000Z",
      "also": []
     },
     {
@@ -634,6 +664,39 @@
    "description": "Medicine, wellbeing and public health",
    "items": [
     {
+     "id": "sblw8f",
+     "title": "California bans quartz countertop fabrication",
+     "summary": "California regulators have approved a ban on the fabrication of quartz countertops. This comes after a recent rise in cases of silicosis, a lung disease workers get from breathing in the dust of that material when cutting or polishing it.",
+     "more": "",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6085467/california-bans-quartz-countertop-fabrication",
+     "source": "NPR",
+     "image": "",
+     "publishedAt": "2026-12-19T22:27:18.000Z",
+     "also": []
+    },
+    {
+     "id": "y8ozgj",
+     "title": "Doctors could have saved my husband's life - but they let him die",
+     "summary": "Raymond Morris needed urgent bowel surgery but doctors decided not to operate.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fa1e/live/1b6d5ba0-f98e-11f1-9271-195d8410df2e.jpg",
+     "publishedAt": "2026-12-19T22:01:06.000Z",
+     "also": []
+    },
+    {
+     "id": "1s2psls",
+     "title": "AI toys and why child development experts are concerned about them",
+     "summary": "There's a slew of new AI companion toys on the market. Some experts warn parents to think twice before buying them for their kids.",
+     "more": "",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6079845/ai-toys-and-why-child-development-experts-are-concerned-about-them",
+     "source": "NPR",
+     "image": "",
+     "publishedAt": "2026-12-19T22:27:14.000Z",
+     "also": []
+    },
+    {
      "id": "w2ma82",
      "title": "'Male menopause' symptoms ignored and dismissed, say men affected",
      "summary": "Symptoms can be caused by a slow decline in testosterone but there is a lack of awareness, campaigners say.",
@@ -642,28 +705,6 @@
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/82fa/live/cb63fb80-fae8-11f1-a992-c729a2a68608.jpg",
      "publishedAt": "2026-12-19T18:59:36.000Z",
-     "also": []
-    },
-    {
-     "id": "7z9ch4",
-     "title": "Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
-     "summary": "Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.",
-     "more": "",
-     "url": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
-     "source": "The New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-mangione-uhc-wqft/18met-mangione-uhc-wqft-mediumSquareAt3X.jpg",
-     "publishedAt": "2026-12-19T14:45:52.000Z",
-     "also": []
-    },
-    {
-     "id": "6jid5p",
-     "title": "As in-laws take their property, these widows have no time to mourn",
-     "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
-     "more": "",
-     "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-     "source": "NPR",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6240x4160+0+0/resize/6240x4160!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3f%2Fff%2Fe30d86024d0abeb27a5e8f0b97e9%2Fkenya-widows-43.jpg",
-     "publishedAt": "2026-12-19T11:58:09.000Z",
      "also": []
     },
     {
@@ -678,14 +719,14 @@
      "also": []
     },
     {
-     "id": "d8dblo",
-     "title": "'My vape is always in my hand'",
-     "summary": "Charley took up vaping four years ago, in an effort to stop smoking in social situations. Now she says she's addicted to her vape.",
+     "id": "7z9ch4",
+     "title": "Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
+     "summary": "Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.",
      "more": "",
-     "url": "https://www.bbc.co.uk/news/videos/crwy445pv089o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c1ac/live/90c59520-fa33-11f1-83aa-1be806eb3ef7.jpg",
-     "publishedAt": "2026-12-19T06:26:25.000Z",
+     "url": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
+     "source": "The New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/18/multimedia/18met-mangione-uhc-wqft/18met-mangione-uhc-wqft-mediumSquareAt3X.jpg",
+     "publishedAt": "2026-12-19T14:45:52.000Z",
      "also": []
     },
     {
@@ -700,25 +741,25 @@
      "also": []
     },
     {
-     "id": "17jd82p",
-     "title": "Five Stunning Prices Approved by Medical Arbitrators",
-     "summary": "Health care providers have won $73,610 for reading an ankle X-ray and $263 million for an emergency room visit, federal data files show.",
+     "id": "6jid5p",
+     "title": "As in-laws take their property, these widows have no time to mourn",
+     "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
      "more": "",
-     "url": "https://www.nytimes.com/2026/12/18/us/medical-arbitrators-insurance-health-care-prices.html",
-     "source": "The New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/00dc-arbitrators-sidebar-khwq/00dc-arbitrators-sidebar-khwq-mediumSquareAt3X.jpg",
-     "publishedAt": "2026-12-18T15:38:30.000Z",
+     "url": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+     "source": "NPR",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6240x4160+0+0/resize/6240x4160!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3f%2Fff%2Fe30d86024d0abeb27a5e8f0b97e9%2Fkenya-widows-43.jpg",
+     "publishedAt": "2026-12-19T11:58:09.000Z",
      "also": []
     },
     {
-     "id": "1k0xr1b",
-     "title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
-     "summary": "Our readers are curious about all kinds of topics — take a look at the list of most viewed stories.",
+     "id": "1u6nnfi",
+     "title": "U.S. Measles Cases Are Surging",
+     "summary": "The spike in infections is being driven largely by outbreaks in Wisconsin, a state with one of the lowest vaccination rates in the nation.",
      "more": "",
-     "url": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
-     "source": "NPR",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2415x1358+0+0/resize/2415x1358!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc8%2Fe9%2Fc1753cdd4663b095ee81f32b13af%2Fbest-stories-quad2.jpg",
-     "publishedAt": "2026-12-18T10:00:00.000Z",
+     "url": "https://www.nytimes.com/2026/12/18/well/measles-cases-wisconsin-outbreaks.html",
+     "source": "The New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/17/well/WELL-MEASLES-WISCONSIN2/WELL-MEASLES-WISCONSIN2-mediumSquareAt3X.jpg",
+     "publishedAt": "2026-12-18T19:37:21.000Z",
      "also": []
     },
     {
@@ -731,17 +772,6 @@
      "image": "",
      "publishedAt": "2026-12-18T13:09:37.000Z",
      "also": []
-    },
-    {
-     "id": "78endo",
-     "title": "AI could spot early signs of Alzheimer’s in under a minute",
-     "summary": "Scientists are developing an AI-powered screening tool that could uncover hidden signs of dementia and Alzheimer’s disease simply by analyzing how people speak.",
-     "more": "The technology could detect subtle cognitive changes in under a minute, potentially years before conventional screening methods.",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-     "source": "ScienceDaily",
-     "image": "",
-     "publishedAt": "2026-12-18T12:53:19.000Z",
-     "also": []
     }
    ]
   },
@@ -753,24 +783,24 @@
    "description": "Scores, transfers and big games",
    "items": [
     {
-     "id": "142qilw",
-     "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
-     "summary": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2c8c/live/811b9d40-fbe1-11f1-b462-6bbda1ac84cb.jpg",
-     "publishedAt": "2026-12-19T20:00:31.000Z",
+     "id": "1s4pbfy",
+     "title": "Unhappy De Zerbi says Spurs denied ‘clear penalty’ in defeat at Liverpool",
+     "summary": "Head coach confronts referee after the match. Italian backs Solanke who missed two good chances. Roberto De Zerbi claimed Tottenham were denied a clear penalty at Anfield where Cody Gakpo struck twice to send Liverpool third in the Premier League.",
+     "more": "Gakpo, a transfer target for Spurs in the summer, scored either side of a James Maddison equaliser to delivery victory for Andoni Iraola’s team. But the Spurs head coach insisted the visitors should have had a penalty two minutes before Gakpo’s late winner when Bradley Barcola made slight contact with Destiny Udogie as the substitute raced into the area. Referee Chris Kavanagh’s on-field decision of no penalty was backed by the video assistant referee.",
+     "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/970c14047b5e5cce5cb68f41e2539f3d2a41a155/264_0_3600_2880/master/3600.jpg?width=700&quality=85&auto=format&fit=max&s=cff556c2a576183c4e94740166ff41e1",
+     "publishedAt": "2026-12-19T21:47:37.000Z",
      "also": [
       {
-       "source": "The Guardian",
-       "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
-       "title": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run"
+       "source": "BBC Sport",
+       "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
+       "title": "Spurs crying out for a goalscorer - and a penalty"
       },
       {
        "source": "Sky Sports",
-       "url": "https://www.skysports.com/watch/video/13625827/leeds-3-0-fulham-premier-league-highlights",
-       "title": "Calvert-Lewin scores twice to help Leeds beat 10-man Fulham"
+       "url": "https://www.skysports.com/football/news/12040/13625933/roberto-de-zerbi-demands-answers-over-spurs-penalty-decision-we-will-wait-for-the-excuse",
+       "title": "De Zerbi: 'We will wait for the excuse' after Spurs denied penalty"
       }
      ]
     },
@@ -797,115 +827,115 @@
      ]
     },
     {
-     "id": "gk1wts",
-     "title": "Haaland double seals Manchester City win against Hull despite Donnarumma howler",
-     "summary": "Manchester City moved within three points of Arsenal ahead of the leaders hosting Manchester United on Sunday with a deserved – if hardly scintillating – victory against an insipid Hull.",
-     "more": "The Tigers arrived in buoyant form but proved more of the paper variety than the big cat. Erling Haaland’s double came in minutes 42 and 77 but Sergej Jakirovic’s men carried scant belief they could get something from the game until a consolation handed them four minutes from time via Gianluigi Donnarumma’s latest howler. The Italian goalkeeper fluffed a regulation pass out and instead fed Ilyas Ansah, who accepted the gift to halve the deficit.",
-     "url": "https://www.theguardian.com/football/2026/dec/19/manchester-city-hull-premier-league-match-report",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/d988aef41eeac79b7cb7a22ba81c02197b51102a/262_0_2607_2087/master/2607.jpg?width=700&quality=85&auto=format&fit=max&s=c1b468ed10d85187a8662481277a2bad",
-     "publishedAt": "2026-12-19T17:07:16.000Z",
-     "also": [
-      {
-       "source": "Sky Sports",
-       "url": "https://www.skysports.com/football/manchester-city-vs-hull-city/report/559601",
-       "title": "Haaland sees off Hull despite scare after Donnarumma error"
-      }
-     ]
-    },
-    {
-     "id": "zy1ewy",
-     "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
-     "summary": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
+     "id": "1eiv7d5",
+     "title": "Cacace beats Ball in thriller to retain world title",
+     "summary": "Anthony Cacace retains the WBA super-featherweight title with a unanimous points win over Nick Ball following a gruelling battle in Belfast.",
      "more": "",
-     "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
+     "url": "https://www.bbc.co.uk/sport/boxing/articles/cme393g545n1o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cbe4/live/404f4820-fbeb-11f1-83aa-1be806eb3ef7.jpg",
-     "publishedAt": "2026-12-19T20:41:48.000Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/58f5/live/553e2c50-fc05-11f1-bf3e-87ac3690044f.jpg",
+     "publishedAt": "2026-12-19T23:39:27.000Z",
      "also": [
       {
        "source": "Sky Sports",
-       "url": "https://www.skysports.com/football/news/12040/13625933/roberto-de-zerbi-demands-answers-over-spurs-penalty-decision-we-will-wait-for-the-excuse",
-       "title": "De Zerbi: 'We will wait for the excuse' after Spurs denied penalty"
+       "url": "https://www.skysports.com/boxing/news/12040/13625752/anthony-cacace-retains-wba-super-featherweight-title-with-hard-fought-points-win-over-nick-ball-in-belfast",
+       "title": "Cacace retains world title after fierce battle with Ball"
       }
      ]
     },
     {
-     "id": "r7gvhl",
-     "title": "Ackerman makes explosive start as South Africa chase 551 against Root-inspired England",
-     "summary": "Proteas opener blasts 87-ball century in fightback. Root hits 148 not out, his 42nd Test century. As the shadows lengthened, and with South Africa’s position in the game still dismal, in the stands a brass band played and home fans sang and danced.",
-     "more": "For two days and two sessions their team had been outplayed, the atmosphere in the ground deflating as belief leaked out of their champion team. Marques Ackerman changed it in the space of a few minutes, the time it took him to become the fourth person in Test history to hit a full house of fours in an over. South Africa ended the third day on 160 for two, still 391 from victory – a number that would, on its own, equal the sixth-highest successful run chase of all time – and effectively three down after Lhuan-dre Pretorius fractured a thumb in the field: he will bat if absolutely necessary but is out of the rest of the series.",
-     "url": "https://www.theguardian.com/sport/2026/dec/19/ackerman-makes-explosive-start-as-south-africa-chase-551-against-root-inspired-england",
+     "id": "14ssibg",
+     "title": "Nathan Aspinall fights back to beat Jimmy van Schie at PDC World Darts",
+     "summary": "Two-time semi-finalist loses first set but bounces back. De Decker knocked out; Noppert edges past Hall. Nathan Aspinall came from behind to reach the second round of the World Darts Championship after beating Jimmy van Schie 3-1 at Alexandra Palace.",
+     "more": "Van Schie claimed the first set after throwing back-to-back 12-darters against the two-time World Championship semi-finalist.",
+     "url": "https://www.theguardian.com/sport/2026/dec/19/nathan-aspinall-jimmy-van-schie-pdc-world-darts",
      "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/5f0177f8801b9430189d6c589ba8c29bf7dbf2cc/627_0_2191_1753/master/2191.jpg?width=700&quality=85&auto=format&fit=max&s=60dcd59d208d41acb4f78c19deed53d9",
-     "publishedAt": "2026-12-19T15:54:37.000Z",
+     "image": "https://i.guim.co.uk/img/media/3cb58cfa206a464a2e694c890203b32141a6d121/415_0_4153_3323/master/4153.jpg?width=700&quality=85&auto=format&fit=max&s=e3f1728a23a695c3527b7c65000a26ee",
+     "publishedAt": "2026-12-19T23:44:55.000Z",
      "also": [
       {
        "source": "BBC Sport",
-       "url": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
-       "title": "Emotional Root leads England before Ackerman ton"
+       "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss",
+       "title": "World Darts Championship schedule and results"
       }
      ]
     },
     {
-     "id": "1dg2l8b",
-     "title": "Earps saves penalty on WSL return in narrow London City win over Villa",
-     "summary": "Mary Earps saves a penalty on her return to the London City Lionesses starting XI in the WSL, as the visitors secure a narrow 1-0 win over Aston Villa.",
+     "id": "142qilw",
+     "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+     "summary": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
      "more": "",
-     "url": "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo?at_medium=RSS&at_campaign=rss",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dc07/live/ea8758e0-fbbf-11f1-b462-6bbda1ac84cb.jpg",
-     "publishedAt": "2026-12-19T18:37:52.000Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2c8c/live/811b9d40-fbe1-11f1-b462-6bbda1ac84cb.jpg",
+     "publishedAt": "2026-12-19T20:00:31.000Z",
      "also": [
       {
        "source": "The Guardian",
-       "url": "https://www.theguardian.com/football/2026/dec/19/mary-earps-saves-another-penalty-as-london-city-lionesses-beat-aston-villa",
-       "title": "Mary Earps saves another penalty as London City Lionesses beat Aston Villa"
+       "url": "https://www.theguardian.com/football/2026/dec/19/leeds-fulham-premier-league-match-report",
+       "title": "Calvert-Lewin strikes as Leeds punish 10-man Fulham to extend unbeaten home run"
       }
      ]
     },
     {
-     "id": "r27xqz",
-     "title": "Gakpo double punishes Tottenham as Liverpool stay in touch at the top",
-     "summary": "Tottenham wanted Cody Gakpo in the summer but the Netherlands international did not want them. It was the same story at Anfield, where Gakpo spurned Spurs’ advances once again.",
-     "more": "Liverpool continue to reap the benefits of the 27-year-old staying put, having had opportunities to join Spurs and Manchester City during the last transfer window, as his two goals delivered an important win for Andoni Iraola’s team and lifted them to third in the table. Gakpo also scored in the Carabao Cup victory over Roberto De Zerbi’s side in September. Spurs might have improved considerably since then but their latest punishment at Anfield was all too familiar.",
-     "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
+     "id": "1e5zsvx",
+     "title": "Ex-England manager Steve McClaren takes interim charge at League Two’s bottom club",
+     "summary": "Rotherham turn to McClaren after sacking Alex Bruce. 65-year-old manager is club’s head of football. Steve McClaren, the former England manager, is returning to the dugout on an interim basis, tasked with helping steer League Two’s bottom club, Rotherham, to safety.",
+     "more": "McClaren, Rotherham’s head of football since May this year, stepped in after the club dismissed their manager, Alex Bruce, and his assistant, Steve Agnew, in the wake of a 3-1 defeat at Port Vale. The Millers have suffered two relegations in three seasons, and have recorded three wins this season from 19 games.",
+     "url": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club",
      "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/f01556341c1beba8a2379e6be3f86ac91e794e9a/429_174_3342_2674/master/3342.jpg?width=700&quality=85&auto=format&fit=max&s=7c1de9e9f40207d39469e87a56614f55",
-     "publishedAt": "2026-12-19T19:46:49.000Z",
+     "image": "https://i.guim.co.uk/img/media/872d785542bf19fc935f7a2e483cc8684b819590/57_0_1879_1503/master/1879.jpg?width=700&quality=85&auto=format&fit=max&s=5ac8cfe15b77616062853e17721a1a55",
+     "publishedAt": "2026-12-19T21:28:20.000Z",
+     "also": [
+      {
+       "source": "BBC Sport",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
+       "title": "McClaren takes interim charge of Rotherham after Bruce sacking"
+      }
+     ]
+    },
+    {
+     "id": "el8b83",
+     "title": "Australia v New Zealand: second men’s Test, day four – live",
+     "summary": "Updates as the trans-Tasman series continues at Adelaide Oval.",
+     "more": "",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/20/australia-v-new-zealand-second-test-day-four-cricket-adelaide-oval-live-updates",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/70280415dddfd7e003827ec0cab661a82d78c102/65_0_2143_1715/master/2143.jpg?width=700&quality=85&auto=format&fit=max&s=f3cda5cd864594d59db14dab9567c327",
+     "publishedAt": "2026-12-20T05:00:36.000Z",
      "also": []
     },
     {
-     "id": "1cg9z63",
-     "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
-     "summary": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield.",
+     "id": "18c6gmc",
+     "title": "Littler: I need to get winning feeling back",
+     "summary": "Luke Littler has admitted he needs to \"get the winning feeling back\" to defend his World Darts Championship title after a difficult three months.",
      "more": "",
-     "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600",
+     "url": "https://www.skysports.com/darts/news/12040/13624852/luke-littler-admits-i-need-to-get-winning-feeling-back-at-world-darts-championship-ahead-of-second-round-match-against-adam-sevada",
      "source": "Sky Sports",
-     "image": "https://e0.365dm.com/26/12/1920x1080/skysports-cody-gakpo-liverpool_7437890.jpg?20261219195047",
-     "publishedAt": "2026-12-19T19:25:00.000Z",
+     "image": "https://e1.365dm.com/26/12/1920x1080/skysports-darts-luke-littler_7435442.jpg?20261217121811",
+     "publishedAt": "2026-12-19T23:50:00.000Z",
      "also": []
     },
     {
-     "id": "1tx7eds",
-     "title": "Gakpo double sees Liverpool jump to third in PL table",
-     "summary": "FREE TO WATCH: Highlights from the Premier League match between Liverpool and Tottenham Hotspur.",
+     "id": "ajgpwk",
+     "title": "Impressive Aspinall overcomes early scare as Kumar also wins",
+     "summary": "Nathan Aspinall overcame an early scare to produce the second highest average of the World Darts Championship so far to beat Jimmy van Schie 3-1 in the first round.",
      "more": "",
-     "url": "https://www.skysports.com/watch/video/13625914/liverpool-2-1-tottenham-hotspur-premier-league-highlights",
+     "url": "https://www.skysports.com/darts/news/12040/13625735/world-darts-championship-nathan-aspinall-beats-jimmy-van-schie-as-nitin-kumar-and-danny-noppert-also-win",
      "source": "Sky Sports",
-     "image": "https://e0.365dm.com/26/12/1920x1080/sky-sports-premier-league-liverpool_7437867.jpg?20261219194131",
-     "publishedAt": "2026-12-19T19:39:00.000Z",
+     "image": "https://e1.365dm.com/26/12/1920x1080/skysports-darts-nathan-aspinall_7437975.jpg?20261219215517",
+     "publishedAt": "2026-12-19T22:45:00.000Z",
      "also": []
     },
     {
-     "id": "grn5vp",
-     "title": "Falkirk comeback earns draw at St Mirren",
-     "summary": "Falkirk substitutes Ross MacIver and Ethan Laidlaw struck to secure manager John McGlynn a thrilling comeback 2-2 draw at St Mirren on his 65th birthday.",
+     "id": "1pa36q5",
+     "title": "December 20th - Open door twenty of the Sky Sports Advent Calendar",
+     "summary": "It's December 20th, what's behind the twentieth door of the Sky Sports Advent Calendar?",
      "more": "",
-     "url": "https://www.skysports.com/football/st-mirren-vs-falkirk/report/558446",
+     "url": "https://www.skysports.com/watch/video/13624829/ssn-advent-calendar-day-20-digi",
      "source": "Sky Sports",
-     "image": "https://e1.365dm.com/26/12/1920x1080/skysports-ethan-laidlaw-falkirk_7437730.jpg?20261219180458",
-     "publishedAt": "2026-12-19T17:00:00.000Z",
+     "image": "https://e0.365dm.com/26/11/1920x1080/skysports-sky-sports-advent_7420573.jpg?20261130141114",
+     "publishedAt": "2026-12-20T05:00:00.000Z",
      "also": []
     }
    ]
@@ -918,52 +948,75 @@
    "description": "Box office, streaming, trailers and Hollywood",
    "items": [
     {
-     "id": "z2m448",
-     "title": "Box Office: ‘Avengers: Doomsday’ Breaks Opening Day Record With $180 Million on Friday, Unseating ‘Spider-Man: Brand New Day’",
-     "summary": "The Avengers have assembled once again, and the result was a record-breaking opening day.",
-     "more": "“Avengers: Doomsday,” Marvel and Disney’s long-awaited blockbuster, took the top spot on Friday with $180 million from 4,020 North American locations, shattering the previous domestic opening-day record that “Spider-Man: Brand New Day” set with $168 million. The superhero extravaganza should bring",
-     "url": "https://variety.com/2026/film/box-office/box-office-avengers-doomsday-breaks-opening-day-record-1236979886/",
+     "id": "fcrmgl",
+     "title": "Timothée Chalamet’s ‘SNL’ Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; ‘Dune’ Star Recaps Getting ‘Feelings Hurt at The Oscars’",
+     "summary": "Timothée Chalamet opened the last “SNL” of 2026 by reliving his greatest hits of the year amid cameos from Michael B. Jordan, Tina Fey and Jason Momoa.",
+     "more": "“This is my fourth time hosting ‘SNL,’ and man, so much has happened since the last time I was here,” Chalamet said from the Studio 8H stage. “But",
+     "url": "https://variety.com/2026/tv/news/timothee-chalamets-snl-monologue-michael-b-jordan-tina-fey-1236980439/",
      "source": "Variety",
-     "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD055.jpg",
-     "publishedAt": "2026-12-19T16:39:13.000Z",
+     "image": "https://variety.com/wp-content/uploads/2026/12/SNL-Timothee-Chalamet.jpg",
+     "publishedAt": "2026-12-20T05:12:52.000Z",
      "also": [
       {
        "source": "Deadline",
-       "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/",
-       "title": "‘Avengers: Doomsday’ Besting ‘Brand New Day’ With New All-Time $370M+ U.S. Opening Record, Lands ‘B’ CinemaScore; ‘Dune 3’ $80M-$85M"
+       "url": "https://deadline.com/2026/12/timothee-chalamet-snl-monologue-tina-fey-jason-momoa-michael-b-jordan-1237255148/",
+       "title": "Timothée Chalamet’s ‘SNL’ Monologue Gets Crashed By Tina Fey, Jason Momoa & Michael B. Jordan"
       },
       {
        "source": "The Hollywood Reporter",
-       "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-opening-day-record-spider-man-1236780686/",
-       "title": "‘Avengers: Doomsday’ Flies to Record $180M Opening Day, Topping ‘Spider-Man: Brand New Day’"
-      },
-      {
-       "source": "IndieWire",
-       "url": "https://www.indiewire.com/news/box-office/box-office-avengers-doomsday-record-breaking-75-million-in-previews-dune-3-1235238067/",
-       "title": "Box Office: ‘Avengers: Doomsday’ Earns Record-Breaking $75 Million in Previews"
+       "url": "https://www.hollywoodreporter.com/tv/tv-news/timothee-chalamet-snl-ballet-opera-michael-b-jordan-tina-fey-1236780797/",
+       "title": "Timothée Chalamet Addresses Opera, Ballet Controversy in Buzzy ‘SNL’ Monologue as Michael B. Jordan, Tina Fey and Jason Momoa Make Cameos"
       }
      ]
     },
     {
-     "id": "1s15r1a",
-     "title": "Willie Geist Says Goodbye To Joe & Mika In Final ‘Morning Joe’ Segment: “Twenty Years Is Not A Job, It’s A Life”",
-     "summary": "Willie Geist said goodbye to Morning Joe yesterday in a segment that saw his MS NOW colleagues, including, of course, Joe Scarborough and Mika Brzezinski gathering for the send-off.",
-     "more": "“Everything good that’s happened in my life professionally started right her,” co-anchor Geist said at the end of the segment. “Thank you Joe, thank you, Mika.",
-     "url": "https://deadline.com/2026/12/willie-geist-morning-joe-final-appearance-1237255070/",
+     "id": "156k0yr",
+     "title": "Caleb Hearon Wants Actors To Stop Getting “Psychotic Paychecks,” Urges Studios To Be “More Generous” With Crew “Or It Will All Die”",
+     "summary": "As Hollywood faces a reckoning amid studio mergers and AI startups, Caleb Hearon wants to see the industry take better care of its below the line talent.",
+     "more": "The Trash Mountain actor recently urged studios to stop paying actors “these psychotic paychecks” and “get more generous immediately” with crew members by offering them some of the",
+     "url": "https://deadline.com/2026/12/caleb-hearon-actors-stop-getting-psychotic-paychecks-1237255127/",
      "source": "Deadline",
-     "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2207751462.jpg",
-     "publishedAt": "2026-12-19T21:08:06.000Z",
+     "image": "https://deadline.com/wp-content/uploads/2026/12/P1082OFA-e1797737308236.jpg",
+     "publishedAt": "2026-12-20T03:50:42.000Z",
+     "also": [
+      {
+       "source": "The Hollywood Reporter",
+       "url": "https://www.hollywoodreporter.com/movies/movie-news/caleb-hearon-stop-paying-actors-25-million-crew-pay-better-1236780789/",
+       "title": "Caleb Hearon Urges Studios to “Stop Paying People $25 Million” Per Movie: Actors Can Counter High Offers by Saying “Pay Me Less and the Crew Better”"
+      }
+     ]
+    },
+    {
+     "id": "1j1c252",
+     "title": "Pete Davidson Returns To ‘Saturday Night Live’ To Play Howard Lutnick As He Absurdly Shifts Blame For Nvidia Scandal",
+     "summary": "Saturday Night Live returned to a Senate Banking Committee hearing for its cold open, this time featuring Pete Davidson as Secretary of Commerce Howard Lutnick as he tried to shift blame for the Nvidia scandal.",
+     "more": "The real Lutnick was in the hot seat on Thursday, with senators of both parties expressing skepticism as he pointed",
+     "url": "https://deadline.com/2026/12/saturday-night-live-open-pete-davidson-howard-lutnick-1237255137/",
+     "source": "Deadline",
+     "image": "https://deadline.com/wp-content/uploads/2026/12/Screenshot-2026-12-19-at-11.55.31-PM.png",
+     "publishedAt": "2026-12-20T04:56:43.000Z",
      "also": []
     },
     {
-     "id": "skdl73",
-     "title": "How Dune: Part Three Offers A Taste Of Denis Villeneuve's James Bond Movie",
-     "summary": "You can see how Denis Villeneuve may approach his James Bond movie based on Dune: Part Three, particularly in terms of the film's tone and action.",
+     "id": "1fd9sjo",
+     "title": "‘Dan Da Dan’ Heads to Theaters With ‘Zuma Arc’ Movie in 2028, Sets July Launch for Season 3",
+     "summary": "Hit occult anime “Dan Da Dan” is getting its first standalone feature film, an adaptation of the manga’s fan-favorite “Zuma Arc,” which will reach theaters in 2028.",
+     "more": "Season 3 of the TV series will start airing in July 2027. Both projects were unveiled at Jump Festa 2027, where the production also confirmed that Science Saru,",
+     "url": "https://variety.com/2026/film/news/dan-da-dan-zuma-arc-movie-2028-season-3-july-2027-1236979000/",
+     "source": "Variety",
+     "image": "https://variety.com/wp-content/uploads/2026/12/Dan-Da-Dan-movie-poster.jpg",
+     "publishedAt": "2026-12-20T04:40:00.000Z",
+     "also": []
+    },
+    {
+     "id": "1oyuzbe",
+     "title": "Stephen King's Forgotten '90s Horror Series Was His Answer To A Movie He Disliked",
+     "summary": "Stephen King really hated the movie adaptation of one of his films, so he wrote the scripts for a three-episode miniseries adaptation himself.",
      "more": "",
-     "url": "https://www.slashfilm.com/2350336/dune-part-three-taste-denis-villeneuve-james-bond-movie/",
+     "url": "https://www.slashfilm.com/2336163/stephen-king-90s-horror-series-the-shining-answer-movie-disliked/",
      "source": "/Film",
-     "image": "https://www.slashfilm.com/img/gallery/how-dune-part-three-offers-a-taste-of-denis-villeneuves-james-bond-movie/l-intro-1797602909.jpg",
-     "publishedAt": "2026-12-19T21:00:00.000Z",
+     "image": "https://www.slashfilm.com/img/gallery/stephen-kings-forgotten-90s-horror-series-was-his-answer-to-a-movie-he-disliked/l-intro-1796402307.jpg",
+     "publishedAt": "2026-12-20T01:45:00.000Z",
      "also": []
     },
     {
@@ -975,78 +1028,56 @@
      "source": "Variety",
      "image": "https://variety.com/wp-content/uploads/2026/12/Newport-Beach-Film-Festival-Honors-and-Varietys-10-Actors-to-Watch-Dune-Part-Three-UK-Premiere-Arrivals-1000.jpg",
      "publishedAt": "2026-12-19T20:39:04.000Z",
-     "also": []
-    },
-    {
-     "id": "1jrdjtz",
-     "title": "Avengers: Doomsday Repeats Marvel's Biggest Thanos Mistake",
-     "summary": "Avengers: Doomsday changes Doctor Doom's origin story, creating a similar misstep that came from modifying Thanos' comic book exploits for Infinity War/Endgame.",
-     "more": "",
-     "url": "https://www.slashfilm.com/2351139/avengers-doomsday-repeat-marvel-thanos-mistake/",
-     "source": "/Film",
-     "image": "https://www.slashfilm.com/img/gallery/avengers-doomsday-repeats-marvels-biggest-thanos-mistake/l-intro-1797631061.jpg",
-     "publishedAt": "2026-12-19T20:30:00.000Z",
-     "also": []
-    },
-    {
-     "id": "j5hbfo",
-     "title": "‘Dune 3’ China Controversy: Denis Villeneuve No Longer Traveling As Beijing Premiere & Press Are Canceled",
-     "summary": "UPDATE: Dune: Part Three Beijing premiere is no longer happening, and as a result the pic’s director Denis Villeneuve is no longer traveling to China for what was scheduled to be a bulk of press activities on Monday and Tuesday.",
-     "more": "This comes in the wake of China’s film authorities pulling preview screenings of the Timothee",
-     "url": "https://deadline.com/2026/12/dune-3-china-ban-1237254423/",
-     "source": "Deadline",
-     "image": "https://deadline.com/wp-content/uploads/2026/12/MCDDUPA_WB117.jpg",
-     "publishedAt": "2026-12-19T16:09:00.000Z",
      "also": [
       {
-       "source": "Variety",
-       "url": "https://variety.com/2026/film/news/dune-part-three-china-premiere-denis-villeneuve-canceled-1236979734/",
-       "title": "‘Dune: Part Three’ China Premiere With Denis Villeneuve Canceled"
+       "source": "The Hollywood Reporter",
+       "url": "https://www.hollywoodreporter.com/movies/movie-news/why-scarlett-johansson-joined-the-batman-2-robert-pattinson-1236780739/",
+       "title": "Scarlett Johansson Says She Wanted to Work With Robert Pattinson for Years Before Joining ‘The Batman Part II’: “Maybe This Is Our Moment”"
       }
      ]
     },
     {
-     "id": "80p7ui",
-     "title": "‘Boston Blue’ Creator Explains Casting Change As Amaury Nolasco Takes Role",
-     "summary": "Boston Blue creator Brandon Sonnier is explaining the show’s recasting of the Arturo Muñoz character earlier this month, chalking the move up to five years in prison.",
-     "more": "In an exclusive interview with Us magazine, Sonnier spoke about the decision to cast Amaury Nolasco in the role that had previously been played on Blue Bloods by",
-     "url": "https://deadline.com/2026/12/boston-blue-amaury-nolasco-recast-1237255052/",
-     "source": "Deadline",
-     "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2277102738-e1797710973192.jpg",
-     "publishedAt": "2026-12-19T20:14:18.000Z",
-     "also": []
-    },
-    {
-     "id": "4t8dve",
-     "title": "Iron Man's Unmade R-Rated '90s Movie Would Have Been Nothing Like The MCU",
-     "summary": "An unmade Iron Man movie penned in the 1990s would've certainly been R-rated (for language) and hewed closer to RoboCop than anything else.",
+     "id": "1vdkq6z",
+     "title": "Benicio Del Toro And Ryan Phillippe Starred In A Neo-Western Movie Worth Revisiting",
+     "summary": "This very underrated neo-Western from a Mission: Impossible filmmaker featuring Benicio Del Toro and Ryan Phillippe is worth checking out.",
      "more": "",
-     "url": "https://www.slashfilm.com/2345899/iron-man-unmade-r-rated-90s-movie-nothing-like-mcu/",
+     "url": "https://www.slashfilm.com/2344982/benicio-del-toro-ryan-phillippe-neo-western-movie-the-way-of-the-gun/",
      "source": "/Film",
-     "image": "https://www.slashfilm.com/img/gallery/iron-mans-unmade-r-rated-90s-movie-would-have-been-nothing-like-the-mcu/l-intro-1797281355.jpg",
-     "publishedAt": "2026-12-19T20:00:00.000Z",
+     "image": "https://www.slashfilm.com/img/gallery/benicio-del-toro-and-ryan-phillippe-starred-in-a-neo-western-movie-worth-revisiting/l-intro-1797258682.jpg",
+     "publishedAt": "2026-12-20T00:00:00.000Z",
      "also": []
     },
     {
-     "id": "5ophhc",
-     "title": "How ‘Dune 3’ Used a Pig’s Head to Make Robert Pattinson’s Gross, Shape-Shifting Sounds as Scytale",
-     "summary": "In “Dune: Part Three,” Robert Pattinson plays Scytale, a shape-shifting assassin who conspires to overthrow Emperor Paul Atreides (Timothée Chalamet).",
-     "more": "He’s able to physically alter his appearance to become other characters. Sound designer Richard King explains that director Denis Villeneuve wanted the sound to be “very internal. You needed to get the sense of Scytale’s",
-     "url": "https://variety.com/2026/artisans/news/dune-3-robert-pattinson-scytale-shape-shifting-pig-head-1236975917/",
-     "source": "Variety",
-     "image": "https://variety.com/wp-content/uploads/2026/12/rev-1-DUN3-T3-0058r_High_Res_JPEG.jpeg",
-     "publishedAt": "2026-12-19T18:30:00.000Z",
-     "also": []
-    },
-    {
-     "id": "7spx4c",
-     "title": "25 Years Before Nvidia, Enron Enthralled Us With Corporate Scandal",
-     "summary": "The collapse of Kenneth Lay’s energy company spawned an Alex Gibney doc, a CBS movie and a Broadway show — and cost Elizabeth Holmes’ dad his job.",
+     "id": "6jwp34",
+     "title": "Kat Dennings Says ‘Nick and Norah’s Infinite Playlist’ Studio Wanted Her Upper Arms Covered in Costume “To Make Sure I Didn’t Look Too Fat”",
+     "summary": "The actress said an unnamed woman, who told Dennings she was \"from the studio,\" was present during her fitting and was \"really critiquing my body.\"",
      "more": "",
-     "url": "https://www.hollywoodreporter.com/business/business-news/nvidia-enron-corporate-scandal-1236777388/",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/kat-dennings-nick-norahs-infinite-playlist-studio-upper-arms-1236780815/",
      "source": "The Hollywood Reporter",
      "image": "",
-     "publishedAt": "2026-12-19T19:00:00.000Z",
+     "publishedAt": "2026-12-20T02:42:25.000Z",
+     "also": []
+    },
+    {
+     "id": "1t89ktl",
+     "title": "Chloë Grace Moretz's 2020 Horror Movie With A Bonkers Premise Flew Under The Radar",
+     "summary": "In 2020, Chloë Grace Moretz played a World War II fighter who encounters something inhuman in a horror movie that largely flew under the radar.",
+     "more": "",
+     "url": "https://www.slashfilm.com/2347917/chloe-grace-moretz-2020-horror-movie-shadow-in-the-cloud/",
+     "source": "/Film",
+     "image": "https://www.slashfilm.com/img/gallery/chloe-grace-moretzs-2020-horror-movie-with-a-bonkers-premise-flew-under-the-radar/l-intro-1797434321.jpg",
+     "publishedAt": "2026-12-19T23:00:00.000Z",
+     "also": []
+    },
+    {
+     "id": "clk5xv",
+     "title": "Danny Boyle Explains Sony Wants “A Little Bit Of A Gap” Before ’28 Years Later III’ After Releasing ‘Bone Temple’ “Too Quickly”",
+     "summary": "With a script completed for the concluding installment in his 28 Years Later trilogy, Danny Boyle hopes it won’t take another three decades to make.",
+     "more": "The Oscar winner noted that Alex Garland has written another “wonderful script” for the next sequel but Sony wants “a little bit of a gap” between this year’s 28 Weeks",
+     "url": "https://deadline.com/2026/12/danny-boyle-sony-wants-gap-before-28-years-later-iii-1237255113/",
+     "source": "Deadline",
+     "image": "https://deadline.com/wp-content/uploads/2026/12/MCDTWEI_SP008.jpg",
+     "publishedAt": "2026-12-20T00:53:38.000Z",
      "also": []
     }
    ]
@@ -1059,26 +1090,15 @@
    "description": "New releases, artists and tours",
    "items": [
     {
-     "id": "17x1g2g",
-     "title": "Sex Pistols Cancel Tour After Steve Jones’ Hospitalization",
-     "summary": "Having announced their final shows would go ahead, the band now says the guitarist needs more recovery time.",
-     "more": "",
-     "url": "https://pitchfork.com/story/sex-pistols-cancel-tour-after-steve-jones-hospitalization/",
-     "source": "Pitchfork",
-     "image": "https://media.pitchfork.com/photos/6b252bbec3e51cab7a42224c/master/pass/sex-pistols-tour-steve-jones.jpg",
-     "publishedAt": "2026-12-18T12:53:11.000Z",
-     "also": [
-      {
-       "source": "NME",
-       "url": "https://www.nme.com/news/music/heartbroken-sex-pistols-and-frank-carter-now-cancel-final-shows-together-under-doctors-orders-for-steve-jones-3979322",
-       "title": "“Heartbroken” Sex Pistols and Frank Carter now cancel final shows together under doctor’s orders for Steve Jones"
-      },
-      {
-       "source": "Rolling Stone",
-       "url": "https://www.rollingstone.com/music/music-news/sex-pistols-cancel-london-concerts-steve-jones-recovery-1235679051/",
-       "title": "Sex Pistols Cancel London Concerts Following Steve Jones’ Hospitalization"
-      }
-     ]
+     "id": "10min11",
+     "title": "Timothée Chalamet & Charli xcx on ‘SNL’: How to Watch ‘Saturday Night Live’s’ Christmas Episode Online Free",
+     "summary": "All products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes.",
+     "more": "On Saturday (Dec. 19), Saturday Night Live airs its the ninth episode of season 52 live with last new episode before the Christmas break. The sketch comedy show taps the Dune 3 actor Timothée Chalamet to host, while English singer-songwriter Charli xcx serves as musical guest. Get DirecTV 5-Day Free Trial. This is Timothée Chalamet’s fourth time hosting SNL, while this is also Charli xcx’s fouth time performing as musical guest. How to Watch ‘Saturday Night Live’ Live Online, at a Glance: Date: Dec. 19.",
+     "url": "https://www.billboard.com/culture/product-recommendations/watch-snl-2026-timothee-chalamet-charli-xcx-live-online-free-1236410215/",
+     "source": "Billboard",
+     "image": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&h=512&crop=1",
+     "publishedAt": "2026-12-20T02:30:00.000Z",
+     "also": []
     },
     {
      "id": "1inkdlr",
@@ -1098,28 +1118,6 @@
      ]
     },
     {
-     "id": "11534nh",
-     "title": "Grand Ole Opry No Longer for Sale, Ryman Hospitality Says",
-     "summary": "The Grand Ole Opry and the Opry’s original Nashville home, the Ryman Auditorium — both part of the Opry Entertainment Group (OEG) — are no longer for sale, Ryman Hospitality Properties (RHP) announced in a business update on Friday (Dec. 18).",
-     "more": "A press release issued by RHP stated the company “decided to retain its controlling ownership interest in OEG rather than pursue a transaction at this time.” The company had engaged Morgan Stanley to evaluate potential offers in purchasing flagship venue the Opry as well as the Ryman in June, when it was first reported RHP was interested in selling its 70% controlling ownership interest of OEG. “We initiated this evaluation earlier this year following unsolicited interest from organizations seeking to partner with our Entertainment business,” said Colin Reed, executive chairman of RHP, in Friday’s business update.",
-     "url": "https://www.billboard.com/pro/grand-ole-opry-not-for-sale/",
-     "source": "Billboard",
-     "image": "",
-     "publishedAt": "2026-12-19T18:11:01.000Z",
-     "also": []
-    },
-    {
-     "id": "18kwua8",
-     "title": "Watch Gracie Abrams Perform Surprise Songs ‘Brush Fire,’ ‘Feels Like’ in Los Angeles",
-     "summary": "The singer-songwriter played the second of her four-night hometown stint at Kia Forum on Friday.",
-     "more": "",
-     "url": "https://www.rollingstone.com/music/music-news/gracie-abrams-performs-surprise-brush-fire-feels-like-l-a-1235680114/",
-     "source": "Rolling Stone",
-     "image": "",
-     "publishedAt": "2026-12-19T18:02:02.000Z",
-     "also": []
-    },
-    {
      "id": "joay02",
      "title": "Lou Reed to Posthumously Join Songwriters Hall of Fame",
      "summary": "Laurie Anderson, Reed’s widow, will accept the award in his stead at a ceremony early next year.",
@@ -1137,32 +1135,26 @@
      ]
     },
     {
-     "id": "1eg08fd",
-     "title": "Goyo Nurtures the Next Generation of Colombian Musicians & More Uplifting Moments in Latin Music",
-     "summary": "From career milestones to new releases to major announcements and those little important moments, Billboard editors highlight uplifting moments in Latin music.",
-     "more": "Here’s what happened in the Latin music world this week. Ricardo Arjona’s Sentimental Return to Plaza Garibaldi. Before taking over one of Mexico’s largest stadiums this weekend, Ricardo Arjona made a sentimental pit stop at Mexico City’s famed Plaza Garibaldi. On Tuesday (Dec. 15), the Guatemalan troubadour surprised passersby with an unannounced mariachi performance outside the legendary Salón Tenampa, a watering hole that holds a particularly fond memory for the singer-songwriter. In an Instagram post documenting his visit, Arjona shared a throwback photo of himself and his late father at the establishment.",
-     "url": "https://www.billboard.com/music/latin/goyo-nurtures-next-gen-colombian-musicians-uplifting-moments-1236410183/",
+     "id": "pffygo",
+     "title": "Alex Isley Talks Family Legacy & Singing Mariah Carey’s ‘Vision of Love’ at Age 3 Before Forging ‘My Own Path’",
+     "summary": "Alex Isley was asleep in Los Angeles at 4:45 a.m. when the 2027 Grammy Award nominations rollout began. So she didn’t learn about her nomination for best R&B album (When the City Sleeps) until she was awakened by a stream of text messages.",
+     "more": "“I’m running around the room screaming at six in the morning,” she recalls. “Honestly, I’m still wrapping my head around it. It’s just such a trip in the best way. God is good.” The Grammy nod is just one of several highlights during what’s been a busy year for Isley. She’s chatting with Billboard the morning after being interviewed and performing at the Grammy Museum (Dec. 14) for its Spotlight franchise. “We painted the theater blue,” says Isley who talked to the audience about her creative process, career journey and motherhood.",
+     "url": "https://www.billboard.com/music/rb-hip-hop/alex-isley-family-legacy-grammy-nomination-interview-1236410845/",
      "source": "Billboard",
-     "image": "https://www.billboard.com/wp-content/themes/vip/pmc-billboard-2021/assets/public/lazyload-fallback.gif",
-     "publishedAt": "2026-12-19T15:00:00.000Z",
+     "image": "",
+     "publishedAt": "2026-12-19T21:46:30.000Z",
      "also": []
     },
     {
-     "id": "pr0yy8",
-     "title": "Axl Rose’s Rep Speaks Out Following Alleged Altercation With Fan in Sydney",
-     "summary": "Guns N’ Roses frontman Axl Rose’s camp has given its side of the story behind a viral clip of the singer snapping at a fan outside a Sydney hotel.",
-     "more": "In a statement to People, a representative for Rose said the fan made physical contact first. “The individual grabbed and squeezed Axl’s back to provoke a reaction, and his response came after that physical boundary was crossed,” the rep said. “Axl appreciates his fans and is always happy to take photos with those who approach him respectfully,” the statement continued. “However, being a public figure does not give anyone permission to put their hands on someone else.” The incident took place on Tuesday (Dec. 15), a day after Guns N’ Roses closed the Australian leg of their 2026 world tour at Sydney’s ENGIE Stadium.",
-     "url": "https://www.billboard.com/music/rock/axl-rose-fan-altercation-sydney-statement-1236410655/",
-     "source": "Billboard",
-     "image": "https://www.nme.com/wp-content/uploads/2026/12/AxlRoseGunsNRosesfanaltercationSydneystatement-news-story.jpg",
-     "publishedAt": "2026-12-19T07:21:27.000Z",
-     "also": [
-      {
-       "source": "NME",
-       "url": "https://www.nme.com/news/music/axl-rose-explains-viral-altercation-with-fan-saying-a-physical-boundary-was-crossed-3979340",
-       "title": "Axl Rose explains viral altercation with fan, saying a “physical boundary was crossed”"
-      }
-     ]
+     "id": "18kwua8",
+     "title": "Watch Gracie Abrams Perform Surprise Songs ‘Brush Fire,’ ‘Feels Like’ in Los Angeles",
+     "summary": "The singer-songwriter played the second of her four-night hometown stint at Kia Forum on Friday.",
+     "more": "",
+     "url": "https://www.rollingstone.com/music/music-news/gracie-abrams-performs-surprise-brush-fire-feels-like-l-a-1235680114/",
+     "source": "Rolling Stone",
+     "image": "",
+     "publishedAt": "2026-12-19T18:02:02.000Z",
+     "also": []
     },
     {
      "id": "1rjy5j2",
@@ -1173,6 +1165,17 @@
      "source": "NME",
      "image": "https://www.nme.com/wp-content/uploads/2026/12/FyreFestivalAndyKingBillyMcFarland-news-story.jpg",
      "publishedAt": "2026-12-19T11:38:56.000Z",
+     "also": []
+    },
+    {
+     "id": "11534nh",
+     "title": "Grand Ole Opry No Longer for Sale, Ryman Hospitality Says",
+     "summary": "The Grand Ole Opry and the Opry’s original Nashville home, the Ryman Auditorium — both part of the Opry Entertainment Group (OEG) — are no longer for sale, Ryman Hospitality Properties (RHP) announced in a business update on Friday (Dec. 18).",
+     "more": "A press release issued by RHP stated the company “decided to retain its controlling ownership interest in OEG rather than pursue a transaction at this time.” The company had engaged Morgan Stanley to evaluate potential offers in purchasing flagship venue the Opry as well as the Ryman in June, when it was first reported RHP was interested in selling its 70% controlling ownership interest of OEG. “We initiated this evaluation earlier this year following unsolicited interest from organizations seeking to partner with our Entertainment business,” said Colin Reed, executive chairman of RHP, in Friday’s business update.",
+     "url": "https://www.billboard.com/pro/grand-ole-opry-not-for-sale/",
+     "source": "Billboard",
+     "image": "",
+     "publishedAt": "2026-12-19T18:11:01.000Z",
      "also": []
     },
     {
@@ -1196,6 +1199,17 @@
      "image": "",
      "publishedAt": "2026-12-19T05:05:40.000Z",
      "also": []
+    },
+    {
+     "id": "11v70w1",
+     "title": "Niall Horan Cancels Shows in Denver, Houston, Phoenix, New Orleans, and Hartford",
+     "summary": "The April and May performances were nixed from the Dinner Party tour.",
+     "more": "",
+     "url": "https://www.rollingstone.com/music/music-news/niall-horan-cancels-shows-denver-houston-phoenix-hartford-1235680055/",
+     "source": "Rolling Stone",
+     "image": "",
+     "publishedAt": "2026-12-19T01:51:04.000Z",
+     "also": []
     }
    ]
   },
@@ -1207,24 +1221,97 @@
    "description": "Games, consoles and esports",
    "items": [
     {
-     "id": "1tgrvs2",
-     "title": "Halo is finally getting a movie, and Fallout's producers are making a Warcraft TV series, as Xbox expands its Skydance deal",
-     "summary": "Halo is getting its first feature film and Warcraft is being turned into a TV series as part of an expanded partnership between Xbox and Skydance.",
+     "id": "14l1dp9",
+     "title": "The Vampire Survivors Go 3D In Free Surprise Party Game On Steam",
+     "summary": "Hurry up and grab Poncle's latest little oddball Vampire Party before the sun rises and its discount turns to ash.",
      "more": "",
-     "url": "https://www.eurogamer.net/halo-movie-warcraft-tv-series-skydance-xbox",
-     "source": "Eurogamer",
-     "image": "https://assetsio.gnwcdn.com/Halo-Firefight-header.jpg?width=690&quality=85&format=jpg&auto=webp",
-     "publishedAt": "2026-12-19T13:02:40.000Z",
+     "url": "https://kotaku.com/the-vampire-survivors-go-3d-in-free-surprise-party-game-on-steam-2001011131",
+     "source": "Kotaku",
+     "image": "https://kotaku.com/app/uploads/2026/12/vampireparty.jpg",
+     "publishedAt": "2026-12-19T23:51:53.000Z",
      "also": [
       {
-       "source": "Polygon",
-       "url": "https://www.polygon.com/halo-movie-warcraft-show/",
-       "title": "Halo Movie, Warcraft Show Are On The Way From Xbox And Skydance"
+       "source": "PC Gamer",
+       "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
+       "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday"
       },
+      {
+       "source": "Eurogamer",
+       "url": "https://www.eurogamer.net/vampire-survivors-party-game-free",
+       "title": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time"
+      }
+     ]
+    },
+    {
+     "id": "17auz3o",
+     "title": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
+     "summary": "The Halo TV show was cancelled after two seasons, and the Warcraft movie was a smash hit in China, but never did get a follow-up. Why not try them the other way round?",
+     "more": "A news post on Xbox Wire from Kayleen Walters, president of Xbox XP, has announced, \"Halo will be developed into the first-ever Halo feature film and Warcraft into a television series. The Warcraft series will be executive produced by Kilter Films' Jonathan Nolan, Lisa Joy, and Athena Wickham.\" Kilter Films are the folks behind the excellent Fallout TV show, which is promising. Tough to imagine what they'll do with Warcraft, though. I know plenty of people love its storytelling, but generic fantasy is a tough sell for a wider audience, and obviously it's a wider audience they'll be trying to reach.",
+     "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
+     "source": "PC Gamer",
+     "image": "https://cdn.mos.cms.futurecdn.net/cQ6vjk2kxQg9PjYKnYoLVV-1920-80.jpg",
+     "publishedAt": "2026-12-19T22:50:57.000Z",
+     "also": [
       {
        "source": "IGN",
        "url": "https://www.ign.com/articles/halo-movie-and-warcraft-tv-show-confirmed-as-xbox-partners-with-skydance",
        "title": "Halo Movie and Warcraft TV Show Confirmed as Xbox Partners With Skydance"
+      },
+      {
+       "source": "Kotaku",
+       "url": "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879",
+       "title": "Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way"
+      }
+     ]
+    },
+    {
+     "id": "j6z0h9",
+     "title": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
+     "summary": "The remastered versions of the original BioShock games were recently rebranded as \"Legacy Editions\", which led some folks to speculate that full remakes might be on the way.",
+     "more": "(It's me, I'm some folks.) And wouldn't you know it, at The Game Awards—alongside the reveal of series continuation BioShock Memento Mori—a \"complete ground-up remake\" of BioShock was announced. BioShock's remake is being developed by Certain Affinity and Lightkeeper, a studio headed by Rod Fergusson, who was executive vice president of development on BioShock Infinite. Fergusson went out of his way to mention that BioShock originator Ken Levine was approached and asked what he wished he could have done better in the original game.",
+     "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
+     "source": "PC Gamer",
+     "image": "https://cdn.mos.cms.futurecdn.net/xE4qHnPRsmChr5v7Hgmd9n-1920-80.jpg",
+     "publishedAt": "2026-12-20T00:19:38.000Z",
+     "also": [
+      {
+       "source": "IGN",
+       "url": "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level",
+       "title": "BioShock Creator Ken Levine Not Involved With Remake: \"You Can't Really Be Involved at [a] Half-an-Hour Level\""
+      }
+     ]
+    },
+    {
+     "id": "1wghex2",
+     "title": "Yakuza Studio Head Responds After Stirring Controversy by Saying He 'Wouldn't Mind' if Female RGG Fans Left",
+     "summary": "Ryu Ga Gotoku studio head Masayoshi Yokoyama has issued a public response after saying he \"wouldn't mind\" if women left the Yakuza community, and it doesn't seem to be going over well with fans.",
+     "more": "The developer leading the charge on the Like a Dragon series was caught in a whirlwind of backlash earlier this week following comments he made on ABEMA Prime last month. His words, which caught fire after being shared on social media just a few days ago, saw him say he \"wouldn't mind\" if the women in the community all left and were replaced by men because he only cares about sales figures. \"I don't pander to them,\" Yokoyama said at the time. \"Even now, I wouldn't mind if everyone left. But only if a man took over, of course.",
+     "url": "https://www.ign.com/articles/yakuza-studio-head-responds-after-stirring-controversy-by-saying-he-wouldnt-mind-if-female-rgg-fans-left",
+     "source": "IGN",
+     "image": "https://assets-prd.ignimgs.com/2026/01/21/yakuza2thumb-1769024330166.png",
+     "publishedAt": "2026-12-19T23:29:22.000Z",
+     "also": [
+      {
+       "source": "Eurogamer",
+       "url": "https://www.eurogamer.net/like-a-dragon-rgg-yokoyama-female-fans",
+       "title": "RGG Studio boss says it would be \"fine\" if Like a Dragon's growing female fanbase disappeared"
+      }
+     ]
+    },
+    {
+     "id": "1odczhz",
+     "title": "'Avengers: Doomsday's 3 Best Fights Are Masterpieces, but the 3 Worst Are a Letdown",
+     "summary": "Avengers: Doomsday begins at full speed, throwing us onto a crumbling planet. Within minutes, the cameos start pouring in, as an iconic mix of characters we’ve known for decades suddenly start fighting.",
+     "more": "This is what epic crossovers are all about.",
+     "url": "https://www.polygon.com/avengers-doomsday-best-worst-fights/",
+     "source": "Polygon",
+     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/mystique-edited.jpg",
+     "publishedAt": "2026-12-19T23:00:17.000Z",
+     "also": [
+      {
+       "source": "Kotaku",
+       "url": "https://kotaku.com/avengers-doomsday-is-fantastic-for-the-first-15-minutes-2001010817",
+       "title": "Avengers: Doomsday Is Fantastic For The First 15 Minutes"
       }
      ]
     },
@@ -1246,26 +1333,15 @@
      ]
     },
     {
-     "id": "1mxe1vv",
-     "title": "Vampire Survivors dev surprise launches a party game where you throw rocks as each other, and it's free until Sunday",
-     "summary": "Vampire Survivors developer poncle has an early Christmas gift for players—a madcap multiplayer party game all about throwing stuff at one another, and it's free over the weekend.",
-     "more": "Dropping unexpectedly from Steam's rafters on Friday, Vampire Party is a couch-competitive party game in which up to four players battle brawl by proxy through chucking objects. Any object that litters the battlefield can be used, from garlic-shaped rocks to explosive rockets. The 18 playable characters also have special weapons and can even use other opponents as projectiles. In a Steam post, poncle explained the origins of this peculiar spinoff: \"As a fan of local and multiplayer couch co-op games, I've been wanting to make something like Vampire Party for over 20 years\" the developer wrote, citing PS1 party games like Crash Bash and Poy…",
-     "url": "https://www.pcgamer.com/games/vampire-survivors-dev-surprise-launches-a-party-game-where-you-throw-rocks-as-each-other-and-its-free-until-sunday/",
-     "source": "PC Gamer",
-     "image": "https://cdn.mos.cms.futurecdn.net/UEAAbV2C5EhTD7AMrgpUm6-1920-80.jpg",
-     "publishedAt": "2026-12-19T11:00:27.000Z",
-     "also": [
-      {
-       "source": "Eurogamer",
-       "url": "https://www.eurogamer.net/vampire-survivors-party-game-free",
-       "title": "Vampire Survivors maker releases a surprise party game about throwing rocks at friends, and it's free for a short time"
-      },
-      {
-       "source": "IGN",
-       "url": "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
-       "title": "Vampire Survivors Developer Poncle Suddenly Releases Vampire Party for Free on Steam"
-      }
-     ]
+     "id": "1jtce5w",
+     "title": "8 Near-Perfect Fantasy Miniseries That Hook You in the First Episode",
+     "summary": "Fantasy television has given us some of the most imaginative stories ever told, transporting viewers to magical kingdoms, mysterious alternate realities, and worlds filled with creatures that shouldn't exist.",
+     "more": "Shows like Game of Thrones and The Lord of the Rings: Rings of Power dominate the conversation, pushing some of the genre's best storytelling to the forefront, but there’s something to be said for the smaller productions and shorter stories.",
+     "url": "https://www.polygon.com/fantasy-miniseries-that-hook-you-in-the-first-episode/",
+     "source": "Polygon",
+     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/jonathan-strange-mr-norrell-2015.jpg",
+     "publishedAt": "2026-12-20T03:15:16.000Z",
+     "also": []
     },
     {
      "id": "lr7two",
@@ -1285,69 +1361,25 @@
      ]
     },
     {
-     "id": "1c9tc8t",
-     "title": "Dear CD Projekt Red: Put Chappell Roan in the Cyberpunk 2077 Sequel",
-     "summary": "As record-breaking as The Game Awards were in 2026, leaks and years of watching the show made the event fairly predictable overall. Before you shoot: Grand Theft Auto 6 absolutely deserved all those wins.",
-     "more": "Did it make it easier for us all to guess who would win each category? Absolutely. However, The Game Awards also had numerous reveals that left me hooting and hollering. One reveal in particular was the celebrity who appeared at the very end of that The Witcher 4 trailer… Helloooo Lady Gaga!",
-     "url": "https://www.polygon.com/cd-projekt-red-cyberpunk-2077-sequel-chappell-roan/",
+     "id": "eshwvc",
+     "title": "10 Greatest Biographies That Read Like Page-Turning Novels",
+     "summary": "What makes someone worthy of a biography? Is a remarkable achievement enough? What about a fascinating life during which nothing of particular note was achieved?",
+     "more": "Though the later can certainly be entertaining, the best biographies are a balance of both excitement and accomplishment, likely anecdote and verifiable legacy. Well-researched fact that reads like both the most well-plotted and exciting fiction.",
+     "url": "https://www.polygon.com/best-biographies-page-turners/",
      "source": "Polygon",
-     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2024/09/gettyimages-2171423235.jpg",
-     "publishedAt": "2026-12-19T21:00:17.000Z",
+     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/22320568/So3SBiRPxuzCD6w50YFeO3hYmLqbs5.png",
+     "publishedAt": "2026-12-20T03:01:17.000Z",
      "also": []
     },
     {
-     "id": "1gpzecm",
-     "title": "Newly Discovered GTA 6 Glitch Lets You Keep And Customize The Tank",
-     "summary": "With the aid of an SUV and a pile of tires, a now-viral clip shows players how they can register a war machine as if it were any other vehicle.",
+     "id": "1igactx",
+     "title": "Riftbound Team Will Adjust Power Costs In Second Year, and There's a Current Card Example",
+     "summary": "As expected, Riot’s League of Legends TCG, Riftbound, will see changes in card design using lessons from its first year. Unit Power cost-to-strength ratio and Legend balancing are just two examples of subjects the Riftbound team tends to address.",
      "more": "",
-     "url": "https://kotaku.com/newly-discovered-gta-6-glitch-lets-you-keep-and-customize-the-tank-2001011124",
-     "source": "Kotaku",
-     "image": "https://kotaku.com/app/uploads/2026/11/gta-6-1-1280x720.jpg",
-     "publishedAt": "2026-12-19T20:30:31.000Z",
-     "also": []
-    },
-    {
-     "id": "29yc6y",
-     "title": "Guild Wars 3 reveals final playable race: glowing elves with a 'sorrowful' history that ended 'well before the age of Guild Wars 1 and 2'",
-     "summary": "I always felt that Guild Wars 2's lineup of playable races seemed like a gallery of intentional trope reversals. The humans were not a glorious empire, but the shadow of one, abandoned by their gods.",
-     "more": "The orc-like, feline charr weren't brutish and stupid, but instead technologically advanced, secular, and organized. A fan favorite, the sylvari, were like elves if instead of being super old and wise they were super young and naive—as a species, they had just come into existence a couple decades before the game takes place. With Guild Wars 3 on the way, it's time for a new gaggle of playable peoples. If you found yourself longing for that classic vision of a vaguely magical hottie with pointed ears and a storied, magical history, you may want to give a look to the final species to be unveiled for the game: the vahti.",
-     "url": "https://www.pcgamer.com/games/mmo/guild-wars-3-reveals-final-playable-race-glowing-elves-with-a-sorrowful-history-that-ended-well-before-the-age-of-guild-wars-1-and-2/",
-     "source": "PC Gamer",
-     "image": "https://cdn.mos.cms.futurecdn.net/mJes9DSxmpjnH8fCVxz7Qk-1920-80.png",
-     "publishedAt": "2026-12-19T20:09:16.000Z",
-     "also": []
-    },
-    {
-     "id": "1jcqbo5",
-     "title": "Long-Rumored, Extra-Violent Assembly Cut Of Gremlins Leaks Online",
-     "summary": "Originally drafted as an R-rated horror comedy, the uncovered footage is a much more gruesome version of Joe Dante’s yuletide calamity.",
-     "more": "",
-     "url": "https://kotaku.com/long-rumored-extra-violent-assembly-cut-of-gremlins-leaks-online-2001011117",
-     "source": "Kotaku",
-     "image": "https://kotaku.com/app/uploads/2025/11/gremlins_1984_photo_1920x1080-8-1280x720.jpg",
-     "publishedAt": "2026-12-19T19:36:08.000Z",
-     "also": []
-    },
-    {
-     "id": "1ldlwxs",
-     "title": "The Witcher 4 is still all about cool sidequests: 'This is something that people really like in our games'",
-     "summary": "Speaking to PCG US editor-in-chief Tyler Wilde at The Game Awards, The Witcher 4 narrative director Philipp Weber spoke about the team's approach to side content and meeting the high standard CD Projekt Red set in its prior games.",
-     "more": "It sounds like we can expect more reactivity and agency even with TW4's next-gen production values, and Weber's words reminded me of one of my favorite quests the studio has done. Weber's words at the end made me think of Carnal Sins, a standout Witcher 3 quest where Geralt hunts down a serial killer. There comes a point where you encounter a man who may be the killer in flagrante delicto with his next victim, and you are presented with a snap decision to kill him on the spot or hear him out. Turns out, he's an unrelated serial killer, a professional peer of the guy you're actually hunting.",
-     "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4-is-still-all-about-cool-sidequests-this-is-something-that-people-really-like-in-our-games/",
-     "source": "PC Gamer",
-     "image": "https://cdn.mos.cms.futurecdn.net/R2DAkfnnn9DAxm2iG8wjcA-1920-80.jpg",
-     "publishedAt": "2026-12-19T18:43:29.000Z",
-     "also": []
-    },
-    {
-     "id": "fga1dy",
-     "title": "Resident Evil Veronica Is Capcom’s Chance To Turn a Flawed Favorite Into One of 2027’s Best Games",
-     "summary": "This article discusses the original Resident Evil: Code Veronica, and so some elements of the text may be considered spoilers by those new to this chapter of Claire Redfield's story.",
-     "more": "It’s been a great year for Resident Evil, with the franchise celebrating its 30th anniversary with the release of the stellar Resident Evil Requiem. The ninth mainline entry in Capcom’s flagship survival horror series, it acts as a culmination of the series’ main Umbrella storyline, although that shouldn’t be taken as a sign that the franchise is slowing down. The 2026 Game Awards offered up a new trailer for the upcoming Resident Evil Veronica, which is currently being developed by the same team behind the excellent remakes of Resident Evil 2 and 4.",
-     "url": "https://www.ign.com/articles/resident-evil-veronica-is-capcoms-chance-to-turn-a-flawed-favorite-into-one-of-2027s-best-games",
+     "url": "https://www.ign.com/articles/riftbound-team-will-adjust-power-costs-in-second-year-and-theres-a-current-card-example",
      "source": "IGN",
-     "image": "https://assets-prd.ignimgs.com/2026/12/15/lookback-lookforward-residentevil-veronica-blogroll-1797341097978.jpg",
-     "publishedAt": "2026-12-19T18:00:00.000Z",
+     "image": "https://assets-prd.ignimgs.com/2026/12/20/rb-power-br-1797726715133.png",
+     "publishedAt": "2026-12-20T01:12:36.000Z",
      "also": []
     }
    ]
@@ -1359,6 +1391,50 @@
    "color": "#d946ef",
    "description": "Runways, streetwear, drops and style",
    "items": [
+    {
+     "id": "1oizo5k",
+     "title": "SUBU and MoMA Turn Three Modern Art Icons Into Winter Slippers",
+     "summary": "Name: SUBU × MoMA Design Store SlippersMSRP: $85 USDRelease Date: Available NowWhere to Buy: MoMA Design StoreSUBU and MoMA Design Store have teamed up on three new slippers that spotlights iconic modern artwork.Each pair reproduces a different painting across its quilted shell, with the padded channels cutting the…",
+     "more": "The first is Vincent van Gogh's \"The Starry Night (1889)\", its swirling blue sky and glowing yellow moon wrapped around the toe above a deep blue sole, with a yellow SUBU logo on the side.The second reproduces Piet Mondrian's oil painting \"Broadway Boogie Woogie (1942-43)\", setting the painting's yellow grid and red, blue and grey blocks on a white base, finished with a bright yellow sole, red lining and red SUBU branding. Meanwhile, the third features Alma Woodsey Thomas's vibrant untitled 1968 painting, a mosaic of blue brushstrokes edged in green, yellow and red, set on a red sole.Each is a MoMA Exclusive built on SUBU's familiar puffy…",
+     "url": "https://hypebeast.com/2026/12/subu-and-moma-turn-three-modern-art-icons-into-winter-slippers",
+     "source": "Hypebeast",
+     "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F17%2Fsubu-moma-design-store-art-slippers-vincent-van-gogh-the-starry-night-piet-mondrian-broadway-boogie-woogie-alma-woodsey-thomas-collaboration-release-info.jpg?w=800&cbr=1&q=90&fit=max",
+     "publishedAt": "2026-12-20T04:30:36.000Z",
+     "also": []
+    },
+    {
+     "id": "1p4dviz",
+     "title": "Snoop Dogg, Tori Kelly, Satoshi Fujihara and Ado Unite on the ‘Stranger Than Heaven’ Game Theme Song",
+     "summary": "SEGA and RGG Studio have officially released the main theme song for Stranger Than Heaven on major streaming platforms via 10K Projects.",
+     "more": "Arriving alongside an official lyric video featuring never-before-seen gameplay footage, the monumental crossover track unites a global quartet of vocalists: Snoop Dogg, Tori Kelly, Official HIGE DANdism frontman Satoshi Fujihara, and Ado — all of whom also appear as in-game characters.Produced by Pete Nappi and Jamil Kazmi and mixed by Derek “MixedByAli” Ali, the song was co-written by Fujihara, Snoop Dogg, Kelly, Nappi, Kazmi, Michael Pollack, and Amanda “kiddo” Ibanez, seamlessly merging diverse international styles to mirror the game’s ambitious scope across five cities and five distinct eras.The theme song dropped during the Stranger…",
+     "url": "https://hypebeast.com/2026/12/snoop-dogg-tori-kelly-satoshi-fujihara-official-hige-dandism-ado-stranger-than-heaven-official-video-game-theme-song-release-stream-info",
+     "source": "Hypebeast",
+     "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fsnoop-dogg-tori-kelly-satoshi-fujihara-official-hige-dandism-ado-stranger-than-heaven-official-video-game-theme-song-release-stream-info-0.jpg?w=800&cbr=1&q=90&fit=max",
+     "publishedAt": "2026-12-20T03:30:15.000Z",
+     "also": []
+    },
+    {
+     "id": "1ybfoe1",
+     "title": "Takahiro Miyashita Prints All Eight Rules of ‘Fight Club’ on a Number (N)ine Tee",
+     "summary": "The first two rules of Fight Club tell members to keep quiet about it. Takahiro Miyashita has put all eight in writing, right across the front of a Number (N)ine T-shirt.For the latest Number (N)ine by Takahiro Miyashita release, the designer set the rules in looping script beneath a serif “Fight Club Rules” heading.",
+     "more": "On the back, the shirt doubles as an ad for Paper Street Soap Co., the business Tyler Durden runs out of his dilapidated house in David Fincher’s 1999 film. The company name arches over a circular emblem, with a block of fine print underneath.Keiichi Nitta photographed Yukumo Egawa in both versions, black with white lettering and white with black lettering. The monochrome shots also reveal the lines of block text wrapping around each sleeve.Made in Japan from cotton, the NT-019 tee is listed at $245.10 USD on the label’s web store.",
+     "url": "https://hypebeast.com/2026/12/number-nine-takahiro-miyashita-fight-club-t-shirt-nt-019-release-info",
+     "source": "Hypebeast",
+     "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F19%2Fnn-fight-club-home.jpg?w=800&cbr=1&q=90&fit=max",
+     "publishedAt": "2026-12-20T03:10:12.000Z",
+     "also": []
+    },
+    {
+     "id": "8o5fms",
+     "title": "Saidah Belo-Osagie May Be New to ‘Saturday Night Live,’ but She’s True to New York",
+     "summary": "The new Season 52 cast member, who got her start skewering New York City gentrification on TikTok, has been an exciting addition to the late-night show’s lineup.",
+     "more": "",
+     "url": "https://www.vogue.com/article/saidah-belo-osagie-snl-season-52-interview",
+     "source": "Vogue",
+     "image": "https://assets.vogue.com/photos/6b2727318968f23dd6d5a153/master/pass/2307555729",
+     "publishedAt": "2026-12-20T00:57:29.000Z",
+     "also": []
+    },
     {
      "id": "69n0ll",
      "title": "Blake Lively’s Winter Handbags Are Not for the Faint of Heart",
@@ -1393,36 +1469,14 @@
      "also": []
     },
     {
-     "id": "udomf5",
-     "title": "New Arrivals From HBX: Human Made",
-     "summary": "Brand Information: In 2010, Japanese DJ and fashion designer NIGO® launched “HUMAN MADE” in partnership with Pharrell Williams. A lifestyle brand based on the concept of “The Future is in the Past,” HUMAN MADE products combine the best of vintage and street culture with excellent craftsmanship and unique graphics.",
-     "more": "Based on a casual American style, the brand has a wide range of tastes including workwear, military, sports, outdoor, and classic. Combined with a variety of streetwear, HUMAN MADE definitely has something tailor-made for you.Price Range: $15.00 USD - $1,165.00 USDWhere to Buy: Available now on HBX.",
-     "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-human-made-12",
-     "source": "Hypebeast",
-     "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2Fpolar-bear-fleece-jacket-beige-product-1-0d3d14a8_1797697862.jpg?w=800&cbr=1&q=90&fit=max",
-     "publishedAt": "2026-12-19T16:33:56.000Z",
-     "also": []
-    },
-    {
-     "id": "1l8z0t1",
-     "title": "Has Jacob Elordi Ever Looked More Australian?",
-     "summary": "Jacob Elordi has had quite the year in grooming. His latest haircut, debuted in Aspen with girlfriend Kendall Jenner, is a little closer to home.",
-     "more": "",
-     "url": "https://www.vogue.com/article/has-jacob-elordi-ever-looked-more-australian-2026-12-19",
-     "source": "Vogue",
-     "image": "https://assets.vogue.com/photos/6b26b2bd2156a2961e60bbff/master/pass/BGUS_3763561_036.jpg",
-     "publishedAt": "2026-12-19T17:00:00.000Z",
-     "also": []
-    },
-    {
-     "id": "owd3zc",
-     "title": "Jacques Marie Mage Turns Stanley Kubrick’s ‘A Clockwork Orange’ Into Eyewear",
-     "summary": "One of the smallest details in Jacques Marie Mage’s new eyewear collection comes from a bedspread.",
-     "more": "Look closely at the arms of the Ludovico and you’ll find the pattern from Alex DeLarge’s duvet in Stanley Kubrick’s 1971 film A Clockwork Orange engraved into the metal beneath the acetate.The glasses themselves belong to another character. For the Ludovico, the label took its cues from the thick black frames worn by Julian, the bodyguard played by David Prowse. Deep bevels give the rectangular rims a sculpted profile. The six colorways include “Shadow” with gray lenses and “Hickory” with amber lenses.Alex gets a more extreme silhouette.",
-     "url": "https://hypebeast.com/2026/12/jacques-marie-mage-stanley-kubrick-a-clockwork-orange-eyewear-release-info",
-     "source": "Hypebeast",
-     "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F19%2Fjmm-clockwork-orange-home.jpg?w=800&cbr=1&q=90&fit=max",
-     "publishedAt": "2026-12-19T16:29:30.000Z",
+     "id": "5ufl6w",
+     "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+     "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures.",
+     "more": "Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people advertising their clothes do not exist. A Guardian investigation has found the fashion retailer Asos has introduced some AI-generated models on its website without telling shoppers they are not real people.",
+     "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/1c9b166801e0c49e2bbada4d030d683e760d843c/0_334_1170_934/master/1170.jpg?width=700&quality=85&auto=format&fit=max&s=894f05fd3471e0b3e9bcfd102835fb1c",
+     "publishedAt": "2026-12-19T14:00:38.000Z",
      "also": []
     },
     {
@@ -1437,36 +1491,14 @@
      "also": []
     },
     {
-     "id": "wij15a",
-     "title": "The Air Force 1 That Doesn’t Wait for Clear Skies",
-     "summary": "White Air Force 1s have held down New York sidewalks for decades, but shifting forecasts leave room for a heavier option in the rotation. The Nike Air Force 1 Duckboot Low builds on that staple, retaining the familiar shape while adapting it for harsher conditions.",
-     "more": "Rather than replacing the classic court edition, it brings added grip to rainy commutes.The biggest updates sit underfoot and along the upper. Underneath, a rugged rubber outsole digs into slick pavement with durable, boot-like tread. Above the tan midsole, polished dark brown leather elevates the upper with intricate brogue detailing across the toe box. A pebbled Swoosh with heavy stitching rounds out the low-cut build, lending a dressed-up finish without losing its utilitarian edge. Sturdy as it looks, it still moves like a sneaker.",
-     "url": "https://hypebeast.com/2026/12/the-air-force-1-that-doesnt-wait-for-clear-skies",
-     "source": "Hypebeast",
-     "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F17%2Fthe-air-force-1-that-doesnt-wait-for-clear-skies-000.jpg?w=800&cbr=1&q=90&fit=max",
-     "publishedAt": "2026-12-19T16:00:17.000Z",
-     "also": []
-    },
-    {
-     "id": "5ufl6w",
-     "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
-     "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures.",
-     "more": "Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people advertising their clothes do not exist. A Guardian investigation has found the fashion retailer Asos has introduced some AI-generated models on its website without telling shoppers they are not real people.",
-     "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/1c9b166801e0c49e2bbada4d030d683e760d843c/0_334_1170_934/master/1170.jpg?width=700&quality=85&auto=format&fit=max&s=894f05fd3471e0b3e9bcfd102835fb1c",
-     "publishedAt": "2026-12-19T14:00:38.000Z",
-     "also": []
-    },
-    {
-     "id": "1dtufe9",
-     "title": "Nike’s Air Max 95 OG Big Bubble Is Getting New Heart-Covered Patent Leather Styles for Valentine’s Day",
-     "summary": "The 2027 releases have already started arriving at select international retailers.",
-     "more": "",
-     "url": "https://wwd.com/footwear-news/sneaker-news/nikes-air-max-95-og-big-bubble-valentines-day-ir5114-001-1239506814/",
-     "source": "WWD",
-     "image": "",
-     "publishedAt": "2026-12-19T19:00:23.000Z",
+     "id": "1sg4h58",
+     "title": "ICYMI: The Most Memorable Fashion Magazine Covers of 2026, House of Memoir Is Betting on Cultural Storytelling & Taffeta Is Back",
+     "summary": "In case you missed them, we’ve rounded up our most popular stories of the week to help you stay in the loop. No need to thank us — just toast a lavender lemonade in our honor when you’re discussing who did what over your mochi cheesecake.",
+     "more": "Related: The 26 Most Memorable Fashion Magazine Covers of 2026. Related: In a Crowded Fragrance Market, House of Memoir Is Betting on Cultural Storytelling. Related: Taffeta Is Back and Ready to Party. Related: Song of Skin Is Betting on Discovery to Stand Out in the Crowded K-Beauty Market. Related: POV Beauty’s CEO on Entering Sephora While Closing Its $15 Million Series A Round. Related: Shani Darden Wants You to Stop Getting All Your Skin-Care Advice From TikTok. Related: London Fashion Week’s Fall 2027 Schedule Has Arrived.",
+     "url": "https://fashionista.com/2026/12/fashion-news-you-need-to-know-december-19",
+     "source": "Fashionista",
+     "image": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwODEwOTY3/visuals-20.jpg?profile=rss",
+     "publishedAt": "2026-12-19T13:00:00.000Z",
      "also": []
     }
    ]
@@ -1479,278 +1511,278 @@
    "description": "What the world is searching for right now",
    "items": [
     {
-     "id": "32f5iw",
-     "title": "Zach Charbonnet ready to play in Week 15",
-     "summary": "Searches for “eagles vs seahawks” are spiking (500+ searches). Also making headlines: “Seahawks Week 15 injury report vs. Eagles: What fantasy football managers need to know about Zach Charbonnet's knee…”",
-     "more": "(ClutchPoints).",
-     "url": "https://uk.sports.yahoo.com/news/zach-charbonnet-ready-play-week-205753653.html",
-     "source": "Yahoo",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTxOu9OecmDQrgmJcRCaORyoApQXnK08wbhW9tGuJL8W5-MPRz5rfir0pWXQE",
-     "publishedAt": "2026-12-19T21:10:00.000Z",
+     "id": "1k5cx1j",
+     "title": "Saturday Week 15 Doubleheader: What We Learned from Seahawks-Eagles, Bears-Bills",
+     "summary": "Searches for “bears nfl standings” are spiking (50000+ searches). Also making headlines: “Fantasy football Week 15 inactives: Who's in and who's out?”",
+     "more": "(ESPN).",
+     "url": "https://www.nfl.com/news/saturday-week-15-doubleheader-what-we-learned-from-seahawks-eagles-bears-bills",
+     "source": "NFL.com",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyYSZkIkfM5VFxREBN5XWZ7gJ-NCiKn_Wd1bjngrJQucdtT3W1WLc1TvZTXxc",
+     "publishedAt": "2026-12-20T04:40:00.000Z",
      "also": [
       {
-       "source": "ClutchPoints",
-       "url": "https://clutchpoints.com/fantasy-sports/seahawks-week-15-injury-report-vs-eagles-what-fantasy-football-managers-need-to-know-about-zach-charbonnets-knee-issue",
-       "title": "Seahawks Week 15 injury report vs. Eagles: What fantasy football managers need to know about Zach Charbonnet's knee issue"
+       "source": "ESPN",
+       "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50809116/fantasy-football-injuries-nfl-week-15-inactive-active",
+       "title": "Fantasy football Week 15 inactives: Who's in and who's out?"
+      },
+      {
+       "source": "Fantasy Points",
+       "url": "https://www.fantasypoints.com/nfl/articles/2026/hansens-hints-2026-nfl-week-15-fantasy-breakdown",
+       "title": "Hansen's Hints: 2026 NFL Week 15 Fantasy Breakdown"
+      }
+     ],
+     "trend": {
+      "query": "bears nfl standings",
+      "traffic": 50000,
+      "trafficLabel": "50000+"
+     }
+    },
+    {
+     "id": "ljn1o",
+     "title": "Lakers Top Nuggets, Box Score Stats, Highlights for Jokic, Reaves, Top Players with Luka Out Injured",
+     "summary": "Searches for “los angeles lakers” are spiking (5000+ searches). Also making headlines: “Luka Dončić out for Lakers vs. Nuggets with calf contusion” (Silver Screen and Roll).",
+     "more": "",
+     "url": "https://bleacherreport.com/articles/25547209-lakers-top-nuggets-box-score-stats-highlights-jokic-reaves-top-players-luka-out-injured",
+     "source": "Bleacher Report",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3UgRiOX_uMAGYrz2S6WZSQqrfqkv7k41tBpVzfynmXbY7anX7H07t-NJapVs",
+     "publishedAt": "2026-12-20T05:00:00.000Z",
+     "also": [
+      {
+       "source": "Silver Screen and Roll",
+       "url": "https://www.silverscreenandroll.com/lakers-injury-report/130415/lakers-injury-report-luka-doncic-adou-thiero-calf-contusion-status-update-nuggets",
+       "title": "Luka Dončić out for Lakers vs. Nuggets with calf contusion"
+      },
+      {
+       "source": "USA Today",
+       "url": "https://www.usatoday.com/story/sports/nba/lakers/2026/12/19/luka-doncic-injury-update-lakers-nuggets/93314706007/",
+       "title": "Why are Los Angeles Lakers being cautious with Luka Doncic?"
+      }
+     ],
+     "trend": {
+      "query": "los angeles lakers",
+      "traffic": 5000,
+      "trafficLabel": "5000+"
+     }
+    },
+    {
+     "id": "1mg7d2c",
+     "title": "NFC North standings: How did the Bears game impact the Lions in the NFC playoff picture?",
+     "summary": "Searches for “chicago bears standings” are spiking (200+ searches). Also making headlines: “How the Chicago Bears can clinch a playoff spot this weekend: The possible scenarios” (NBC 5 Chicago).",
+     "more": "",
+     "url": "https://www.prideofdetroit.com/detroit-lions-nfl-playoffs/185598/lions-playoff-picture-bears-game-change-nfc-north-standings",
+     "source": "Pride Of Detroit",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCoSxBCKxrjHcQ9zHY-iYJ762Xy0T79gSUHGcZcrMsh5hGRJTui1arsRE3iIw",
+     "publishedAt": "2026-12-20T05:00:00.000Z",
+     "also": [
+      {
+       "source": "NBC 5 Chicago",
+       "url": "https://www.nbcchicago.com/news/local/how-the-chicago-bears-can-clinch-a-playoff-spot-this-weekend-the-possible-scenarios/4031226/",
+       "title": "How the Chicago Bears can clinch a playoff spot this weekend: The possible scenarios"
+      },
+      {
+       "source": "NFL.com",
+       "url": "https://www.nfl.com/videos/what-would-a-week-15-win-mean-for-the-bears-gmfb",
+       "title": "What would a Week 15 win mean for the Bears? | 'GMFB'"
+      },
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/athletic/7868140/2026/12/18/nfl-playoff-race-bears-vikings-lions-packers/",
+       "title": "2026 NFL playoff race: NFC North slugfest headlines high-stakes Week 15 - The Athletic"
+      }
+     ],
+     "trend": {
+      "query": "chicago bears standings",
+      "traffic": 200,
+      "trafficLabel": "200+"
+     }
+    },
+    {
+     "id": "tcowym",
+     "title": "The Nuggets are making moves for Nikola Jokić. Will the Warriors do the same for Stephen Curry?",
+     "summary": "Searches for “nikola jokić” are spiking (1000+ searches). Also making headlines: “New Nikola Jokic Rumors Reveal Warriors' Stance on Potential Steph Curry Partnership” (Bleacher Report).",
+     "more": "",
+     "url": "https://www.cbssports.com/nba/news/warriors-trade-rumors-nba-stephen-curry-nuggets-nikola-jokic/",
+     "source": "CBS Sports",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvOBG23jmWTqdgLFgfizq5WK-eHD4N0i7ivSUnKyhuM7r0Y7mWbn5m1oKkdoE",
+     "publishedAt": "2026-12-20T04:50:00.000Z",
+     "also": [
+      {
+       "source": "Bleacher Report",
+       "url": "https://bleacherreport.com/articles/25547047-new-nikola-jokic-rumors-reveal-warriors-stance-potential-steph-curry-partnership",
+       "title": "New Nikola Jokic Rumors Reveal Warriors' Stance on Potential Steph Curry Partnership"
+      },
+      {
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/nba/articles/report-warriors-believe-chances-land-230021460.html",
+       "title": "Report: Warriors 'believe' in their chances to land Nikola Jokic"
+      }
+     ],
+     "trend": {
+      "query": "nikola jokić",
+      "traffic": 1000,
+      "trafficLabel": "1000+"
+     }
+    },
+    {
+     "id": "segt3b",
+     "title": "Colman Domingo to class up Dwayne Johnson's \"motorcycle stuntman with dementia\" movie",
+     "summary": "Searches for “colman domingo” are spiking (500+ searches). Also making headlines: “Dwayne Johnson and Colman Domingo to Star in Greg Kewdar’s ‘Free Byrd’” (World of Reel).",
+     "more": "",
+     "url": "https://www.avclub.com/colman-domingo-dwayne-johnson-free-byrd-greg-kwedar-motorcyle-dementia-movie",
+     "source": "A.V. Club",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJsEvcMIdfzqTCE-qGKwlzm4m_N7CKsqcgnP2wehYya243xlIlGEITxibQ7O0",
+     "publishedAt": "2026-12-20T05:00:00.000Z",
+     "also": [
+      {
+       "source": "World of Reel",
+       "url": "https://www.worldofreel.com/blog/2026/12/18/dwayne-johnson-and-colman-domingo-to-star-in-greg-kewdars-free-byrd",
+       "title": "Dwayne Johnson and Colman Domingo to Star in Greg Kewdar’s ‘Free Byrd’"
+      },
+      {
+       "source": "AP News",
+       "url": "https://apnews.com/video/dwayne-johnson-reveals-colman-domingo-will-play-his-brother-in-free-byrd-4f3bf693199d4589a7a143b9b6c106cf",
+       "title": "Dwayne Johnson reveals Colman Domingo will play his brother in ‘Free Byrd’"
+      }
+     ],
+     "trend": {
+      "query": "colman domingo",
+      "traffic": 500,
+      "trafficLabel": "500+"
+     }
+    },
+    {
+     "id": "119pmyn",
+     "title": "Mavericks 128-107 Bulls (20 Dec, 2026) Game Recap",
+     "summary": "Searches for “cooper flagg” are spiking (500+ searches). Also making headlines: “Cooper Flagg Breaks LeBron James' NBA Record With 48-Point Game for Mavs Before 20th Birthday” (Bleacher Report).",
+     "more": "",
+     "url": "https://www.espn.co.uk/nba/recap/_/gameId/401910147",
+     "source": "ESPN",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH_ygkg689dDboG1gUhATIZeTfarBOxVjIpvhUBPbKxBqqQmagM-hdz7KWLIM",
+     "publishedAt": "2026-12-20T04:30:00.000Z",
+     "also": [
+      {
+       "source": "Bleacher Report",
+       "url": "https://bleacherreport.com/articles/25547192-cooper-flagg-breaks-lebron-james-nba-record-48-point-game-mavs-20th-birthday",
+       "title": "Cooper Flagg Breaks LeBron James' NBA Record With 48-Point Game for Mavs Before 20th Birthday"
       },
       {
        "source": "NBC Sports",
-       "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-18/myles-price-groin-cleared-for-week-15",
-       "title": "Myles Price (groin) cleared for Week 15"
-      },
-      {
-       "source": "ESPN",
-       "url": "https://www.espn.com.au/nfl/story/_/id/50812976/seahawks-zach-charbonnet-knee-set-face-eagles",
-       "title": "Seahawks' Zach Charbonnet set to face Eagles as knee issue not deemed serious"
+       "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-19/flagg-drops-season-high-48-points-vs-chicago",
+       "title": "Flagg drops season-high 48 points vs. Chicago"
       }
      ],
      "trend": {
-      "query": "eagles vs seahawks",
+      "query": "cooper flagg",
       "traffic": 500,
       "trafficLabel": "500+"
      }
     },
     {
-     "id": "4sk1yu",
-     "title": "Cam Young claims Jack Nicklaus gives him a hard time when he plays poorly at one PGA Tour event",
-     "summary": "Searches for “jack nicklaus” are spiking (2000+ searches). Also making headlines: “Five years of dominance: How Scottie Scheffler’s run stacks up against Tiger Woods” (PGA Tour).",
+     "id": "gs3v9r",
+     "title": "Christmas Day to bring Australia hot weather, showers and monsoonal conditions – depending on where you live",
+     "summary": "Searches for “tropical cyclone forecast” are spiking (2000+ searches). Also making headlines: “Outdoor Christmas plans up in the air, with wet weather on the way” (Brisbane Times).",
      "more": "",
-     "url": "https://uk.sports.yahoo.com/news/cam-young-claims-jack-nicklaus-183000233.html",
-     "source": "Yahoo",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTybbhOmdWCzwXrGUtVTdXoBblM3nX_Hk-kcEBzqNGOyHuqJKE0D7apH2KrArg",
-     "publishedAt": "2026-12-19T21:10:00.000Z",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/19/christmas-day-weather-sydney-melbourne-adelaide-perth-darwin-hobart-canberra-brisbane",
+     "source": "The Guardian",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSk69JF_5IX0-7hisWDFu7-7vkUULq9ptjMU4l8D8bGT6r9Jn8Sk85peLGyDs",
+     "publishedAt": "2026-12-20T04:50:00.000Z",
      "also": [
       {
-       "source": "HITC",
-       "url": "https://www.hitc.com/cam-young-claims-jack-nicklaus-gives-him-a-hard-time-when-he-plays-poorly-at-one-pga-tour-event/",
-       "title": "Cam Young claims Jack Nicklaus gives him a hard time when he plays poorly at one PGA Tour event"
+       "source": "Brisbane Times",
+       "url": "https://www.brisbanetimes.com.au/national/queensland/outdoor-christmas-plans-up-in-the-air-with-wet-weather-on-the-way-20261220-p61nrp.html",
+       "title": "Outdoor Christmas plans up in the air, with wet weather on the way"
       },
       {
-       "source": "PGA Tour",
-       "url": "https://www.pgatour.com/article/news/latest/2026/12/16/how-do-scottie-scheffler-and-tiger-woods-dominant-runs-compare",
-       "title": "Five years of dominance: How Scottie Scheffler’s run stacks up against Tiger Woods"
+       "source": "PerthNow",
+       "url": "https://www.perthnow.com.au/news/christmas/christmas-day-weather-in-perth-official-bureau-of-meteorology-forecast-tips-38c-sunny-conditions-c-23317417",
+       "title": "Perth’s official Christmas Day weather forecast revealed"
       }
      ],
      "trend": {
-      "query": "jack nicklaus",
+      "query": "tropical cyclone forecast",
       "traffic": 2000,
       "trafficLabel": "2000+"
      }
     },
     {
-     "id": "i0r86r",
-     "title": "How To Watch, Listen And Follow Seahawks at Eagles In Week 15 on Saturday, December 19",
-     "summary": "Searches for “seahawks vs eagles” are spiking (2000+ searches). Also making headlines: “NFL Saturday Week 15 preview: Jaxon Smith-Njigba tries to keep up record pace as Seahawks face Eagles” (Yahoo Sports).",
+     "id": "1jflp3h",
+     "title": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
+     "summary": "Searches for “nfl playoff picture” are spiking (10000+ searches). Also making headlines: “The Bills have clinched the AFC East and are in the driver’s seat for the 1 seed” (Buffalo Rumblings).",
      "more": "",
-     "url": "https://www.seahawks.com/news/how-to-watch-listen-and-follow-seahawks-at-eagles-in-week-15-on-saturday-december-19",
-     "source": "Seattle Seahawks",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIJyppDY5L-jy8F_yKLf3R-DoQbxX8UW-vhovLAnngaOua8KUplqSae2UM5YU",
-     "publishedAt": "2026-12-19T21:10:00.000Z",
+     "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15",
+     "source": "ESPN",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_X_Aus21-hjvsVxT_aI4l97QzPBKQFtrgqKEyKSrXHV0gC3ztrSC1kxLrBmI",
+     "publishedAt": "2026-12-20T04:40:00.000Z",
      "also": [
       {
-       "source": "Yahoo Sports",
-       "url": "https://sports.yahoo.com/nfl/article/nfl-saturday-week-15-preview-jaxon-smith-njigba-tries-to-keep-up-record-pace-as-seahawks-face-eagles-161012254.html",
-       "title": "NFL Saturday Week 15 preview: Jaxon Smith-Njigba tries to keep up record pace as Seahawks face Eagles"
+       "source": "Buffalo Rumblings",
+       "url": "https://www.buffalorumblings.com/buffalo-bills-nfl-playoffs/148149/bills-playoff-picture-buffalo-clinches-afc-east-standings",
+       "title": "The Bills have clinched the AFC East and are in the driver’s seat for the 1 seed"
       },
       {
-       "source": "TSN",
-       "url": "https://www.tsn.ca/nfl/article/defending-champion-seahawks-must-keep-playoff-hopes-alive-with-win-against-eagles-on-tsn/",
-       "title": "Defending champion Seahawks must keep playoff hopes alive with win against Eagles on TSN"
+       "source": "NBC Sports",
+       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/four-division-titles-could-be-clinched-with-three-weeks-left",
+       "title": "Four division titles could be clinched, with three weeks left"
       }
      ],
      "trend": {
-      "query": "seahawks vs eagles",
-      "traffic": 2000,
-      "trafficLabel": "2000+"
+      "query": "nfl playoff picture",
+      "traffic": 10000,
+      "trafficLabel": "10000+"
      }
     },
     {
-     "id": "1woe3dq",
-     "title": "Exclusive | Cher makes stunning move in troubled son Elijah Blue Allman's conservatorship case",
-     "summary": "Searches for “cher” are spiking (1000+ searches). Also making headlines: “Cher Makes Bold Move in Legal Fight Over Son Elijah Blue Allman” (AOL.com).",
+     "id": "f0lzwg",
+     "title": "Ashley Padilla recounts journey from Livermore to ‘Saturday Night Live’",
+     "summary": "Searches for “ashley padilla” are spiking (500+ searches). Also making headlines: “Ashley Padilla Reacts to the ‘Hate’ Directed at ‘SNL’” (Parade Magazine).",
      "more": "",
-     "url": "https://pagesix.com/2026/12/11/celebrity-news/cher-makes-stunning-move-in-troubled-son-elijah-blue-allmans-conservatorship-case/",
-     "source": "Page Six",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT6bSkZiX9fWvBt4ZqgvVjF1RRoLAps8ozwDw7XuthqL1JwFQdm2Pi04QPUTOg",
-     "publishedAt": "2026-12-19T21:10:00.000Z",
+     "url": "https://www.pleasantonweekly.com/ae/2026/12/18/ashley-padilla-recounts-journey-from-livermore-to-saturday-night-live/",
+     "source": "Pleasanton Weekly",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTF0kMjPwC8Fbdk4SmXkC8haD4zdlZtE2EUwMGfx1JNwdrFYnx2iX6wC2vbTHU",
+     "publishedAt": "2026-12-20T05:00:00.000Z",
      "also": [
       {
-       "source": "AOL.com",
-       "url": "https://www.aol.com/articles/cher-makes-bold-move-legal-223203000.html",
-       "title": "Cher Makes Bold Move in Legal Fight Over Son Elijah Blue Allman"
+       "source": "Parade Magazine",
+       "url": "https://parade.com/entertainment/ashley-padilla-reacts-to-the-hate-directed-at-snl",
+       "title": "Ashley Padilla Reacts to the ‘Hate’ Directed at ‘SNL’"
       },
       {
-       "source": "Reuters Connect",
-       "url": "https://www.reutersconnect.com/item/cher-has-withdrawn-her-conservatorship-bid-over-son-elijah-blue-allman/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMTYyMjg",
-       "title": "Licensable video: Cher has withdrawn her conservatorship bid over son Elijah Blue Allman"
+       "source": "Baltimore Sun",
+       "url": "https://www.baltimoresun.com/2026/12/08/ap-breakthrough-entertainer-ashley-padilla-is-one-good-reason-to-stay-home-on-saturday-nights/",
+       "title": "AP Breakthrough Entertainer: Ashley Padilla is one good reason to stay home on Saturday nights"
       }
      ],
      "trend": {
-      "query": "cher",
-      "traffic": 1000,
-      "trafficLabel": "1000+"
-     }
-    },
-    {
-     "id": "35q59i",
-     "title": "Avengers: Doomsday Audience Reviews: The Avengers Shine In A Movie As Chaotic As The Multiverse",
-     "summary": "Searches for “susan storm” are spiking (1000+ searches). Also making headlines: “'Avengers: Doomsday': There's a Comics Explanation for That Weird Vibe Between Namor and Sue Storm” (TheWrap).",
-     "more": "",
-     "url": "https://editorial.rottentomatoes.com/article/avengers-doomsday-audience-reviews/",
-     "source": "Rotten Tomatoes",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRXzLL6GA8opCTjV7T4B084rVkrvvpr_7uIq5QV79cHLKd_e6hf2DaRrjYdnjE",
-     "publishedAt": "2026-12-19T21:10:00.000Z",
-     "also": [
-      {
-       "source": "TheWrap",
-       "url": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-sue-storm-namor-relationship-explained/",
-       "title": "'Avengers: Doomsday': There's a Comics Explanation for That Weird Vibe Between Namor and Sue Storm"
-      },
-      {
-       "source": "The Dispatch",
-       "url": "https://thedispatch.com/article/avengers-doomsday-marvel-movie/",
-       "title": "Does Marvel Not See That Its New Stuff Sucks?"
-      }
-     ],
-     "trend": {
-      "query": "susan storm",
-      "traffic": 1000,
-      "trafficLabel": "1000+"
-     }
-    },
-    {
-     "id": "1wlfl1s",
-     "title": "Bad Boy Mowers Series Preview: Wisconsin Badgers vs. Auburn Tigers",
-     "summary": "Searches for “wisconsin vs auburn” are spiking (2000+ searches). Also making headlines: “Five Things to Know: Wisconsin to play Auburn in Nashville” (Wisconsin Badgers).",
-     "more": "",
-     "url": "https://247sports.com/college/wisconsin/article/wisconsin-badgers-greg-gard-auburn-tigers-bad-boy-mowers-series-294541634/",
-     "source": "247Sports",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT8rKLrM8bAGGIcgRO-RwPBeVf5jI75TmoAnzHXclHyySRFSMwxpT6jFw9YO4",
-     "publishedAt": "2026-12-19T21:00:00.000Z",
-     "also": [
-      {
-       "source": "Wisconsin Badgers",
-       "url": "https://uwbadgers.com/news/2026/12/17/mens-basketball-five-things-to-know-wisconsin-to-play-auburn-in-nashville",
-       "title": "Five Things to Know: Wisconsin to play Auburn in Nashville"
-      },
-      {
-       "source": "Milwaukee Journal Sentinel",
-       "url": "https://www.jsonline.com/story/sports/college/uw/2026/12/19/watch-wisconsin-vs-auburn-basketball-today-time-tv-streaming/93302945007/",
-       "title": "Watch Wisconsin vs Auburn basketball today; time, TV, streaming"
-      }
-     ],
-     "trend": {
-      "query": "wisconsin vs auburn",
-      "traffic": 2000,
-      "trafficLabel": "2000+"
-     }
-    },
-    {
-     "id": "y1ntqy",
-     "title": "Steve Sarkisian believes the dam is about to break for Texas WR Cam Coleman",
-     "summary": "Searches for “cam coleman” are spiking (500+ searches). Also making headlines: “Sarkisian: \"The dam's about to break\" with Cam Coleman” (On3).",
-     "more": "",
-     "url": "https://www.burntorangenation.com/texas-longhorns-football/109095/cam-coleman-steve-sarkisian-college-football-playoff",
-     "source": "Burnt Orange Nation",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR11g65XZxBUZqUrUALZdppmnzgFWFlK6nHZqG1GavGP86MZ1saRIdlQINQXls",
-     "publishedAt": "2026-12-19T21:10:00.000Z",
-     "also": [
-      {
-       "source": "On3",
-       "url": "https://www.on3.com/teams/texas-longhorns/news/sarkisian-the-dams-about-to-break-with-cam-coleman/",
-       "title": "Sarkisian: \"The dam's about to break\" with Cam Coleman"
-      },
-      {
-       "source": "roundtable.io",
-       "url": "https://roundtable.io/sports/ncaa/texas-longhorns/football/look-out-texas-longhorns-need-star-receiver-to-break-the-dam-in-playoffs",
-       "title": "'Look Out!' Texas Longhorns Need Star Receiver To 'Break The Dam' In Playoffs"
-      }
-     ],
-     "trend": {
-      "query": "cam coleman",
+      "query": "ashley padilla",
       "traffic": 500,
       "trafficLabel": "500+"
      }
     },
     {
-     "id": "1rjs0kq",
-     "title": "18 December - Update on Woolworths Services in Australia",
-     "summary": "Searches for “coles christmas shopping supply chain” are spiking (2000+ searches). Also making headlines: “Charities welcome surge in food donations amid Woolies cyber attack” (ABC News & Headlines – Australian Broadcasting Corporation).",
+     "id": "1xos7e0",
+     "title": "Government publishes data on foreign national convictions after legal challenge",
+     "summary": "Searches for “government migrant crime data” are spiking (1000+ searches). Also making headlines: “Conviction data by nationality: fact sheet” (GOV.UK).",
      "more": "",
-     "url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/18-December-Update-on-Woolworths-Services-Australia.html",
-     "source": "Woolworths Group",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRbGCz6PoniarbbZaLSE4VBSuSip9Naz3oukVphF94ndpkMB7DSzqDeyokOa88",
-     "publishedAt": "2026-12-19T21:00:00.000Z",
+     "url": "https://www.bbc.co.uk/news/articles/c6jd7d52y3v5o",
+     "source": "BBC",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPVjrYFd75q-PHQ13gwwjeDnShQiUiowJmDsiycFdHUxtUt82C4S4XSrCVzAI",
+     "publishedAt": "2026-12-20T03:30:00.000Z",
      "also": [
       {
-       "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-       "url": "https://www.abc.net.au/news/2026-12-19/charities-welcome-food-donations-amid-woolworths-cyber-attack/107516758",
-       "title": "Charities welcome surge in food donations amid Woolies cyber attack"
+       "source": "GOV.UK",
+       "url": "https://www.gov.uk/government/news/conviction-data-by-nationality-fact-sheet",
+       "title": "Conviction data by nationality: fact sheet"
       },
       {
-       "source": "The Australian",
-       "url": "https://www.theaustralian.com.au/business/retail/accc-prepares-emergency-grocery-exemption-as-rivals-reject-coles-christmas-crisis-plea/news-story/388ddc221fa37952b2d1b52ea24fc0f3",
-       "title": "‘Coles problem’: Rivals reject Christmas panic-buying truce"
+       "source": "The Times",
+       "url": "https://www.thetimes.com/uk/crime/article/foreign-nationals-crime-figures-rape-w0s32fgh6",
+       "title": "Crime data links foreign nationals to 1 in 4 rape convictions"
       }
      ],
      "trend": {
-      "query": "coles christmas shopping supply chain",
-      "traffic": 2000,
-      "trafficLabel": "2000+"
-     }
-    },
-    {
-     "id": "1vqd52y",
-     "title": "DII football championship: Live updates, score for Ferris State-Harding",
-     "summary": "Searches for “harding football” are spiking (2000+ searches). Also making headlines: “Detroit Cass Tech alum front and center as Ferris State goes for fifth title” (The Detroit News).",
-     "more": "",
-     "url": "https://www.ncaa.com/live-updates/football/d2/dii-football-championship-live-updates-score-ferris-state-harding",
-     "source": "NCAA.com",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRiSBB5MCI9CO-uJkErlKsg_RDg2MJEh1S4RFcAE4K4KeqxbqFyo6HV9BmylsM",
-     "publishedAt": "2026-12-19T21:00:00.000Z",
-     "also": [
-      {
-       "source": "The Detroit News",
-       "url": "https://www.detroitnews.com/story/sports/college/2026/12/18/ferris-state-detroit-jarvis-windom-division-2-national-championship-game-harding/93291019007/",
-       "title": "Detroit Cass Tech alum front and center as Ferris State goes for fifth title"
-      },
-      {
-       "source": "MLive.com",
-       "url": "https://www.mlive.com/sports/2026/12/planes-buses-and-bulldog-pride-ferris-state-superfans-head-to-texas-for-title-game.html",
-       "title": "Planes, buses and Bulldog pride: Ferris State superfans head to Texas for title game"
-      }
-     ],
-     "trend": {
-      "query": "harding football",
-      "traffic": 2000,
-      "trafficLabel": "2000+"
-     }
-    },
-    {
-     "id": "ajqgv9",
-     "title": "How to watch Lindale vs. Stephenville in 4A Division I football state championship",
-     "summary": "Searches for “stephenville football” are spiking (200+ searches). Also making headlines: “UNDER THE LIGHTS: Lindale Eagles eye first state championship in school history” (cbs19.tv).",
-     "more": "",
-     "url": "https://www.ketk.com/sports/high-school-football/how-to-watch-lindale-vs-stephenville-in-4a-division-i-football-state-championship/",
-     "source": "KETK.com",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7kdrwkTerOjVot0275OTPq0PPHtCqKg_tP3aqf8Yp4uh5cYFxyBPK8vQUBnU",
-     "publishedAt": "2026-12-19T21:10:00.000Z",
-     "also": [
-      {
-       "source": "cbs19.tv",
-       "url": "https://www.cbs19.tv/video/sports/high-school/under-the-lights/lindale-eagles-eye/501-83e25077-e07b-4037-acb2-a8b837cc61bd",
-       "title": "UNDER THE LIGHTS: Lindale Eagles eye first state championship in school history"
-      },
-      {
-       "source": "Tyler Morning Telegraph",
-       "url": "https://tylerpaper.com/2026/12/16/meet-the-coordinators-matt-cochran-leads-the-lindale-offense-chad-cooper-guides-the-eagle-defense/",
-       "title": "Meet the Coordinators: Matt Cochran leads the Lindale offense, Chad Cooper guides the Eagle defense"
-      }
-     ],
-     "trend": {
-      "query": "stephenville football",
-      "traffic": 200,
-      "trafficLabel": "200+"
+      "query": "government migrant crime data",
+      "traffic": 1000,
+      "trafficLabel": "1000+"
      }
     }
    ]
@@ -1787,6 +1819,23 @@
        "source": "Cointelegraph",
        "url": "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone",
        "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft"
+      }
+     ]
+    },
+    {
+     "id": "lsibl8",
+     "title": "Jack Dorsey's Block to Pay Nearly $1 Billion Over Cash App's Money-Laundering Failures",
+     "summary": "Prosecutors say the Cash App maker willfully gutted its anti-money-laundering controls, letting fraud, trafficking proceeds and illicit Bitcoin flows move through the app for years.",
+     "more": "",
+     "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+     "source": "Decrypt",
+     "image": "https://cdn.decrypt.co/wp-content/uploads/2025/07/jack-dorsey-twitter-square-bitcoin-decrypt-style-gID_7.jpg",
+     "publishedAt": "2026-12-17T22:41:13.000Z",
+     "also": [
+      {
+       "source": "Cointelegraph",
+       "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures",
+       "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures"
       }
      ]
     },
@@ -1857,17 +1906,6 @@
      "also": []
     },
     {
-     "id": "1y6s02j",
-     "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-     "summary": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
-     "more": "",
-     "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations",
-     "source": "Cointelegraph",
-     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg",
-     "publishedAt": "2026-12-18T20:49:01.000Z",
-     "also": []
-    },
-    {
      "id": "1gc2ygt",
      "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
      "summary": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s customers.",
@@ -1888,6 +1926,45 @@
    "description": "Climate change, energy and nature",
    "items": [
     {
+     "id": "lseo38",
+     "title": "Prince William set to visit Australia for first time in 13 years as Sydney named Earthshot prize host",
+     "summary": "Kylie Minogue, Jacinda Ardern and Robert Irwin welcome announcement amid global push for environmental leadership. Get our breaking news email, free app or daily news podcast.",
+     "more": "Prince William is expected to visit Australia next year for the first time in more than a decade after Sydney was unveiled as host city for the royal’s prestigious environmental prize. William on Sunday revealed Sydney had been picked to host the 2027 Earthshot prize, an award founded by the prince that gives winners grants to continue their environmental work.",
+     "url": "https://www.theguardian.com/environment/2026/dec/20/prince-william-announces-sydney-2027-host-earthshot-prize-environment-conservation",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/2779b51bbeeed458477a893a8d4bc6ee1d52447c/278_0_2777_2221/master/2777.jpg?width=700&quality=85&auto=format&fit=max&s=b1b14cf0e0e0bd75ef8335bc9598ad78",
+     "publishedAt": "2026-12-20T03:07:36.000Z",
+     "also": [
+      {
+       "source": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+       "title": "Sydney to host William's environmental Earthshot Prize in 2027"
+      }
+     ]
+    },
+    {
+     "id": "1xhiw8t",
+     "title": "Discovering birdsong's secret language during my painful year",
+     "summary": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f7d4/live/8eabfb90-fa41-11f1-857b-116d6e26972c.jpg",
+     "publishedAt": "2026-12-20T00:17:49.000Z",
+     "also": []
+    },
+    {
+     "id": "vq2sjk",
+     "title": "How far back in time do you have to go to find an Australia as hot as 2026? Ancient trees offer clues",
+     "summary": "Scientists use Tasmanian pines to reveal 2,000 years of temperatures, but say it could be more than 100,000 years since the country was this warm.",
+     "more": "Get our breaking news email, free app or daily news podcast. Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr Kathryn Allen tramped through the Tasmanian wilderness, she knew they still held secrets. “It’s logical. They’re out there growing and they care about the rainfall and the temperatures,” says Allen, a scientist at the University of Tasmania interested in the climates of the past. Since the 1970s, a handful of scientists including Allen have been collecting samples of Tasmania’s ancient trees like the Huon and King Billy pines – some while they were still alive and some that…",
+     "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/6ce34bd8316cbd78b881ffd4be7974665fafff9f/126_0_3780_3024/master/3780.jpg?width=700&quality=85&auto=format&fit=max&s=34cb9440de1d6fb13ee0c3e059f52924",
+     "publishedAt": "2026-12-19T23:43:01.000Z",
+     "also": []
+    },
+    {
      "id": "1xuxwga",
      "title": "Wales' longest drought in 20 years comes to an end",
      "summary": "Parts of the country were under drought status for a total of 148 days.",
@@ -1896,17 +1973,6 @@
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8b68/live/37bfd650-8654-11f1-8bc3-95f8c3a93002.jpg",
      "publishedAt": "2026-12-19T19:17:14.000Z",
-     "also": []
-    },
-    {
-     "id": "vq2sjk",
-     "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
-     "summary": "Scientists have used growth rings from Huon and King Billy pines to reconstruct 2,000 years of Tasmanian summer temperatures, revealing an unprecedented recent increase.",
-     "more": "Get our breaking news email, free app or daily news podcast. Some of the trees were long dead, lying where they fell hundreds or even thousands of years ago. But as Dr Kathryn Allen tramped through the Tasmanian wilderness, she knew they still held secrets. “It’s logical. They’re out there growing and they care about the rainfall and the temperatures,” says Allen, a scientist at the University of Tasmania interested in the climates of the past. Since the 1970s, a handful of scientists including Allen have been collecting samples of Tasmania’s ancient trees like the Huon and King Billy pines – some while they were still alive and some that…",
-     "url": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/6ce34bd8316cbd78b881ffd4be7974665fafff9f/126_0_3780_3024/master/3780.jpg?width=700&quality=85&auto=format&fit=max&s=34cb9440de1d6fb13ee0c3e059f52924",
-     "publishedAt": "2026-12-19T19:00:45.000Z",
      "also": []
     },
     {
@@ -1932,28 +1998,6 @@
      "also": []
     },
     {
-     "id": "xhm3yp",
-     "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-     "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/68f9/live/c6b55a90-fb77-11f1-83aa-1be806eb3ef7.jpg",
-     "publishedAt": "2026-12-19T13:01:23.000Z",
-     "also": []
-    },
-    {
-     "id": "1p0aai",
-     "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-     "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay. A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño.",
-     "more": "The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries, causing devastating floods in some areas and severe droughts, record heat and wildfires in others.",
-     "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/fff9b22904fe63977fc7baedd48818fde0425f3a/557_0_5574_4459/master/5574.jpg?width=700&quality=85&auto=format&fit=max&s=f346874c776ea9e197aeed4b72561d3d",
-     "publishedAt": "2026-12-19T06:49:56.000Z",
-     "also": []
-    },
-    {
      "id": "288z7t",
      "title": "Scientists discover first new land mammal in the US for 88 years",
      "summary": "Tiny shrew has probably been around since Pleistocene era, scientists say, and is thriving in Colorado mountains. Scientists have discovered the first new US land mammal in more than 80 years – a species of shrew, previously unknown to biology – in the remote San Juan mountains of south-west Colorado.",
@@ -1965,17 +2009,6 @@
      "also": []
     },
     {
-     "id": "ba5aga",
-     "title": "Designs sought for new public art trail",
-     "summary": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4f42/live/d0581400-fad4-11f1-9a3b-5d1eca5dc5f4.jpg",
-     "publishedAt": "2026-12-19T11:22:34.000Z",
-     "also": []
-    },
-    {
      "id": "150ubbi",
      "title": "Congress’ long-awaited farm bill is filled with climate trade-offs",
      "summary": "Congress on Friday passed the nation’s first new farm bill in eight years, ending a protracted political stalemate over legislation that shapes everything from what American farmers grow to how millions of households put food on the table.",
@@ -1984,6 +2017,17 @@
      "source": "Grist",
      "image": "https://grist.org/wp-content/uploads/2026/12/GettyImages-1084681850.jpg",
      "publishedAt": "2026-12-18T19:04:40.000Z",
+     "also": []
+    },
+    {
+     "id": "ba5aga",
+     "title": "Designs sought for new public art trail",
+     "summary": "Artists are being invited to submit designs for Jersey Zoo's new public art trail.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/cq1k999ympgro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4f42/live/d0581400-fad4-11f1-9a3b-5d1eca5dc5f4.jpg",
+     "publishedAt": "2026-12-19T11:22:34.000Z",
      "also": []
     },
     {
@@ -2005,6 +2049,7 @@
   "failed": 4
  },
  "days": [
+  "2026-12-20",
   "2026-12-19",
   "2026-12-18",
   "2026-12-17",
