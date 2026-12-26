@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T17:44:30.174Z",
+ "generatedAt": "2026-12-26T22:01:24.634Z",
  "date": "2026-12-26",
  "categories": [
   {
@@ -9,6 +9,50 @@
    "color": "#3b82f6",
    "description": "Top headlines from around the globe",
    "items": [
+    {
+     "id": "1h70m1t",
+     "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+     "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
+     "publishedAt": "2026-12-26T20:45:16.000Z",
+     "also": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+       "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria"
+      },
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+       "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days"
+      }
+     ]
+    },
+    {
+     "id": "r4pp9y",
+     "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+     "summary": "The truce, negotiated by the Trump administration, was the first of three planned for the holiday season.",
+     "more": "",
+     "url": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+     "source": "The New York Times",
+     "image": "https://static01.nyt.com/images/2026/01/25/multimedia/25int-ukraine-strike-kcvt/25int-ukraine-strike-kcvt-mediumSquareAt3X.jpg",
+     "publishedAt": "2026-12-26T17:51:00.000Z",
+     "also": [
+      {
+       "source": "The Guardian",
+       "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+       "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says"
+      },
+      {
+       "source": "NPR",
+       "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+       "title": "Russia hits Kyiv with missiles after Christmas truce ends"
+      }
+     ]
+    },
     {
      "id": "plgrcn",
      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
@@ -28,28 +72,23 @@
        "source": "The Guardian",
        "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military",
        "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence"
-      },
-      {
-       "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-       "title": "Chad says 56 soldiers killed in Boko Haram attack"
       }
      ]
     },
     {
-     "id": "3fcse8",
-     "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau",
-     "summary": "",
+     "id": "1va312w",
+     "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+     "summary": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
      "more": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-     "source": "Al Jazeera",
+     "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+     "source": "The New York Times",
      "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-pakistan-al-jazeera-gvhl/26int-pakistan-al-jazeera-gvhl-mediumSquareAt3X.jpg",
-     "publishedAt": "2026-12-26T15:46:05.000Z",
+     "publishedAt": "2026-12-26T10:54:18.000Z",
      "also": [
       {
-       "source": "The New York Times",
-       "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
-       "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau"
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
+       "title": "Al Jazeera responds to Pakistan’s closure of its Islamabad bureau"
       },
       {
        "source": "The Guardian",
@@ -59,19 +98,53 @@
      ]
     },
     {
-     "id": "jlbdl4",
-     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-     "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+     "id": "ynyvbu",
+     "title": "Poland and Finland report new Russian military airspace violations",
+     "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries.",
      "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
-     "publishedAt": "2026-12-26T16:48:08.000Z",
+     "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+     "source": "Al Jazeera",
+     "image": "https://i.guim.co.uk/img/media/26eda609d8ab78542c224729eec2679aac512315/110_0_1000_800/master/1000.jpg?width=700&quality=85&auto=format&fit=max&s=9c0c7034c9a839e95f40e17076f525b1",
+     "publishedAt": "2026-12-26T21:25:48.000Z",
      "also": [
       {
        "source": "The Guardian",
        "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland",
        "title": "Nato to bolster defences after suspected Russian missile shot down over Finland"
+      }
+     ]
+    },
+    {
+     "id": "5d8bfc",
+     "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+     "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
+     "publishedAt": "2026-12-26T18:27:47.000Z",
+     "also": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss",
+       "title": "Hezbollah supporters block Beirut airport road as protests resume"
+      }
+     ]
+    },
+    {
+     "id": "1jm04z3",
+     "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+     "summary": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
+     "more": "",
+     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
+     "source": "The New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-iraq-militia-warning-zbvt/26int-iraq-militia-warning-zbvt-mediumSquareAt3X.jpg",
+     "publishedAt": "2026-12-26T18:51:15.000Z",
+     "also": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
+       "title": "Iraq on high alert after Kataib Hezbollah threatens US embassy"
       }
      ]
     },
@@ -88,53 +161,19 @@
       {
        "source": "Al Jazeera",
        "url": "https://www.aljazeera.com/news/2026/12/26/israeli-attacks-on-gaza-kill-at-least-four-palestinians-wound-girl?traffic_source=rss",
-       "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl"
+       "title": "Israeli attacks on Gaza kill at least 11 Palestinians, including child"
       }
      ]
     },
     {
-     "id": "wtjapg",
-     "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-     "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+     "id": "kxy032",
+     "title": "Hand signal saves pregnant domestic abuse victim in the UK",
+     "summary": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger.",
      "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg",
-     "publishedAt": "2026-12-26T16:14:23.000Z",
-     "also": [
-      {
-       "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss",
-       "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return"
-      }
-     ]
-    },
-    {
-     "id": "p5c5od",
-     "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-     "summary": "The police said they were investigating what set off the stampede after a large crowd gathered in the city of Calabar expecting to receive food and holiday packages.",
-     "more": "",
-     "url": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-     "source": "The New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-nigeria-1-pvfk/25int-nigeria-1-pvfk-mediumSquareAt3X.jpg",
-     "publishedAt": "2026-12-26T15:45:54.000Z",
-     "also": [
-      {
-       "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
-       "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days"
-      }
-     ]
-    },
-    {
-     "id": "1jm04z3",
-     "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
-     "summary": "The threat from Kataib Hezbollah escalated the armed group’s dispute with the United States and the Iraqi government, which has moved to disarm militias in the country.",
-     "more": "",
-     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/iran-allied-militia-warns-residents-near-us-embassy-in-iraq-to-evacuate.html",
-     "source": "The New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-iraq-militia-warning-zbvt/26int-iraq-militia-warning-zbvt-mediumSquareAt3X.jpg",
-     "publishedAt": "2026-12-26T16:53:01.000Z",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+     "source": "Al Jazeera",
+     "image": "",
+     "publishedAt": "2026-12-26T21:21:51.000Z",
      "also": []
     },
     {
@@ -153,34 +192,6 @@
        "title": "Rescuers search for survivors after deadly Ecuador landslides"
       }
      ]
-    },
-    {
-     "id": "1ro28bt",
-     "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel",
-     "summary": "Right-wing supporters of Benjamin Netanyahu, the former prime minister, were expected to protest in Tel Aviv on Saturday. Previous rallies have devolved into violence and anti-Arab attacks.",
-     "more": "",
-     "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-     "source": "The New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/26/multimedia/26int-israel-protests-jbcm/26int-israel-protests-jbcm-mediumSquareAt3X.jpg",
-     "publishedAt": "2026-12-26T15:37:45.000Z",
-     "also": []
-    },
-    {
-     "id": "101w8k2",
-     "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
-     "summary": "South African fitness influencer Sbahle Mpisane, known as ‘FitnessBunnie’ on social media, was found stabbed to death.",
-     "more": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
-     "source": "Al Jazeera",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
-     "publishedAt": "2026-12-26T13:42:22.000Z",
-     "also": [
-      {
-       "source": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-       "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg"
-      }
-     ]
     }
    ]
   },
@@ -192,47 +203,69 @@
    "description": "Gadgets, apps, startups and big tech",
    "items": [
     {
-     "id": "1cwl31r",
-     "title": "15 weird and rare phones you've probably never heard of",
-     "summary": "Before phone design was so standardized, we saw a lot of crazy devices that had unique features and designs.",
+     "id": "1x4k5p5",
+     "title": "The reason why your PlayStation 5 has so many firmware updates",
+     "summary": "It might seem like your PlayStation 5 is getting way more firmware updates than it needs, but Sony pushes them to your console for several good reasons.",
      "more": "",
-     "url": "https://www.engadget.com/2352434/weird-rare-phones-never-heard-of/",
+     "url": "https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/",
      "source": "Engadget",
-     "image": "https://www.engadget.com/img/gallery/15-weird-and-rare-phones-youve-probably-never-heard-of/l-intro-1797531697.jpg",
-     "publishedAt": "2026-12-26T17:15:00.000Z",
+     "image": "https://www.engadget.com/img/gallery/the-reason-why-your-playstation-5-has-so-many-firmware-updates/l-intro-1797872174.jpg",
+     "publishedAt": "2026-12-26T21:30:00.000Z",
      "also": []
     },
     {
-     "id": "axw67k",
-     "title": "How much electricity can a 6kW solar power system produce for your home?",
-     "summary": "You have helpful tools at your disposal to understand the level of output to expect from a 6kW solar array and how much you can actually use.",
+     "id": "1icuiq3",
+     "title": "Here's how much SiriusXM cost in 2020 vs. 2026",
+     "summary": "The price of SiriusXM has gone up since 2020, but you can still save by taking advantage of trials, snagging promotions and doing some simple negotiating.",
      "more": "",
-     "url": "https://www.engadget.com/2352602/how-much-6kw-solar-power-system-produce-for-home/",
+     "url": "https://www.engadget.com/2352886/how-much-siriusxm-cost-2020-vs-2026/",
      "source": "Engadget",
-     "image": "https://www.engadget.com/img/gallery/how-much-electricity-can-a-6kw-solar-power-system-produce-for-your-home/l-intro-1797374635.jpg",
-     "publishedAt": "2026-12-26T17:15:00.000Z",
+     "image": "https://www.engadget.com/img/gallery/heres-how-much-siriusxm-cost-in-2020-vs-2026/l-intro-1797267100.jpg",
+     "publishedAt": "2026-12-26T21:15:00.000Z",
      "also": []
     },
     {
-     "id": "12zh3qe",
-     "title": "Protect your phone's SIM card in only a few simple steps",
-     "summary": "Thieves can pull a SIM card in seconds, and your number goes with it. See what a few minutes of setup can do, where it falls short and what to watch for.",
+     "id": "irxfc7",
+     "title": "5 of the most valuable vintage gadgets ever sold",
+     "summary": "Some vintage tech is destined to be forgotten, but standout items can fetch many thousands of dollars from enthusiasts and collectors.",
      "more": "",
-     "url": "https://www.engadget.com/2352598/protect-phone-sim-card-simple-steps/",
+     "url": "https://www.engadget.com/2354316/most-valuable-vintage-gadgets/",
      "source": "Engadget",
-     "image": "https://www.engadget.com/img/gallery/protect-your-phones-sim-card-in-only-a-few-simple-steps/l-intro-1797444528.jpg",
-     "publishedAt": "2026-12-26T17:00:00.000Z",
+     "image": "https://www.engadget.com/img/gallery/5-of-the-most-valuable-vintage-gadgets-ever-sold/l-intro-1797610780.jpg",
+     "publishedAt": "2026-12-26T21:15:00.000Z",
      "also": []
     },
     {
-     "id": "1345m1f",
-     "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-     "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+     "id": "1wp8j4v",
+     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+     "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
      "more": "",
-     "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
      "source": "TechCrunch",
      "image": "",
-     "publishedAt": "2026-12-26T16:00:00.000Z",
+     "publishedAt": "2026-12-26T21:30:32.000Z",
+     "also": []
+    },
+    {
+     "id": "e5tzu9",
+     "title": "It’s a tough time for influencers",
+     "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
+     "more": "",
+     "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+     "source": "TechCrunch",
+     "image": "",
+     "publishedAt": "2026-12-26T20:56:38.000Z",
+     "also": []
+    },
+    {
+     "id": "3qx544",
+     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+     "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+     "more": "",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+     "source": "TechCrunch",
+     "image": "",
+     "publishedAt": "2026-12-26T18:25:12.000Z",
      "also": []
     },
     {
@@ -269,17 +302,6 @@
      "also": []
     },
     {
-     "id": "1i4o83t",
-     "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-     "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town.",
-     "more": "I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC",
-     "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2228882579.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "publishedAt": "2026-12-26T12:00:00.000Z",
-     "also": []
-    },
-    {
      "id": "15vstbl",
      "title": "Uuna Tek iAuto Real-Pen Handwriting Machine Review",
      "summary": "The Uuna Tek iAuto Handwriting Machine uses a real pen and programmable randomness to make totally convincing handwriting. If only it wasn’t such a pain to use.",
@@ -288,17 +310,6 @@
      "source": "Wired",
      "image": "https://media.wired.com/photos/6b2b23b3f54d0ec61f6d1702/master/pass/Review--Uuna-Tek-iAuto-Real-Pen-Handwriting-Machine.jpg",
      "publishedAt": "2026-12-26T11:00:00.000Z",
-     "also": []
-    },
-    {
-     "id": "1swpfa",
-     "title": "A look back at the European unicorns of 2026",
-     "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-     "more": "",
-     "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-     "source": "TechCrunch",
-     "image": "",
-     "publishedAt": "2026-12-25T23:45:00.000Z",
      "also": []
     }
    ]
@@ -311,14 +322,25 @@
    "description": "Artificial intelligence, models and research",
    "items": [
     {
-     "id": "1b8a9xr",
-     "title": "2026 was the year AI pace-quitting became a thing",
-     "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+     "id": "1wp8j4v",
+     "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+     "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
      "more": "",
-     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
      "source": "TechCrunch",
      "image": "",
-     "publishedAt": "2026-12-25T23:25:29.000Z",
+     "publishedAt": "2026-12-26T21:30:32.000Z",
+     "also": []
+    },
+    {
+     "id": "3qx544",
+     "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+     "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+     "more": "",
+     "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+     "source": "TechCrunch",
+     "image": "",
+     "publishedAt": "2026-12-26T18:25:12.000Z",
      "also": []
     },
     {
@@ -333,6 +355,17 @@
      "also": []
     },
     {
+     "id": "1b8a9xr",
+     "title": "2026 was the year AI pace-quitting became a thing",
+     "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+     "more": "",
+     "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+     "source": "TechCrunch",
+     "image": "",
+     "publishedAt": "2026-12-25T23:25:29.000Z",
+     "also": []
+    },
+    {
      "id": "dim32x",
      "title": "AI is giving people an extreme case of future shock",
      "summary": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son.",
@@ -344,32 +377,21 @@
      "also": []
     },
     {
-     "id": "2eoqpu",
-     "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-     "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-     "more": "",
-     "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-     "source": "TechCrunch",
+     "id": "3d984z",
+     "title": "Friend’s AI pendant is now $999 per month",
+     "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices.",
+     "more": "Friend has now been redesigned as a \"much more premium experience,\" according",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+     "source": "The Verge",
      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Friend-AI-pendant.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "publishedAt": "2026-12-22T21:13:30.000Z",
+     "publishedAt": "2026-12-23T14:03:21.000Z",
      "also": [
       {
-       "source": "The Verge",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-       "title": "Friend’s AI pendant is now $999 per month"
+       "source": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month"
       }
      ]
-    },
-    {
-     "id": "11zarff",
-     "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-     "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
-     "more": "OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
-     "publishedAt": "2026-12-24T18:00:00.000Z",
-     "also": []
     },
     {
      "id": "1rb827r",
@@ -380,6 +402,17 @@
      "source": "Ars Technica",
      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307262680-1152x648-1798048705.jpg",
      "publishedAt": "2026-12-23T18:30:32.000Z",
+     "also": []
+    },
+    {
+     "id": "11zarff",
+     "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+     "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
+     "more": "OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
+     "publishedAt": "2026-12-24T18:00:00.000Z",
      "also": []
     },
     {
@@ -403,28 +436,6 @@
      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2170149237-1152x648.jpg",
      "publishedAt": "2026-12-23T17:22:03.000Z",
      "also": []
-    },
-    {
-     "id": "198o4n1",
-     "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-     "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-     "more": "",
-     "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-     "source": "TechCrunch",
-     "image": "",
-     "publishedAt": "2026-12-24T22:32:42.000Z",
-     "also": []
-    },
-    {
-     "id": "1akoxvd",
-     "title": "US AI regulations, from principles to (a lack of) actions",
-     "summary": "Should the US regulate artificial intelligence software? And if so, to what end? It's a question deeply tied to national politics right now, as the Trump administration's anti-regulatory approach is running headlong into a new Congress demanding accountability.",
-     "more": "Meanwhile, states are trying to make up for the lack of federal action, and the Nvidia scandal continues to dominate the news. It didn't have to be like this, and we don't even have to look to the EU for an alternative approach. During the Biden administration, the White House provided a roadmap for an AI Bill of Rights and later issued executive orders shaped by that document. Even though the Trump administration disavowed this approach, the document remains influential. To better understand the motivations behind it and how the landscape has changed since, we were lucky to have Dr. Alondra Nelson of the Institute for Advanced Study appear…",
-     "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-     "source": "Ars Technica",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg",
-     "publishedAt": "2026-12-23T16:01:07.000Z",
-     "also": []
     }
    ]
   },
@@ -437,13 +448,24 @@
    "items": [
     {
      "id": "1o5urid",
-     "title": "Boxing Day sales off to steady start, early data suggests",
-     "summary": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
+     "title": "Boxing Day sales footfall down 11% year on year",
+     "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
      "more": "",
      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a6dd/live/8fccf430-014d-11f2-b462-6bbda1ac84cb.jpg",
-     "publishedAt": "2026-12-26T16:51:44.000Z",
+     "publishedAt": "2026-12-26T18:08:04.000Z",
+     "also": []
+    },
+    {
+     "id": "1o7gzpc",
+     "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+     "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+     "more": "",
+     "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+     "source": "CNBC",
+     "image": "",
+     "publishedAt": "2026-12-26T21:04:40.000Z",
      "also": []
     },
     {
@@ -455,17 +477,6 @@
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/1048578551343dfe2f01d20476f2e4169c594b43/0_0_3344_2677/master/3344.jpg?width=700&quality=85&auto=format&fit=max&s=130e65f353d4cee56bbbbc95d9ae1e77",
      "publishedAt": "2026-12-26T15:15:50.000Z",
-     "also": []
-    },
-    {
-     "id": "1o7gzpc",
-     "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-     "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
-     "more": "",
-     "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-     "source": "CNBC",
-     "image": "",
-     "publishedAt": "2026-12-26T17:15:53.000Z",
      "also": []
     },
     {
@@ -524,17 +535,6 @@
      "also": []
     },
     {
-     "id": "13as0vl",
-     "title": "Buffett's children remain in control at Berkshire... for now",
-     "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
-     "more": "",
-     "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-     "source": "CNBC",
-     "image": "",
-     "publishedAt": "2026-12-26T13:52:10.000Z",
-     "also": []
-    },
-    {
      "id": "1xr5ova",
      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
@@ -543,6 +543,17 @@
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
      "publishedAt": "2026-12-26T09:50:53.000Z",
+     "also": []
+    },
+    {
+     "id": "13as0vl",
+     "title": "Buffett's children remain in control at Berkshire... for now",
+     "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
+     "more": "",
+     "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+     "source": "CNBC",
+     "image": "",
+     "publishedAt": "2026-12-26T13:52:10.000Z",
      "also": []
     }
    ]
@@ -588,6 +599,17 @@
      "also": []
     },
     {
+     "id": "1lw5a6s",
+     "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+     "summary": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code.",
+     "more": "Experts believe the proof is highly likely to be correct, but no human fully understands it yet. The achievement could usher in a new era of AI-assisted mathematical discovery.",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+     "source": "ScienceDaily",
+     "image": "",
+     "publishedAt": "2026-12-26T17:47:54.000Z",
+     "also": []
+    },
+    {
      "id": "16bysrc",
      "title": "Don't miss the moon, Jupiter and Mars complete a stunning celestial lineup tonight",
      "summary": "Don't miss the moon shining close to Jupiter on the evening of Dec. 26 through Dec.27, as the bright star Regulus and Mars line up, creating a gorgeous naked-eye display.",
@@ -596,6 +618,17 @@
      "source": "Space.com",
      "image": "https://cdn.mos.cms.futurecdn.net/NGURWotKCeUsvReVB3mX2N-1920-80.jpg",
      "publishedAt": "2026-12-26T11:00:00.000Z",
+     "also": []
+    },
+    {
+     "id": "1sjv2ku",
+     "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+     "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
+     "more": "",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+     "source": "ScienceDaily",
+     "image": "",
+     "publishedAt": "2026-12-26T13:54:53.000Z",
      "also": []
     },
     {
@@ -621,47 +654,25 @@
      "also": []
     },
     {
-     "id": "9ln34l",
-     "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-     "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0a63/live/3cd8e7c0-ffa9-11f1-b462-6bbda1ac84cb.jpg",
-     "publishedAt": "2026-12-25T09:14:22.000Z",
+     "id": "sgfwuh",
+     "title": "High-flying holiday portrait | Space photo of the day for Dec. 25, 2026",
+     "summary": "\"The stockings were hung by the Common Berthing Mechanism hatch with care...\" What is it? The four U.S. Operating Segment (USOS) members of the Expedition 75 crew took time out of their schedule to share some holiday cheer, posing for this Christmas portrait in the Unity node aboard the International Space Station.",
+     "more": "From left to right: NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon. Why is it incredible? For more than 26 years, the International Space Station has had a continuous human presence, which means there have been 26 crews who have celebrated the winter holidays while in Earth orbit. As this photo shows, a mix of Earth-based and unique to space traditions have emerged for celebrating Christmas while on the space station.",
+     "url": "https://www.space.com/space-exploration/international-space-station/high-flying-holiday-portrait-space-photo-of-the-day-for-dec-25-2026",
+     "source": "Space.com",
+     "image": "https://cdn.mos.cms.futurecdn.net/dHM6ACcfhwx35hjh5NGEqj-1920-80.jpg",
+     "publishedAt": "2026-12-25T16:57:39.000Z",
      "also": []
     },
     {
-     "id": "1cv8h5a",
-     "title": "How the West's new animal arrivals are settling in",
-     "summary": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/329d/live/13806c70-fac9-11f1-ae35-e9a3296410f4.png",
-     "publishedAt": "2026-12-25T08:32:25.000Z",
-     "also": []
-    },
-    {
-     "id": "6hkr06",
-     "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
-     "summary": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales.",
-     "more": "While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically reshape the Arctic food web.",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+     "id": "17gpsj3",
+     "title": "Scientists discover a surprising reason why your heart can’t heal itself",
+     "summary": "Scientists have discovered that the machinery responsible for keeping the heart beating also actively prevents its muscle cells from regenerating.",
+     "more": "Unlocking this suppressed ability could eventually lead to new ways of repairing damaged hearts.",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
      "source": "ScienceDaily",
      "image": "",
-     "publishedAt": "2026-12-25T15:33:18.000Z",
-     "also": []
-    },
-    {
-     "id": "14pb3qw",
-     "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
-     "summary": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy.",
-     "more": "Scientists suspect that an ancient galactic merger may be responsible for this bizarre cosmic arrangement.",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
-     "source": "ScienceDaily",
-     "image": "",
-     "publishedAt": "2026-12-25T13:46:57.000Z",
+     "publishedAt": "2026-12-26T12:50:01.000Z",
      "also": []
     }
    ]
@@ -696,6 +707,50 @@
      "also": []
     },
     {
+     "id": "1eva3qp",
+     "title": "Can Diet Weaken, or Strengthen, Mental Health?",
+     "summary": "Psychiatrists are intrigued by the possibility, but the evidence is far from conclusive.",
+     "more": "",
+     "url": "https://www.nytimes.com/2026/12/26/science/can-diet-weaken-or-strengthen-mental-health.html",
+     "source": "The New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/29/science/22SCI-Aftab-Metabolism/22SCI-Aftab-Metabolism-mediumSquareAt3X.jpg",
+     "publishedAt": "2026-12-26T10:00:34.000Z",
+     "also": []
+    },
+    {
+     "id": "1sjv2ku",
+     "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+     "summary": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
+     "more": "",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+     "source": "ScienceDaily",
+     "image": "",
+     "publishedAt": "2026-12-26T13:54:53.000Z",
+     "also": []
+    },
+    {
+     "id": "17gpsj3",
+     "title": "Scientists discover a surprising reason why your heart can’t heal itself",
+     "summary": "Scientists have discovered that the machinery responsible for keeping the heart beating also actively prevents its muscle cells from regenerating.",
+     "more": "Unlocking this suppressed ability could eventually lead to new ways of repairing damaged hearts.",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261214215231.htm",
+     "source": "ScienceDaily",
+     "image": "",
+     "publishedAt": "2026-12-26T12:50:01.000Z",
+     "also": []
+    },
+    {
+     "id": "15uysfn",
+     "title": "Scientists develop $60 blood test that detects lung cancer with remarkable accuracy",
+     "summary": "A simple $60 blood test can identify lung cancer with remarkable accuracy by detecting the chemical fingerprints that tumors leave in the bloodstream.",
+     "more": "The technology eliminates the need for costly DNA sequencing and could also help doctors monitor treatment effectiveness.",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213035452.htm",
+     "source": "ScienceDaily",
+     "image": "",
+     "publishedAt": "2026-12-26T12:06:22.000Z",
+     "also": []
+    },
+    {
      "id": "1hempvi",
      "title": "What it's like to work the Christmas shift - by those on the NHS front line",
      "summary": "We spoke to health professionals up and down the country about why they really value their Christmas working for their patients.",
@@ -718,28 +773,6 @@
      "also": []
     },
     {
-     "id": "xu9zhs",
-     "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
-     "summary": "Regular, structured exercise could dramatically reduce the burden of atrial fibrillation, according to a new clinical trial published in The BMJ.",
-     "more": "Patients who participated in a year-long exercise program spent 45% less time experiencing the abnormal heart rhythm than those receiving standard care alone. They also experienced improved cardiovascular fitness, fewer hospital admissions, and a reduced need for heart rhythm procedures.",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261219011215.htm",
-     "source": "ScienceDaily",
-     "image": "",
-     "publishedAt": "2026-12-25T12:33:38.000Z",
-     "also": []
-    },
-    {
-     "id": "s61b0r",
-     "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
-     "summary": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a8a4/live/e4b13260-ff84-11f1-9fa0-6d7365de9e4a.jpg",
-     "publishedAt": "2026-12-24T12:08:05.000Z",
-     "also": []
-    },
-    {
      "id": "1x528jg",
      "title": "Cases of flu, COVID and RSV are rising. What you need to know",
      "summary": "It's that time of year again. Flu is raging, COVID and RSV are rising, and the usual soup of misery-causing cold viruses are circulating.",
@@ -748,17 +781,6 @@
      "source": "NPR",
      "image": "",
      "publishedAt": "2026-12-25T09:46:26.000Z",
-     "also": []
-    },
-    {
-     "id": "y2e0m8",
-     "title": "Ozempic may become less effective every time you stop and restart it",
-     "summary": "A new study in mice suggests that repeatedly stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits, potentially by triggering a hidden biological mechanism that protects muscle mass.",
-     "more": "Even after two months of resumed consistent treatment, mice previously given the drug intermittently remained 20% heavier than those treated continuously.",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm",
-     "source": "ScienceDaily",
-     "image": "",
-     "publishedAt": "2026-12-25T08:56:25.000Z",
      "also": []
     },
     {
@@ -771,17 +793,6 @@
      "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3024x2016+0+0/resize/3024x2016!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb8%2Ffb%2F2fa7af8c4b5bb457cb3fd7983dee%2Fgettyimages-2212133393.jpg",
      "publishedAt": "2026-12-24T10:00:00.000Z",
      "also": []
-    },
-    {
-     "id": "1te2hta",
-     "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
-     "summary": "Scientists have discovered that fiber feeds gut bacteria that increase intestinal acidity, sending a powerful signal to immune cells to suppress inflammation that raises blood pressure.",
-     "more": "This unexpected biological mechanism could unlock new ways to prevent and treat hypertension.",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm",
-     "source": "ScienceDaily",
-     "image": "",
-     "publishedAt": "2026-12-24T14:22:59.000Z",
-     "also": []
     }
    ]
   },
@@ -793,27 +804,61 @@
    "description": "Scores, transfers and big games",
    "items": [
     {
-     "id": "6ezbyt",
-     "title": "Maddison’s early goal rewards tenacious Spurs and extends Bournemouth’s lean run",
-     "summary": "It will not have escaped Roberto de Zerbi’s attention that the other lot in north London have made a virtue out of forgettable 1-0 wins in recent times.",
-     "more": "Nothing is ever achieved without a proper defence and while Tottenham are a club with a tradition of attractive football, supporters traumatised by some farcical displays during the past two years will surely forgive the lack of entertainment after watching their team dig deep to put Bournemouth away. There were big blocks, important clearances and plenty of committed tackles as Bournemouth pushed for a late equaliser. Jan Paul van Hecke and Micky van de Ven were resolute at the back, Mateus Fernandes produced an all-action display in midfield and Spurs held on to win for the first time in five games thanks to James Maddison’s fifth goal of…",
-     "url": "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/4a4231367a2d50f34e2029cd53cb5c0a268cd7c4/118_0_1570_1256/master/1570.jpg?width=700&quality=85&auto=format&fit=max&s=62e1868c66f56dfa10a0ce85da77b4ce",
-     "publishedAt": "2026-12-26T17:11:09.000Z",
+     "id": "1y6zyfx",
+     "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
+     "summary": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg",
+     "publishedAt": "2026-12-26T21:16:32.000Z",
      "also": [
       {
        "source": "Sky Sports",
-       "url": "https://www.skysports.com/football/tottenham-hotspur-vs-bournemouth/report/559613",
-       "title": "Maddison lifts Spurs above Bournemouth"
+       "url": "https://www.skysports.com/football/news/12040/13627721/hull-1-1-liverpool-joe-gomez-and-andoni-iraola-frustrated-at-injury-incident-that-cost-reds-win",
+       "title": "'A lot of mistakes in a row' - Iraola on costly ref call in Liverpool draw"
+      }
+     ]
+    },
+    {
+     "id": "5b8s22",
+     "title": "Bristol move top of Prem with win over Newcastle",
+     "summary": "Bristol moved top of the Gallagher Prem after defeating bottom club Newcastle 36-14 at Ashton Gate.",
+     "more": "",
+     "url": "https://www.skysports.com/rugby-union/bristol-vs-newcastle/report/113866",
+     "source": "Sky Sports",
+     "image": "https://e0.365dm.com/26/12/1920x1080/skysports-bristol-bears-rugby_7441969.jpg?20261226174745",
+     "publishedAt": "2026-12-26T19:40:00.000Z",
+     "also": [
+      {
+       "source": "BBC Sport",
+       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwzr5d5gy838o?at_medium=RSS&at_campaign=rss",
+       "title": "Six-try Bristol beat Newcastle to go top of Prem"
+      }
+     ]
+    },
+    {
+     "id": "76peba",
+     "title": "Scottish roundup: Rangers crush Kilmarnock to go four points clear at top",
+     "summary": "Leaders secure 10th successive win in all competitions. Celtic’s late equaliser denies Motherwell historic victory. Rangers stretched their lead at the top of the Scottish Premiership to four points with a crushing 4-1 win over Kilmarnock at Rugby Park.",
+     "more": "Already buoyed by Celtic’s draw with Motherwell earlier on Boxing Day, Rangers made a rapid start when the defender Emmanuel Fernandez headed them into the lead after six minutes. The referee, David Dickson, overturned a penalty decision he had awarded in favour of the away side, but Ryan Naderi doubled Rangers’ lead just past the half-hour mark.",
+     "url": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/2e93f4ef948b27c970ac0709522a4f1a3da2d7d3/661_142_2107_1686/master/2107.jpg?width=700&quality=85&auto=format&fit=max&s=1cf9e4581e666024fa5d664c59f76a2a",
+     "publishedAt": "2026-12-26T17:19:19.000Z",
+     "also": [
+      {
+       "source": "Sky Sports",
+       "url": "https://www.skysports.com/football/kilmarnock-vs-rangers/report/558451",
+       "title": "Ruthless Rangers move four clear in Scottish Premiership title race"
       }
      ]
     },
     {
      "id": "172psgz",
      "title": "Jack Hinshelwood double keeps Brighton riding high and Fulham in tailspin",
-     "summary": "With an hour gone at Craven Cottage, Brighton already 3-0 up and the away fans amusing themselves in a near silent Boxing Day stadium by singing a song that ends with “this year, to save me from tears, I’ll give it to Fabian Hürzeler”, thoughts turned to the immediate prospects of the Fulham head coach, Álvaro Arbeloa.",
-     "more": "An eventual 4-0 defeat here means Fulham have now gone nine league games without a win. Stalking his touchline, Arbeloa already had the familiar bedraggled look, the sad eyes and sodden coat of the doom-adjacent manager. This was like watching a footballing euthanasia from the moment Brighton took the lead in the sixth minute, a case of applying enough pressure, tightening the restraints, striking when the moment presented itself, as you always just knew it would.",
+     "summary": "With an hour gone at Craven Cottage, Brighton already 3-0 up, and the away fans amusing themselves in a near-silent Boxing Day stadium by singing a song that ends with “this year, to save me from tears, I’ll give it to Fabian Hürzeler”, thoughts turned to the immediate prospects of Fulham’s manager, Álvaro Arbeloa.",
+     "more": "An eventual 4-0 defeat here means Fulham have gone nine league games without a win. And stalking his touchline, Arbeloa already had the familiar bedraggled look, the sad eyes and sodden coat of the doom-adjacent manager. “We have a philosophy, we always play in the way we want to play, we always try to be brave. And we didn’t do it tonight,” a haunted looking Arbeloa said at his post-match press conference. “That was the first time I felt this was not my team and these are not my players.” He may well be right about that before very long.",
      "url": "https://www.theguardian.com/football/2026/dec/26/fulham-brighton-premier-league-match-report",
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/ef9f6d9b46077a23a8be09a57288199489f8955e/1457_186_832_665/master/832.jpg?width=700&quality=85&auto=format&fit=max&s=de43c428be07641a7a3c2f726fdb45e9",
@@ -827,121 +872,81 @@
      ]
     },
     {
-     "id": "76peba",
-     "title": "Scottish roundup: Donovan digs out Celtic to deny Motherwell historic win",
-     "summary": "Levitt looked to have claimed shock victory. Leaders Rangers travel to Kilmarnock later. Colby Donovan struck the first goal of his career four minutes into stoppage time to deny Motherwell a first win at Celtic Park in 11 years.",
-     "more": "Motherwell looked like they were heading for a shock victory when substitute Dylan Levitt drilled home through a crowded goalmouth after Celtic failed to clear an 85th-minute corner. But another sub, Donovan, fired high into the net as Celtic secured what could be a valuable point as they chase leaders Rangers, who travel to Kilmarnock later on Saturday afternoon.",
-     "url": "https://www.theguardian.com/football/2026/dec/26/scottish-roundup-celtic-motherwell-rangers-aberdeen",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/4630e3b8fe8986cb0fa980b1c64baefd2ad70ece/156_0_3658_2927/master/3658.jpg?width=700&quality=85&auto=format&fit=max&s=ebe6263e5c8b981916f0f15d14d8c1cb",
-     "publishedAt": "2026-12-26T17:19:19.000Z",
-     "also": [
-      {
-       "source": "Sky Sports",
-       "url": "https://www.skysports.com/football/celtic-vs-motherwell/report/558447",
-       "title": "Celtic need late Donovan strike to deny Motherwell"
-      }
-     ]
-    },
-    {
-     "id": "gctz0o",
-     "title": "Bavuma battles before England dismiss South Africa for 247",
-     "summary": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
+     "id": "1n9djkf",
+     "title": "Lulamba becomes joint-youngest King George winner",
+     "summary": "Five-year-old Lulamba surges to a spectacular victory to become the youngest horse in 76 years to win the King George VI Chase.",
      "more": "",
-     "url": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
+     "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ce11/live/b94b7dd0-013a-11f2-a84a-8b8cbb0ee789.jpg",
-     "publishedAt": "2026-12-26T16:04:16.000Z",
-     "also": [
-      {
-       "source": "Sky Sports",
-       "url": "https://www.skysports.com/cricket/news/12040/13627528/england-shred-south-africa-top-order-on-day-one-of-second-test-before-battling-temba-bavuma-fifty-and-joe-root-scare",
-       "title": "England shred SA top order before battling Bavuma fifty and Root injury scare"
-      }
-     ]
-    },
-    {
-     "id": "ax0y3t",
-     "title": "Lulamba makes serious Gold Cup statement with outstanding King George win",
-     "summary": "Young chaser posts 13-length Kempton romp. Trainer tempted to rest winner till Cheltenham. “He’s like a puppy,” Nicky Henderson said after Lulamba’s 13-length romp in the King George VI Chase on Saturday.",
-     "more": "“He just wants to play around.” If so, the first five-year-old winner of this race since 1950 will be all but unbeatable if he starts taking his job seriously. Lulamba, the 13-8 favourite, scarcely put a foot wrong at any stage and dispatched eight older and, in several cases, much more experienced rivals without an apparent second thought. Koktail Divin, who was also stepping up to the three-mile trip for the first time, was a distant second, while the French-trained outsider Kolokico completed the frame at 33-1.",
-     "url": "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/c6c5cb7023959b151c95a1fd97e4034327cc3bb7/0_149_2629_2104/master/2629.jpg?width=700&quality=85&auto=format&fit=max&s=2a7b48ab62a406704dfb5e6713cba11e",
-     "publishedAt": "2026-12-26T16:50:57.000Z",
-     "also": [
-      {
-       "source": "Sky Sports",
-       "url": "https://www.skysports.com/racing/news/12040/13627475/kempton-lulamba-clinches-king-george-vi-chase-gold-for-nicky-henderson-and-nico-de-boinville",
-       "title": "Lulamba strikes King George gold at Kempton"
-      }
-     ]
-    },
-    {
-     "id": "l4p7o6",
-     "title": "South African sprinter Munyai dies aged 28",
-     "summary": "South Africa's 200m record holder Clarence Munyai dies at the age of 28.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/sport/athletics/articles/cq988lg4rx1lo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/616c/live/15f34a70-011a-11f2-a460-354617f065bd.jpg",
-     "publishedAt": "2026-12-26T11:13:24.000Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/39b3/live/d87ee1d0-0142-11f2-a84a-8b8cbb0ee789.jpg",
+     "publishedAt": "2026-12-26T15:59:30.000Z",
      "also": [
       {
        "source": "The Guardian",
-       "url": "https://www.theguardian.com/sport/2026/dec/25/clarence-munyai-south-africa-200m-record-holder-dies-aged-28",
-       "title": "Clarence Munyai, South Africa’s 200m record holder, dies aged 28"
+       "url": "https://www.theguardian.com/sport/2026/dec/26/lulamba-serious-gold-cup-statement-outstanding-king-george-vi-chase-win-horse-racing-tips",
+       "title": "Lulamba makes serious Gold Cup statement with outstanding King George win"
       }
      ]
     },
     {
-     "id": "15h4okm",
-     "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
-     "summary": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
+     "id": "scw53f",
+     "title": "'Absolute calamity' - where does Gruev rank in list of shocking own goals?",
+     "summary": "Leeds United's Ilia Gruev scored a calamitous own goal in their defeat at Aston Villa - where does it rank in the list of shocking own goals?",
      "more": "",
-     "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cmvggpk43q1vo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fa63/live/a4b5dc00-0106-11f2-83aa-1be806eb3ef7.jpg",
-     "publishedAt": "2026-12-26T08:53:15.000Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/36b0/live/ed0442b0-0144-11f2-a84a-8b8cbb0ee789.jpg",
+     "publishedAt": "2026-12-26T16:28:27.000Z",
      "also": [
       {
        "source": "The Guardian",
-       "url": "https://www.theguardian.com/sport/2026/dec/25/lebron-james-bronny-father-son-nba-christmas-lakers-sixers",
-       "title": "‘Tonight, he won’: LeBron and Bronny James become first father and son to face off in NBA"
+       "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+       "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run"
       }
      ]
     },
     {
-     "id": "1nw1s0w",
-     "title": "Birmingham back to winning ways at Blackburn",
-     "summary": "Birmingham scored late in both halves to secure a battling 2-0 win as Blackburn finished with 10 men.",
-     "more": "",
-     "url": "https://www.skysports.com/football/blackburn-rovers-vs-birmingham-city/report/560762",
-     "source": "Sky Sports",
-     "image": "https://e1.365dm.com/26/12/1920x1080/skysports-efl-championship_7441880.jpg?20261226170140",
-     "publishedAt": "2026-12-26T17:00:00.000Z",
+     "id": "13oimcx",
+     "title": "Newcastle United v Manchester City: Premier League – live",
+     "summary": "⚽️ Updates from 8pm (GMT) kick-off at St James’ Park. ⚽️ Live scores | Table | Top scorers | Email Tom here. The players are out … Matthias Jaissle: “It’s something special [playing on Boxing Day], something hopefully we can enjoy with our crowd oustide.",
+     "more": "[Dan Burn] is doing good otherwise he would not be starting, we don’t want to take any risks in this period but he got the green light.”",
+     "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/748434b8cf1c0c48ebe4e04a8681ddf728947c21/116_0_1508_1206/master/1508.jpg?width=700&quality=85&auto=format&fit=max&s=4bd6d64c9f430f1520d4af9aa08f60be",
+     "publishedAt": "2026-12-26T21:51:42.000Z",
      "also": []
     },
     {
-     "id": "1l9z7rv",
-     "title": "Watford battle back to hold Pompey in eight-goal epic",
-     "summary": "Iker Bravo saved a point for relegation-threatened Watford as they fought back from 3-0 and 4-2 down against Portsmouth to claim a 4-4 draw.",
+     "id": "8ltttw",
+     "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
+     "summary": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
      "more": "",
-     "url": "https://www.skysports.com/football/portsmouth-vs-watford/report/560767",
-     "source": "Sky Sports",
-     "image": "https://e1.365dm.com/26/12/1920x1080/skysports-efl-championship_7441903.jpg?20261226171219",
-     "publishedAt": "2026-12-26T17:00:00.000Z",
+     "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/962b/live/175bb7a0-0168-11f2-a655-b7e2774b9899.png",
+     "publishedAt": "2026-12-26T20:21:21.000Z",
      "also": []
     },
     {
-     "id": "1kthfe4",
-     "title": "Ipswich show signs of life in draw with Brentford",
-     "summary": "Ipswich showed signs of life under interim boss Sone Aluko and were unfortunate not to take maximum points in a 0-0 draw with Brentford.",
+     "id": "19tdyxk",
+     "title": "Managerless Dundee edge out St Mirren to claim vital win",
+     "summary": "Managerless Dundee came from behind to secure a vital 3-2 victory over St Mirren at Dens Park.",
      "more": "",
-     "url": "https://www.skysports.com/football/ipswich-town-vs-brentford/report/559610",
+     "url": "https://www.skysports.com/football/dundee-vs-st-mirren/report/558448",
      "source": "Sky Sports",
-     "image": "https://e1.365dm.com/26/12/1920x1080/skysports-premier-league-brentford_7441782.jpg?20261226150634",
-     "publishedAt": "2026-12-26T17:05:00.000Z",
+     "image": "https://e2.365dm.com/26/12/1920x1080/skysports-ethan-hamilton-dundee_7442031.jpg?20261226182406",
+     "publishedAt": "2026-12-26T18:30:00.000Z",
+     "also": []
+    },
+    {
+     "id": "qyb07i",
+     "title": "'That's not my team, that's not my players' says Arbeloa as fans call for sack",
+     "summary": "A defiant Alvaro Arbeloa said he had not seen his players or his team in Fulham's 4-0 defeat to Brighton, which ended with fans calling for his head.",
+     "more": "",
+     "url": "https://www.skysports.com/football/news/12040/13627669/alvaro-arbeloa-insists-thats-not-my-team-after-fulham-thrashed-4-0-by-brighton-as-fans-call-for-his-sacking",
+     "source": "Sky Sports",
+     "image": "https://e0.365dm.com/26/12/1920x1080/skysports-alvaro-arbeloa-fulham_7442046.jpg?20261226182956",
+     "publishedAt": "2026-12-26T18:07:00.000Z",
      "also": []
     }
    ]
@@ -953,6 +958,57 @@
    "color": "#e11d48",
    "description": "Box office, streaming, trailers and Hollywood",
    "items": [
+    {
+     "id": "8rmk9f",
+     "title": "J.K. Rowling’s Family Gives HBO’s ‘Harry Potter’ Series a 10/10: “This Time, We Did It Right,” Calls Snape Actor Paapa Essiedu “Phenomenal”",
+     "summary": "The author also praised the young actors taking over the roles of Harry, Hermione and Ron.",
+     "more": "",
+     "url": "https://www.hollywoodreporter.com/tv/tv-news/j-k-rowling-rates-hbo-harry-potter-series-praises-snape-1236784044/",
+     "source": "The Hollywood Reporter",
+     "image": "https://variety.com/wp-content/uploads/2026/12/The-World-Premiere-of-Fantastic-Beasts-The-Secrets-of-Dumbledore-1000.jpg",
+     "publishedAt": "2026-12-26T20:58:49.000Z",
+     "also": [
+      {
+       "source": "Variety",
+       "url": "https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474/",
+       "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’"
+      }
+     ]
+    },
+    {
+     "id": "1iuirjf",
+     "title": "‘Doomsday’ At $120M+ Leading Near-Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow – Saturday AM Box Office",
+     "summary": "It’s close to a record Christmas weekend at the box office with all movies, pulled by the Avengers: Doomsday sleigh, ringing up an estimated $280 million, which is the second best total of all time behind 2015’s $296.7M.",
+     "more": "The latest Disney/Marvel Studios title at this point in time isn’t zapping a record second weekend with",
+     "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
+     "source": "Deadline",
+     "image": "https://deadline.com/wp-content/uploads/2026/12/MCDAVDO_WD004.jpg",
+     "publishedAt": "2026-12-26T16:16:27.000Z",
+     "also": [
+      {
+       "source": "The Hollywood Reporter",
+       "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/",
+       "title": "‘Jumanji: Open World’ Roars to $25M Christmas Opening Day Record as ‘Doomsday’ Stays on Top"
+      }
+     ]
+    },
+    {
+     "id": "19w459k",
+     "title": "Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World”",
+     "summary": "The four-time Oscar winner's only daughter with actress Frances Fisher, along with several of her half-siblings are remembering their father.",
+     "more": "",
+     "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-children-francesca-eastwood-tributes-death-1236784013/",
+     "source": "The Hollywood Reporter",
+     "image": "https://deadline.com/wp-content/uploads/2026/12/FrancescaEastwood-Clint.jpg",
+     "publishedAt": "2026-12-26T17:44:41.000Z",
+     "also": [
+      {
+       "source": "Deadline",
+       "url": "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/",
+       "title": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint"
+      }
+     ]
+    },
     {
      "id": "1dr4bwr",
      "title": "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day",
@@ -971,108 +1027,69 @@
      ]
     },
     {
-     "id": "1iuirjf",
-     "title": "‘Doomsday’ At $120M+ Leading Near Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow – Saturday AM Box Office",
-     "summary": "It’s close to a record Christmas weekend at the box office with all movies, pulled by the Avengers: Doomsday sleigh, ringing up an estimated $280M, which is the second best behind 2015’s $296.7M.",
-     "more": "The latest Disney/Marvel Studios’ title at this point in time isn’t zapping a record second weekend with $120M-$125M, rather the fourth best",
-     "url": "https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/",
-     "source": "Deadline",
-     "image": "https://deadline.com/wp-content/uploads/2026/12/MCDAVDO_WD004.jpg",
-     "publishedAt": "2026-12-26T16:16:27.000Z",
-     "also": [
-      {
-       "source": "The Hollywood Reporter",
-       "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/",
-       "title": "‘Jumanji: Open World’ Roars to $25M Christmas Opening Day Record as ‘Doomsday’ Stays on Top"
-      }
-     ]
-    },
-    {
-     "id": "1y9uxu6",
-     "title": "Why Professor Quirrell Doesn't Wear His Turban In HBO's Harry Potter Premiere",
-     "summary": "Professor Quirrell is missing his infamous turban in the premiere for HBO's Harry Potter series, which says a lot about his off-screen adventures.",
-     "more": "",
-     "url": "https://www.slashfilm.com/2352709/why-professor-quirrell-not-wear-turban-harry-potter-hbo-premiere/",
-     "source": "/Film",
-     "image": "https://www.slashfilm.com/img/gallery/why-professor-quirrell-doesnt-wear-his-turban-in-hbos-harry-potter-premiere/l-intro-1797873488.jpg",
-     "publishedAt": "2026-12-26T17:30:00.000Z",
-     "also": []
-    },
-    {
-     "id": "89859s",
-     "title": "The Downfall Of The Matrix Franchise Can Be Traced Back To One Moment",
-     "summary": "The Matrix franchise took a dip in quality, but we've pinpointed the exact moment the film series started its downward trajectory.",
-     "more": "",
-     "url": "https://www.slashfilm.com/2352907/the-matrix-franchise-downfall-moment/",
-     "source": "/Film",
-     "image": "https://www.slashfilm.com/img/gallery/the-downfall-of-the-matrix-franchise-can-be-traced-back-to-one-moment/l-intro-1797877555.jpg",
-     "publishedAt": "2026-12-26T17:00:00.000Z",
-     "also": []
-    },
-    {
-     "id": "1hd71iq",
-     "title": "All 9 Movies And TV Shows In Marvel's Phase 6, Ranked",
-     "summary": "With Avengers: Doomsday marking the beginning of the end of Phase 6 of the Marvel Cinematic Universe, let's rank its various films and shows to date.",
-     "more": "",
-     "url": "https://www.slashfilm.com/2356286/marvel-phase-6-movies-tv-shows-ranked/",
-     "source": "/Film",
-     "image": "https://www.slashfilm.com/img/gallery/all-9-movies-and-tv-shows-in-marvels-phase-6-ranked/l-intro-1798130561.jpg",
-     "publishedAt": "2026-12-26T16:10:00.000Z",
-     "also": []
-    },
-    {
-     "id": "ua4hra",
-     "title": "‘The Other Bennet Sister’ Christmas Costumes Marry ‘Bridgerton’ and (the Best) ‘Pride and Prejudice’",
-     "summary": "Costume Designer Siân Jenkins tells IndieWire about Mary becoming Mrs. Hayward and 2026’s Jane Austen renaissance.",
-     "more": "",
-     "url": "https://www.indiewire.com/features/craft/the-other-bennet-sister-christmas-special-costume-interview-1235237043/",
-     "source": "IndieWire",
-     "image": "",
-     "publishedAt": "2026-12-26T16:00:00.000Z",
-     "also": []
-    },
-    {
-     "id": "o6e8v7",
-     "title": "The Biggest Stories Set To Dominate The International Film & TV Biz In 2027",
-     "summary": "Seismic shocks continued hitting the international film and TV biz in 2026. In an industry that feels as globalized as it has ever been, a number of stories look set to erupt next year.",
-     "more": "Read on for the ones Deadline deems the biggest. Skydance International Takes Shape The biggest entertainment industry deal of a generation",
-     "url": "https://deadline.com/2026/12/biggest-international-media-stories-2027-predictions-1237250583/",
-     "source": "Deadline",
-     "image": "https://deadline.com/wp-content/uploads/2026/12/Max-Goldbart-2027-Looking-Ahead.jpg",
-     "publishedAt": "2026-12-26T14:00:00.000Z",
-     "also": []
-    },
-    {
-     "id": "yaxxhr",
-     "title": "‘Harry Potter’ Premiere: Bel Powley and Daniel Rigby on That Mega Opener — and Showing a New Side to the Dursleys",
-     "summary": "\"We really aim to interrogate a little bit more why they're so scared of magic, [and] why Petunia is so cruel to Harry,\" says Powley about the heart-wrenching — and surprisingly hilarious — first episode of the HBO series.",
-     "more": "",
-     "url": "https://www.hollywoodreporter.com/tv/tv-features/harry-potter-show-premiere-bel-powley-daniel-rigby-dursleys-1236782124/",
-     "source": "The Hollywood Reporter",
-     "image": "",
-     "publishedAt": "2026-12-26T14:45:00.000Z",
-     "also": []
-    },
-    {
-     "id": "q8bs8i",
-     "title": "Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Following Legal Notice and Indian Politicians’ Attack",
-     "summary": "Bollywood superstar Shah Rukh Khan has spoken out on the backlash to his action thriller “King,” confirming that a sequence has been removed from the film two days after it opened in theaters.",
-     "more": "In a post on X on Saturday, Khan said the film was made purely to entertain and that if any part of",
-     "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/",
+     "id": "gphiit",
+     "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher…",
+     "summary": "Two-thirds of the way through David Fincher’s “The Further Mis-Adventures of Cliff Booth,” Variety makes a cameo.",
+     "more": "Elizabeth Debicki’s ultrachic movie critic-turned-talent agent Karen Crosby attends a movie premiere at the historic Fox Westwood Village Theatre, and she’s captured in the background of a dozen images snapped for our magazine’s party pages. Shutter flash: there’s",
+     "url": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
      "source": "Variety",
-     "image": "https://variety.com/wp-content/uploads/2026/12/King-trailer-image-grab.jpg",
-     "publishedAt": "2026-12-26T11:05:10.000Z",
+     "image": "https://variety.com/wp-content/uploads/2026/12/UFP25_R7_Rec709_2p4gamma_6188x3240_20260831.0616962_R6_6b57ca.webp",
+     "publishedAt": "2026-12-26T21:47:25.000Z",
      "also": []
     },
     {
-     "id": "bazgtu",
-     "title": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
-     "summary": "Actress Francesca Eastwood marked the first Christmas without her dad, Hollywood icon Clint Eastwood, with a touching Instagram post.",
-     "more": "In her first public statement following Clint Eastwood’s death on Dec. 22 at the age of 96, Francesca Eastwood wrote, “The best dad in the world” next to a childhood photo with her father. Francesca Eastwood’s",
-     "url": "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/",
+     "id": "1j2w1bw",
+     "title": "Who Plays Professor McGonagall In HBO's Harry Potter TV Series?",
+     "summary": "If you're wondering where you've seen the actress who plays Professor McGonagall on HBO's Harry Potter TV show, we've got you covered.",
+     "more": "",
+     "url": "https://www.slashfilm.com/2355887/professor-mcgonagall-harry-potter-hbo-tv-series-actress-janet-mcteer/",
+     "source": "/Film",
+     "image": "https://www.slashfilm.com/img/gallery/who-plays-professor-mcgonagall-in-hbos-harry-potter-tv-series/l-intro-1798059914.jpg",
+     "publishedAt": "2026-12-26T21:30:00.000Z",
+     "also": []
+    },
+    {
+     "id": "hcmjdp",
+     "title": "Olivia Rodrigo Ruled The U.S. Album Chart Like No One Else In 2026",
+     "summary": "The Music Year 2026 will be remembered as the time the USA was “Choosin’ Texas” as its No. 1 single for a historic, absolutely monumental 30 weeks.",
+     "more": "But the Queen of the Album Chart was a former Disney Channel star-turned-pop superstar. Olivia Rodrigo lays claim to the LP with the most weeks spent atop the",
+     "url": "https://deadline.com/2026/12/olivia-rodrigo-album-most-weeks-no-1-2026-1237258897/",
      "source": "Deadline",
-     "image": "https://deadline.com/wp-content/uploads/2026/12/FrancescaEastwood-Clint.jpg",
-     "publishedAt": "2026-12-26T06:50:22.000Z",
+     "image": "https://deadline.com/wp-content/uploads/2026/12/Olivia-Rodrigo-2026.jpg",
+     "publishedAt": "2026-12-26T20:53:18.000Z",
+     "also": []
+    },
+    {
+     "id": "1lvg0vm",
+     "title": "Avengers: Doomsday Directors Respond To Rumors Of A Marvel-Mandated Runtime",
+     "summary": "Avengers: Doomsday directors Anthony and Joe Russo have shot down speculation that Marvel Studios forced them to make the movie shorter than Endgame.",
+     "more": "",
+     "url": "https://www.slashfilm.com/2356814/avengers-doomsday-directors-response-marvel-mandated-runtime-rumors/",
+     "source": "/Film",
+     "image": "https://www.slashfilm.com/img/gallery/avengers-doomsday-directors-respond-to-rumors-of-a-marvel-mandated-runtime/l-intro-1798313085.jpg",
+     "publishedAt": "2026-12-26T21:00:00.000Z",
+     "also": []
+    },
+    {
+     "id": "wspnxf",
+     "title": "You Deserve Each Other: The Controversy Surrounding Prime Video's Rom-Com Explained",
+     "summary": "Prime Video's You Deserve Each Other is an adaptation of Sarah Hogle's 2020 novel of the same name, but the author isn't happy about the movie.",
+     "more": "",
+     "url": "https://www.slashfilm.com/2353802/you-deserve-each-other-prime-video-rom-com-controversy-explained/",
+     "source": "/Film",
+     "image": "https://www.slashfilm.com/img/gallery/you-deserve-each-other-the-controversy-surrounding-prime-videos-rom-com-explained/l-intro-1797943021.jpg",
+     "publishedAt": "2026-12-26T20:00:00.000Z",
+     "also": []
+    },
+    {
+     "id": "100el44",
+     "title": "‘Werwulf’ Composer on Using Medieval Instruments to Create an ‘Otherworldly’ Sound and Re-Teaming With Robert Eggers on ‘Romeo & Juliet’: ‘It’s Night…",
+     "summary": "“Werwulf” composer Robin Carolan and director Robert Eggers became fast friends over their mutual fascination with folklore and “obscure” medieval history long before it was “trendy.”",
+     "more": "“We were both happy that we found each other and we could geek out over that stuff,” Carolan says. “We became good mates quickly, and we’d talk about doing",
+     "url": "https://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752/",
+     "source": "Variety",
+     "image": "https://variety.com/wp-content/uploads/2026/11/4251_D045_01304_RC-copy-1.jpg",
+     "publishedAt": "2026-12-26T19:15:00.000Z",
      "also": []
     }
    ]
@@ -1084,6 +1101,34 @@
    "color": "#ec4899",
    "description": "New releases, artists and tours",
    "items": [
+    {
+     "id": "10vc9as",
+     "title": "Doja Cat Drops Surprise ‘GIRLJUNK MIXTAPE’ With Unreleased Songs: Stream it Here",
+     "summary": "Doja Cat surprised fans with a new release the day after Christmas. On Saturday (Dec. 26), the 31-year-old singer, songwriter and rapper dropped a 20-track mixtape, GIRLJUNK MIXTAPE, featuring previously unreleased material.",
+     "more": "Related. The 10 Best Rap Songs of 2026: Staff Picks. Doja Cat Thanks Fans & Her Team as Tour Me Vie World Tour Wraps: ‘This Has Been a Hard Year’ Forever No. 1: Frankie Valli, 'Grease'. “Enjoy my mixtape or don’t but I hope you do. GIRLJUNK,” Doja wrote on Instagram alongside the cover art. “These are all leaks.” The artwork features the star lounging in headphones among colorful stuffed animals while sporting a light pink ensemble, with a prominent black-and-white “Parental Advisory” label in the bottom corner.",
+     "url": "https://www.billboard.com/music/rb-hip-hop/doja-cat-girljunk-mixtape-stream-1236413557/",
+     "source": "Billboard",
+     "image": "https://i.imgur.com/2HpFicp.png",
+     "publishedAt": "2026-12-26T20:35:55.000Z",
+     "also": [
+      {
+       "source": "Rolling Stone",
+       "url": "https://www.rollingstone.com/music/music-news/doja-cat-surprise-releases-girljunk-mixtape-1235683558/",
+       "title": "Doja Cat Surprise Releases ‘Girljunk Mixtape,’ Collection of 20 Unreleased Songs"
+      }
+     ]
+    },
+    {
+     "id": "10zrvl4",
+     "title": "Ye Teases ‘Wedding Film’ With Bianca Censori After Star-Studded Celebration",
+     "summary": "Ye is teasing a film documenting his wedding celebration with Bianca Censori in Los Angeles. On Christmas Eve (Dec. 24), the 49-year-old rap superstar (formerly known as Kanye West) took to social media to share a brief preview of his upcoming “wedding film.”",
+     "more": "Related. Ye Clarifies That Ceremony With Bianca Censori Was ‘Our Wedding … Not a Vow Renewal’ Ye & Bianca Censori Host Star-Studded Vow Renewal Ceremony With Travis Scott, Don Toliver, 2 Chainz & More in Attendance. Forever No. 1: Frankie Valli, 'Grease'. “Excerpt from the wedding film coming the day after Christmas,” Ye captioned the Instagram clip, which shows layers of sheer fabric dropping to reveal Censori wearing a peach corset-style top and the white skirt portion of her wedding dress as lights illuminate the scene.",
+     "url": "https://www.billboard.com/music/music-news/kanye-west-wedding-film-bianca-censori-1236413562/",
+     "source": "Billboard",
+     "image": "https://i.imgur.com/2HpFicp.png",
+     "publishedAt": "2026-12-26T21:49:28.000Z",
+     "also": []
+    },
     {
      "id": "1rc5vh4",
      "title": "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time",
@@ -1100,6 +1145,39 @@
        "title": "Wham!’s ‘Last Christmas’ makes history with third UK Christmas Number One"
       }
      ]
+    },
+    {
+     "id": "nl7itx",
+     "title": "North Carolina vs. Illinois Livestream: How to Watch the Duke’s Mayo Bowl Streaming Online Free",
+     "summary": "All products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes.",
+     "more": "The college bowl season continues today with the University of North Carolina Tar Heels taking on the Illinois Fighting Illini at the 2026 Duke’s Mayo Bowl. The Boxing Day tilt airs live on national TV though there are ways to livestream the football game online as well. How to Watch Duke’s Mayo Bowl 2026, at a Glance: Date: Saturday, Dec. 26. Time: 3:30 p.m. ET/12:30 p.m. PT. Network: ABC. Online Streaming: DIRECTV (free trial), Fubo (free trial), Hulu + Live TV. This year’s Duke’s Mayo Bowl takes place Dec. 26 from Bank of America Stadium in Charlotte, North Carolina.",
+     "url": "https://www.billboard.com/culture/product-recommendations/north-carolina-illinois-stream-dukes-mayo-bowl-online-free-1236413542/",
+     "source": "Billboard",
+     "image": "https://www.billboard.com/wp-content/uploads/2026/12/Get-Fubo-free-trial.jpg?w=447&h=447&crop=1",
+     "publishedAt": "2026-12-26T18:58:45.000Z",
+     "also": []
+    },
+    {
+     "id": "ctyvo1",
+     "title": "Everything We Know About Lana Del Rey’s Tenth Album",
+     "summary": "The project has changed names, release dates, and genres — but the singer-songwriter says her next release is finally finished.",
+     "more": "",
+     "url": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-release-date-double-album-1235679586/",
+     "source": "Rolling Stone",
+     "image": "",
+     "publishedAt": "2026-12-26T19:45:55.000Z",
+     "also": []
+    },
+    {
+     "id": "1fhnbsu",
+     "title": "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’",
+     "summary": "Mariah Carey is celebrating Christmas with her favorite holiday hit. On Christmas Eve (Dec. 24), the 57-year-old superstar took to social media to pay tribute to her perennial hit “All I Want for Christmas Is You.”",
+     "more": "Related. Mariah Carey Celebrates 25 Weeks at No. 1 as ‘All I Want for Christmas’ Goes 2x Diamond: ‘Thank You Lambily!’ The Sonic Secrets to Mariah Carey’s Chart Success With ‘All I Want for Christmas Is You’ Forever No. 1: Frankie Valli, 'Grease'. “#1!! My favorite Christmas song of mine is…,” Carey captioned her Instagram post. “All I Want For Christmas Is You!! What can I say?! This song not only changed my life, it also continues to bring me so much joy seeing people all over the world sing along and make it a part of their holiday tradition.",
+     "url": "https://www.billboard.com/music/pop/mariah-carey-all-i-want-for-christmas-is-you-favorite-song-1236413544/",
+     "source": "Billboard",
+     "image": "https://i.imgur.com/2HpFicp.png",
+     "publishedAt": "2026-12-26T18:55:14.000Z",
+     "also": []
     },
     {
      "id": "yj6t8y",
@@ -1144,61 +1222,6 @@
      "image": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&h=512&crop=1",
      "publishedAt": "2026-12-25T23:15:00.000Z",
      "also": []
-    },
-    {
-     "id": "17hglp2",
-     "title": "Forever No. 1: Frankie Valli, ‘Grease’",
-     "summary": "Forever No. 1 is a Billboard series that pays special tribute to the recently deceased artists who achieved the highest honor our charts have to offer — a Billboard Hot 100 No. 1 single — by taking an extended look back at the chart-topping songs that made them part of this exclusive club.",
-     "more": "Here, we honor Frankie Valli, who died on Dec. 20 at age 92, with a look at his final No. 1: the cinematic disco strutter “Grease.” Related. The 15 Best Frankie Valli Songs, Four Seasons & Solo: Staff Picks. Forever No. 1: The Four Seasons’ ‘Sherry’ Forever No. 1: Frankie Valli’s ‘My Eyes Adored You’ When it came time to find a singer for the new title theme to the much-anticipated 1978 film adaptation of the hit musical Grease, Frankie Valli was a perfectly logical choice. Though his own stardom came about a few years after the film’s late-’50s setting, no doubt Valli’s signature falsetto and doo-wop-indebted stylings would perfectly fit a…",
-     "url": "https://www.billboard.com/music/chart-beat/frankie-valli-grease-forever-number-one-1236413446/",
-     "source": "Billboard",
-     "image": "https://www.billboard.com/wp-content/themes/vip/pmc-billboard-2021/assets/public/lazyload-fallback.gif",
-     "publishedAt": "2026-12-25T15:12:55.000Z",
-     "also": []
-    },
-    {
-     "id": "tw1yvl",
-     "title": "Rosalía releases ‘Lux’ world tour concert film for Christmas – here’s how to watch",
-     "summary": "The 96-minute film captures the final night of the Spanish singer's sold-out world tour in Miami.",
-     "more": "",
-     "url": "https://www.nme.com/news/music/rosalia-releases-lux-world-tour-concert-film-for-christmas-heres-how-to-watch-3979904",
-     "source": "NME",
-     "image": "https://www.nme.com/wp-content/uploads/2026/12/rosalia_lux_tour.jpg",
-     "publishedAt": "2026-12-25T08:04:39.000Z",
-     "also": []
-    },
-    {
-     "id": "8xz2ns",
-     "title": "U2’s Bono and The Edge release Christmas special featuring unseen Glen Hansard performances",
-     "summary": "The film, which also features David Letterman and Imelda May, is raising funds for homelessness charity Dublin Simon Community.",
-     "more": "",
-     "url": "https://www.nme.com/news/music/u2-bono-the-edge-christmas-special-featuring-unseen-glen-hansard-performances-3979900",
-     "source": "NME",
-     "image": "https://www.nme.com/wp-content/uploads/2026/12/bono_glen_hansard.jpg",
-     "publishedAt": "2026-12-25T07:12:37.000Z",
-     "also": []
-    },
-    {
-     "id": "tkfzlf",
-     "title": "‘Dunk the Halls’ 2026: Here’s Where to Watch Spurs vs. Knicks Disney Animated Broadcast Online Free",
-     "summary": "All products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes.",
-     "more": "As part of the NBA on Christmas Day, ESPN and Disney are teaming up for the third edition of Dunk the Halls. For 2026, ESPN broadcasts a special Disney animated presentation of the Spurs-Knicks game. Watch on DirecTV. How to Watch ‘Dunk the Halls’ 2026 Online, at a Glance: Date: Dec. 25. Team Matchup: San Antonio Spurs vs. New York Knicks. Network: Disney Channel and ESPN2. Online Streaming: DirecTV, Fubo, Hulu + Live TV, Sling TV, ESPN Unlimited, Disney+. When Does the ‘Dunk the Halls’ 2026 Start?",
-     "url": "https://www.billboard.com/culture/product-recommendations/nba-dunk-the-halls-christmas-spurs-knicks-watch-online-free-1236412423/",
-     "source": "Billboard",
-     "image": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&h=512&crop=1",
-     "publishedAt": "2026-12-25T15:00:00.000Z",
-     "also": []
-    },
-    {
-     "id": "1v6xae",
-     "title": "‘NSync Were Planning a Stadium Tour Reunion, But Justin Timberlake ‘Never Committed’",
-     "summary": "Sources tell Rolling Stone that the tour was being discussed while interviews for the new four-part doc on Timberlake were taking place.",
-     "more": "",
-     "url": "https://www.rollingstone.com/music/music-features/nsync-reunion-tour-justin-timberlake-never-committed-1235677998/",
-     "source": "Rolling Stone",
-     "image": "",
-     "publishedAt": "2026-12-25T17:44:57.000Z",
-     "also": []
     }
    ]
   },
@@ -1210,119 +1233,119 @@
    "description": "Games, consoles and esports",
    "items": [
     {
-     "id": "9xo0vl",
-     "title": "The 50 best games of 2026, ranked: 50-41",
-     "summary": "Hello! It's that time of year again, although this time we're doing things slightly differently. Here on this page we'll be counting down our 50 best games of 2026 as ever, but rather than publishing them in one big go, we're going to tease you a little - sorry - and spread them out over several days.",
-     "more": "We'll be starting at numbers 50-41 and continuing each day, 10 at a time, until the big top 10 appears and rounds out the final list, the day before New Year's Eve.",
-     "url": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
-     "source": "Eurogamer",
-     "image": "https://assetsio.gnwcdn.com/EG26_EOY_Header_50-41.jpg?width=690&quality=85&format=jpg&auto=webp",
-     "publishedAt": "2026-12-26T13:00:00.000Z",
+     "id": "1h2s0qk",
+     "title": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
+     "summary": "Remember that Danganronpa 2: Goodbye Despair remaster that was announced last year? Unlike most revivals of an old game, it's not exactly clear what players can expect from it, as there's an alternate story mode and a larger, 3D map to explore in the updated visual novel.",
+     "more": "If all that sounds exciting to you, you're not alone, but Spike Chunsoft has warned fans not to get so excited that they go around sharing the recent leaks. \"We have become aware that numerous videos and images containing footage of Danganronpa 2x2, which appear to have been obtained through unauthorized means, are currently circulating online,\" reads a post on X from the company. The statement urges fans not to watch or repost anything, as you might expect, and then warns against consequences for those who plan to share the leaks anyway.",
+     "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
+     "source": "PC Gamer",
+     "image": "https://cdn.mos.cms.futurecdn.net/doShtavqabstaSj9f5AoX-1920-80.png",
+     "publishedAt": "2026-12-26T18:29:55.000Z",
      "also": [
       {
-       "source": "Polygon",
-       "url": "https://www.polygon.com/best-video-game-weirdos-2026/",
-       "title": "2026’s Weirdest Little Guys in Video Games, Ranked"
+       "source": "Kotaku",
+       "url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676",
+       "title": "Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’"
       }
      ]
     },
     {
-     "id": "1nc2jax",
-     "title": "Spike Chunsoft Breaks Silence On Danganronpa 2×2 Leaks: ‘We Will Pursue Further Legal Action’",
-     "summary": "Footage of the upcoming Danganronpa began circulating online a month ahead of the game's release, threatening to spoil the high-stakes thriller for fans.",
+     "id": "18yyk7z",
+     "title": "Newly Uncovered Design Documents Reveal That GoldenEye 007’s Original Pitch Was A Virtua Cop Knock Off",
+     "summary": "Without a clear sense of what a console shooter was capable of, or even the Nintendo 64's controller scheme, Bond's polygonal debut nearly resembled one of Sega's light gun hits.",
      "more": "",
-     "url": "https://kotaku.com/spike-chunsoft-breaks-silence-on-danganronpa-2x2-leaks-we-will-pursue-further-legal-action-2001013676",
+     "url": "https://kotaku.com/newly-uncovered-design-documents-reveal-that-goldeneye-007s-original-pitch-was-a-virtua-cop-knock-off-2001013703",
      "source": "Kotaku",
-     "image": "https://kotaku.com/app/uploads/2026/12/danganleaks-1280x858.jpg",
-     "publishedAt": "2026-12-26T17:00:56.000Z",
+     "image": "https://kotaku.com/app/uploads/2021/10/764b83b5e0632dd657f6e8ae469b1c6f-1280x720.jpg",
+     "publishedAt": "2026-12-26T21:54:12.000Z",
      "also": []
     },
     {
-     "id": "1tsy08m",
-     "title": "'Avengers: Doomsday' Dominates Christmas Box Office as Holiday Ticket Sales Surge",
-     "summary": "The holiday season ushered in a lot of new movies at the theater.",
-     "more": "Mr. Irrelevant, Werwulf, and Artificial all hit theaters on Christmas Day and it was still an exciting time to head into theaters because of Dune: Part Three and Avengers: Doomsday.And the holiday box office was a big one for the season, with one film nearly tying with pre-pandemic numbers at the cinema. All of this just shows that when there is a huge slate of movies out, people will go to the theaters and even the Christmas holiday isn't going to change that! And this year's was impressive.",
-     "url": "https://www.polygon.com/avengers-doomsday-wins-christmas-box-office/",
+     "id": "1u2c84a",
+     "title": "'Avengers: Doomsday' Directors Reveal Why Female X-Men Took a Backseat Against Doom",
+     "summary": "The Marvel Cinematic Universe used to have a female hero problem. In the years since The Avengers, the franchise has done a lot of work to include female centric stories and heroes just as its comic had done before it.",
+     "more": "It didn't really extend into Avengers: Doomsdaythough. And the excuses as to why there weren't as many female heroes feel a little shallow. Especially when teams like the X-Men have a lot of powerful women on their side, women who were represented in the Fox films and who fans would have loved to see back on screen in Doomsday.",
+     "url": "https://www.polygon.com/avengers-doomsday-director-on-female-x-men/",
      "source": "Polygon",
-     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/fantastic-four-doomsday.avif",
-     "publishedAt": "2026-12-26T17:00:17.000Z",
+     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/magneto-doomsday-1.jpg",
+     "publishedAt": "2026-12-26T21:00:17.000Z",
      "also": []
     },
     {
-     "id": "1ad5bdx",
-     "title": "PC Gamer FPS expert Morgan Park's top 10 games of the year",
-     "summary": "10. Doom: The Dark Ages Revelations. An expansion so good that it singlehandedly justifies Doom: The Dark Ages as an idea.",
-     "more": "Revelations is a six-to-nine hour standalone campaign that strips our shield-wielding Slayer down to his component meat parts and builds him back up into the acrobatic hero he always should have been. The Slayer's shield saw, destroyed in the opening level, is replaced with the chain spear: a pointy stick that he can use to yank himself toward enemies, slingshot across battlefields, or revolve around demons like a celestial body that spews hatred. It is an apology in the form of a weapon—a mea culpa for Doom Eternal fans who thought The Dark Ages was a step backwards for our favorite hellraiser.",
-     "url": "https://www.pcgamer.com/games/pc-gamer-fps-expert-morgan-parks-top-10-games-of-the-year/",
+     "id": "1dv8v5y",
+     "title": "Batman's New Movie Makes a (Very) R-Rated Change from the Comics",
+     "summary": "The 1993 DC Comics story arc Batman: Knightfall shocked readers by laying Batman low, introducing the vicious villain Bane who broke Bruce Wayne’s back and forced him to find a replacement hero to protect Gotham City.",
+     "more": "Director Jeff Wamester is adapting Knightfall into an animated trilogy, and while writer Jeremy Adams stayed very faithful to the source material for the first film, writer and producer Jim Krieg takes more liberties with the follow-up, Knightquest. He tells Polygon he’s taking advantage of the self-contained, R-rated series to do things you couldn’t get away with in ‘90s comic books.",
+     "url": "https://www.polygon.com/batman-knightquest-jim-krieg-interview-bane/",
+     "source": "Polygon",
+     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/knightfallpt2_knightquest_still_3840x2160_07.jpg",
+     "publishedAt": "2026-12-26T21:00:17.000Z",
+     "also": []
+    },
+    {
+     "id": "1ncphhp",
+     "title": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
+     "summary": "If you've ever doubted the passion elicited by Jak & Daxter, Naughty Dog's missing link which connects Crash Bandicoot and Uncharted (and one of the best platformer series of the aughts), look no further than the OpenGOAL ports of the original trilogy.",
+     "more": "It's among the biggest and most ambitious console port fan projects you can find on the web, and back when work began to wrap up on the port of Jak 3, it seemed like the comparatively niche racing spinoff Jak X: Combat Racing might not be in the cards. As it turns out, though, Christmas miracles do happen, and a playable beta version of Jak X's OpenGOAL port has just released. It doesn't support online play just yet, but you can get a taste of the old combat-karting game in its standard offline modes and local split-screen.",
+     "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
      "source": "PC Gamer",
-     "image": "https://cdn.mos.cms.futurecdn.net/vPhTH2n3yakQq35jPZvJQS-1920-80.jpg",
+     "image": "https://cdn.mos.cms.futurecdn.net/PEgvFJKn7TpFp7pZin7suR-1920-80.jpg",
+     "publishedAt": "2026-12-26T19:44:26.000Z",
+     "also": []
+    },
+    {
+     "id": "1ryhdd6",
+     "title": "Hideshi Hino, Illustrious Horror Mangaka Who Charlie Sheen Called The FBI Over, Dies At 80",
+     "summary": "Emerging from alternative ‘60s magazines, Hino is best known for chilling works like Panorama of Hell and duping the Major League star into reporting a murder.",
+     "more": "",
+     "url": "https://kotaku.com/hideshi-hino-illustrious-horror-mangaka-who-charlie-sheen-called-the-fbi-over-dies-at-80-2001013682",
+     "source": "Kotaku",
+     "image": "https://kotaku.com/app/uploads/2026/12/hideshihino-1280x915.jpg",
+     "publishedAt": "2026-12-26T19:00:53.000Z",
+     "also": []
+    },
+    {
+     "id": "1deq92n",
+     "title": "Insect brains playing Doom, binocular overlap and dancing Amazon speakers were just some of our hardware highlights of 2026",
+     "summary": "It really has been quite the year. In some ways it has rocketed past in lightning speed and in other ways it's felt like the longest 12 months of my life.",
+     "more": "And it has most definitely not been a wholly positive one, either, though there have been some positives (monitors! Valve hardware! peripherals! actually good Intel chips!). But not every moment that shapes our hobby, or grabs our attention has to be positive. After all, we've spent much of this year writing about one of the most destructive trends ever to hit PC gaming: the memory crisis and the resulting PC component pricing pain it has wrought. Gear of the Year. Check out more of the year's best tech in our PC Gamer Hardware Awards 2026 coverage.",
+     "url": "https://www.pcgamer.com/hardware/insect-brains-playing-doom-binocular-overlap-and-dancing-amazon-speakers-were-just-some-of-our-hardware-highlights-of-2026/",
+     "source": "PC Gamer",
+     "image": "https://cdn.mos.cms.futurecdn.net/3wJRyTdVGbKQDMRJg9UybR-1920-80.jpg",
+     "publishedAt": "2026-12-26T18:00:00.000Z",
+     "also": []
+    },
+    {
+     "id": "110lzwb",
+     "title": "Marvel is Officially Rebooting The Hulk in 2027",
+     "summary": "After a co-starring appearance in Spider-Man: Brand New Day and strong hints that the Hulk will play a major role in next year's Avengers: Secret Wars, Marvel is giving one of its oldest heroes a fresh start in 2027.",
+     "more": "Marvel is rolling out the red (or maybe green) carpet next year to kick off an all-new era for the Jade Giant. With the Infernal Hulk saga set to wrap up in 2027, Marvel Comics has revealed that Bruce Banner is getting back to basics with a new #1 from an incredible creative team.",
+     "url": "https://www.polygon.com/hulk-new-series-2027-free-comic-book-day/",
+     "source": "Polygon",
+     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/hulk-alex-ross.jpg",
+     "publishedAt": "2026-12-26T19:45:17.000Z",
+     "also": []
+    },
+    {
+     "id": "iplfs6",
+     "title": "What to Expect From Nintendo in 2027",
+     "summary": "It’s my favorite moment of the year: Nintendo predictions time. 2026 was the first full year of the Switch 2, and Nintendo delivered a really strong lineup of exclusives including Pokemon Pokopia, Splatoon Raiders, Fire Emblem: Fortune’s Weave, and The Legend of Zelda: Ocarina of Time.",
+     "more": "But now it’s time to turn the page to 2027, and while we know Nintendo’s roadmap for the first quarter of the year, the rest is largely a mystery. With some notable exceptions, Nintendo’s playbook this generation is to hold off on revealing a game until it’s just a few months out from release, meaning the lineup could hold some pretty big surprises. Here’s what to expect from Nintendo in 2027. Nintendo in 2027: What’s Already On the Books. This is my fourth year writing this annual article, and I always like to start by recapping everything we already know is on the way.",
+     "url": "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027",
+     "source": "IGN",
+     "image": "https://assets-prd.ignimgs.com/2026/12/18/whattoexpect-nintendo-2027-blogroll-1797581383831.jpg",
      "publishedAt": "2026-12-26T17:00:00.000Z",
      "also": []
     },
     {
-     "id": "rhsvyb",
-     "title": "Stardew Valley is still king of cozy gaming and that's healthy, actually",
-     "summary": "If being raised on '90s-era fantasy novels taught me anything, it's that a bit of monarchy never hurt anyone so long as you have a Good King instead of an Evil King.",
-     "more": "Lucky for us cozy gaming peasantry that we have such a king, the kind who says \"Please, you know how I hate the bowing and the titles. Just call me by my first name: Stardew. Oh, and of course I decree there shall be free game updates for everyone.\" We all know the Stardew Valley origin story by now. It was (mostly) the work of one developer, Eric Barone, a love letter to the niche farming sim series Harvest Moon that had never come to PC, that exploded in sudden popularity when it launched in 2016.",
-     "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-is-still-king-of-cozy-gaming-and-thats-healthy-actually/",
-     "source": "PC Gamer",
-     "image": "https://cdn.mos.cms.futurecdn.net/WCJ7ZqY3vFxvUrRA854eFk-1920-80.jpg",
-     "publishedAt": "2026-12-26T16:00:00.000Z",
-     "also": []
-    },
-    {
-     "id": "1a0mzn1",
-     "title": "The Razer Wolverine V4 Pro is the best thing I've tested in 2026, improving on the old model while adding a hefty sprinkle of customisation to the pot",
-     "summary": "Gear of the year. Razer Wolverine V4 Pro. With a $200 MSRP, the Wolverine V4 Pro is an expensive gaming controller. However, when it comes to its gaming responses, build quality, customisation, and switch feel, there's none better.",
-     "more": "Razer has taken one of the best gaming controller designs money can buy and improved it even further—and for that, it's won me over. Key specs: Wireless | 26-hour battery life | Capacitive sensors | 8K polling | Magnetic rear buttons and faceplate. Read our full review. One of the best parts about wrapping up the year here at PC Gamer is the chance to look back and pick one piece of kit you liked best from 2026. And for me, there's little question. It's the Razer Wolverine V4 Pro, a $200 gaming controller that, to my mind at least, actually justifies the expense.",
-     "url": "https://www.pcgamer.com/hardware/controllers/the-razer-wolverine-v4-pro-is-the-best-thing-ive-tested-in-2026-improving-on-the-old-model-while-adding-a-hefty-sprinkle-of-customisation-to-the-pot/",
-     "source": "PC Gamer",
-     "image": "https://cdn.mos.cms.futurecdn.net/6Ao6hTH5MMdarDiU8WWj5o-1920-80.jpg",
-     "publishedAt": "2026-12-26T16:00:00.000Z",
-     "also": []
-    },
-    {
-     "id": "loytad",
-     "title": "8 Must-Play JRPGs For People With Real-Life Schedules",
-     "summary": "It’s 9:15 on a Wednesday night. The dishes are done. You have about 45 minutes before bed, and you’re a JRPG fan (or you were, when you had more time).",
-     "more": "JRPGs tend to demand dozens of hours from players — and they can make it very difficult to pause, as some of them will interrupt you with a battle every few steps.",
-     "url": "https://www.polygon.com/low-commitment-jrpgs/",
-     "source": "Polygon",
-     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/chained-echoes-key-art-cropped.png",
-     "publishedAt": "2026-12-26T16:41:42.000Z",
-     "also": []
-    },
-    {
-     "id": "rhxa8e",
-     "title": "Roblox Pays $75 Million To Settle ‘Pixel Predator’ Lawsuit As The Backlash Over Child Safety Intensifies",
-     "summary": "Roblox's CEO recently told the FTC to stop trying to push kids off its platform.",
+     "id": "13kijwf",
+     "title": "Avengers: Doomsday Hate Train Continues After Joe Russo Acknowledges Fans Only Caught A ‘Glimpse’ Of Scarlet Witch Fight",
+     "summary": "The biggest showdown in the movie happens almost entirely offscreen.",
      "more": "",
-     "url": "https://kotaku.com/roblox-pays-75-million-to-settle-pixel-predator-lawsuit-as-the-backlash-over-child-safety-intensifies-2001013671",
+     "url": "https://kotaku.com/avengers-doomsday-hate-train-continues-after-joe-russo-acknowledges-fans-only-caught-a-glimpse-of-scarlet-witch-fight-2001013674",
      "source": "Kotaku",
-     "image": "https://kotaku.com/app/uploads/2026/12/pixel-friends.jpg",
-     "publishedAt": "2026-12-26T16:01:32.000Z",
-     "also": []
-    },
-    {
-     "id": "14a6idm",
-     "title": "007 First Light Underwent A Major Late-Development Overhaul After Disappointing Feedback",
-     "summary": "IO Interactive released 007 First Light to positive reviews in May and even went on to snag a Game of the Year nomination at The Game Awards 2026.",
-     "more": "In an interview with Polygon earlier this month, though, developers revealed that the James Bond game went through a major overhaul in the final stages of development.",
-     "url": "https://www.polygon.com/007-first-light-development-overhaul/",
-     "source": "Polygon",
-     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/05/007-first-light-cast-cameos-patrick-gibson.jpg",
-     "publishedAt": "2026-12-26T16:36:33.000Z",
-     "also": []
-    },
-    {
-     "id": "1gb60gd",
-     "title": "Final Fantasy 7 Revelation’s Director Waxes Nostalgic About Working On Final Fantasy 13: ‘I Look At It And Think How Good The Real-Time Visuals Are’",
-     "summary": "Naoki Hamaguchi talks about how things have changed since the PS3 era.",
-     "more": "",
-     "url": "https://kotaku.com/final-fantasy-7-revelations-director-waxes-nostalgic-about-working-on-final-fantasy-13-i-look-at-it-and-think-how-good-the-real-time-visuals-are-2001013006",
-     "source": "Kotaku",
-     "image": "https://kotaku.com/app/uploads/2021/06/b37aab25d1904a9112059350a592dac6-1280x720.jpg",
-     "publishedAt": "2026-12-26T15:19:01.000Z",
+     "image": "https://kotaku.com/app/uploads/2026/12/scarlet-witch-1280x720.jpg",
+     "publishedAt": "2026-12-26T18:00:26.000Z",
      "also": []
     }
    ]
@@ -1334,6 +1357,17 @@
    "color": "#d946ef",
    "description": "Runways, streetwear, drops and style",
    "items": [
+    {
+     "id": "69m3tu",
+     "title": "Beauty Marks: The Best Beauty Looks of the Week",
+     "summary": "Frosted eyelids, Hitchcock heroine hair, and a sprinkling of Christmas sparkle: The festive season has yielded plenty of beauty inspiration for New Year’s Eve.",
+     "more": "",
+     "url": "https://www.vogue.com/slideshow/best-beauty-looks-of-the-week-december-26",
+     "source": "Vogue",
+     "image": "https://assets.vogue.com/photos/6b302833ddeb4e35a60b5f61/master/pass/brycescarlett_1796944151_4049382083214130758_5216917.png",
+     "publishedAt": "2026-12-26T21:07:34.000Z",
+     "also": []
+    },
     {
      "id": "16t4hzg",
      "title": "Nike Unveils the SHAI 002 With a Work Boot-Inspired Toe",
@@ -1350,6 +1384,28 @@
        "title": "Shai Gilgeous-Alexander’s First Nike Sneaker Is Inspired by Steel Toe Boots and Soccer Cleats"
       }
      ]
+    },
+    {
+     "id": "1jqqjsa",
+     "title": "How to Watch the 2026 AKC National Championship Dog Show Special Streaming Online for Free",
+     "summary": "The three-hour broadcast airs on ABC on Dec. 27, but you can also stream the event online without cable.",
+     "more": "",
+     "url": "https://wwd.com/shop/shop-home/watch-akc-national-championship-dog-show-2026-online-stream-1239509851/",
+     "source": "WWD",
+     "image": "",
+     "publishedAt": "2026-12-26T20:52:00.000Z",
+     "also": []
+    },
+    {
+     "id": "qrhywi",
+     "title": "From Asics Sneakers to Timberland Boots, These Boxing Day Deals and Promo Codes Offer Up to 60% Off Shoes Online",
+     "summary": "While Boxing Day was once known for its doorbuster deals at the mall, you don't have to line up to take advantage of this year's sales.",
+     "more": "",
+     "url": "https://wwd.com/shop/shop-shoes/best-boxing-day-2026-sneaker-shoe-deals-discount-code-sales-1239512386/",
+     "source": "WWD",
+     "image": "",
+     "publishedAt": "2026-12-26T19:51:39.000Z",
+     "also": []
     },
     {
      "id": "udomf6",
@@ -1407,17 +1463,6 @@
      "also": []
     },
     {
-     "id": "1wypvug",
-     "title": "What Actually Sold at Five Japanese Sneaker Shops in 2026",
-     "summary": "The two sides of Japan’s sneaker market were separated by a few inches of rubber this year. At BILLY’S ENT, a suede adidas Stan Smith cut low enough to pass for a dress shoe was a hit.",
-     "more": "Over at atmos pink, the best-selling sneaker was an Air Jordan 1 with a triple-stacked platform.The shops were among five retailers that spoke to FASHIONSNAP about what sold in 2026. Each reported on its own customers, so the results tell us more about who shops where than which sneaker sold the most pairs across Japan.For atmos pink, the appeal of the women’s Air Jordan 1 Triple Stack was precisely how hard it was to find another shoe that tall. Customers looking for the extra height often bought a pair on sight.",
-     "url": "https://hypebeast.com/2026/12/japan-best-selling-sneakers-2026-atmos-mita-billys-air-max-95",
-     "source": "Hypebeast",
-     "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F26%2Fjapan-sneaker-shop-bestsellers-2026-00.jpg?w=800&cbr=1&q=90&fit=max",
-     "publishedAt": "2026-12-26T11:48:51.000Z",
-     "also": []
-    },
-    {
      "id": "cskuus",
      "title": "Olivia Wilde’s Golden Globes Red Carpet Style Has Had a Glittering Streak Since Her ‘House’ Days",
      "summary": "The two-time 2027 Golden Globe nominee has brought designs by Gucci, Marchesa, Michael Kors Collection and more to the awards ceremony.",
@@ -1426,28 +1471,6 @@
      "source": "WWD",
      "image": "",
      "publishedAt": "2026-12-26T07:00:00.000Z",
-     "also": []
-    },
-    {
-     "id": "1kqxl20",
-     "title": "How Fashion Looked to Its Own Archives in 2026",
-     "summary": "This year, archival items became uber-covetable commodities on social media and on the red carpet.",
-     "more": "",
-     "url": "https://wwd.com/fashion-news/fashion-scoops/fashion-looked-to-its-own-archives-2026-1239510793/",
-     "source": "WWD",
-     "image": "",
-     "publishedAt": "2026-12-26T05:01:00.000Z",
-     "also": []
-    },
-    {
-     "id": "9u38zj",
-     "title": "The 170-Year-Old BHV Department Store Is Closing",
-     "summary": "Its Paris and Yvelines locations will shutter definitively on Dec. 27.",
-     "more": "",
-     "url": "https://wwd.com/business-news/retail/170-year-old-bhv-department-store-close-1239512228/",
-     "source": "WWD",
-     "image": "",
-     "publishedAt": "2026-12-25T22:31:03.000Z",
      "also": []
     }
    ]
@@ -1460,271 +1483,271 @@
    "description": "What the world is searching for right now",
    "items": [
     {
-     "id": "1rkszju",
-     "title": "Portland Trail Blazers vs Washington Wizards Prediction, Picks & Odds | NBA Saturday",
-     "summary": "Searches for “trail blazers vs wizards” are spiking (10000+ searches). Also making headlines: “Portland Trail Blazers Injury Report vs. Washington Wizards (Dec. 26)” (Yahoo Sports).",
-     "more": "",
-     "url": "https://www.sportsgambler.com/betting-tips/basketball/portland-trail-blazers-vs-washington-wizards-prediction-odds-6019993/",
-     "source": "Sportsgambler",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHEhi7X18gxL0XHvGxZvk-qPEyB7N6YZ4Pvyp1qVeiSSeLUbUlia-Trd4K3h0",
-     "publishedAt": "2026-12-26T17:00:00.000Z",
+     "id": "1r5wg6f",
+     "title": "From 1971 to 2026 tripleheader for the ages, a look at history and future of NFL on Christmas",
+     "summary": "Searches for “nfl plus” are spiking (10000+ searches). Also making headlines: “Why are CBS and Fox NFL announcers calling Christmas Day games on Netflix?”",
+     "more": "(Cleveland.com).",
+     "url": "https://www.nfl.com/news/from-1971-to-2026-tripleheader-for-the-ages-a-look-at-history-and-future-of-nfl-on-christmas",
+     "source": "NFL.com",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcROpbv01Fe63HNx8GfG3nD6h-W9c-OY2SbhR6y8xbm5JYOElzJ7gdzAysilcJU",
+     "publishedAt": "2026-12-26T21:30:00.000Z",
      "also": [
       {
-       "source": "Yahoo Sports",
-       "url": "https://sports.yahoo.com/nba/articles/portland-trail-blazers-injury-report-163254421.html",
-       "title": "Portland Trail Blazers Injury Report vs. Washington Wizards (Dec. 26)"
+       "source": "Cleveland.com",
+       "url": "https://www.cleveland.com/news/2026/12/why-are-cbs-and-fox-nfl-announcers-calling-christmas-day-games-on-netflix.html",
+       "title": "Why are CBS and Fox NFL announcers calling Christmas Day games on Netflix?"
       },
       {
-       "source": "Bullets Forever",
-       "url": "https://www.bulletsforever.com/washington-wizards-preview/75036/washington-wizards-portland-trail-blazers-nba-game-preview",
-       "title": "Preview: Wizards host Trail Blazers on Saturday"
+       "source": "USA Today",
+       "url": "https://www.usatoday.com/story/sports/nfl/2026/12/25/christmas-day-nfl-announcers-netflix-fox/93278458007/",
+       "title": "Who are the announcers for NFL Christmas Day games? Netflix, Fox full list"
       }
      ],
      "trend": {
-      "query": "trail blazers vs wizards",
+      "query": "nfl plus",
       "traffic": 10000,
       "trafficLabel": "10000+"
      }
     },
     {
-     "id": "1hm9z3d",
-     "title": "Oregon Ducks discuss coach Dan Lanning and offensive coordinator Chip Kelly's personal alignment",
-     "summary": "Searches for “chip kelly” are spiking (1000+ searches). Also making headlines: “Oregon's hire of Chip Kelly was MASSIVE for Duck fans after letdown of '26 season, stage set for '27” (Central Oregon Daily).",
+     "id": "13oimcx",
+     "title": "Newcastle United v Manchester City: Premier League – live",
+     "summary": "Searches for “newcastle vs man city” are spiking (5000+ searches). Also making headlines: “Newcastle vs. Man City LIVE: Premier League updates, score and commentary” (ESPN).",
      "more": "",
-     "url": "https://sports.yahoo.com/general/videos/oregon-ducks-discuss-coach-dan-061832030.html",
-     "source": "Yahoo Sports",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjPfQ8yijTD5L6fOwYx1QIB2sL_1_rMSj096vpaO1-_9hxLDIig2nPlEWdsiQ",
-     "publishedAt": "2026-12-26T17:20:00.000Z",
-     "also": [
-      {
-       "source": "Central Oregon Daily",
-       "url": "https://www.centraloregondaily.com/sports/oregon_ducks/oregons-hire-of-chip-kelly-was-massive-for-duck-fans-after-letdown-of-26-season/video_6940bb39-892c-579f-b511-4b57b0de3011.html",
-       "title": "Oregon's hire of Chip Kelly was MASSIVE for Duck fans after letdown of '26 season, stage set for '27"
-      },
-      {
-       "source": "Herald and News",
-       "url": "https://www.heraldandnews.com/sports/column-chip-kelly-s-oregon-homecoming-isn-t-about-nostalgia/article_5ce1fe5e-841e-4631-b51c-83551d23f906.html",
-       "title": "Column: Chip Kelly’s Oregon homecoming isn’t about nostalgia"
-      }
-     ],
-     "trend": {
-      "query": "chip kelly",
-      "traffic": 1000,
-      "trafficLabel": "1000+"
-     }
-    },
-    {
-     "id": "1jdp598",
-     "title": "US storm continues to disrupt holiday travel",
-     "summary": "Searches for “flights canceled” are spiking (2000+ searches). Also making headlines: “More storms threaten post-Christmas travel, with 50 million under flood alerts in the East” (NBC News).",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
-     "source": "BBC",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTay_oiS3AmgSFATEWO0rEpQlYhj8IG7C1iLuoliJsoFT1N4_GL2uRmgmQ0Xlo",
-     "publishedAt": "2026-12-26T17:20:00.000Z",
-     "also": [
-      {
-       "source": "NBC News",
-       "url": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486",
-       "title": "More storms threaten post-Christmas travel, with 50 million under flood alerts in the East"
-      },
-      {
-       "source": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
-       "title": "Potent US Christmas storm knocks out power and disrupts travel"
-      }
-     ],
-     "trend": {
-      "query": "flights canceled",
-      "traffic": 2000,
-      "trafficLabel": "2000+"
-     }
-    },
-    {
-     "id": "84k03d",
-     "title": "Anthony Davis ruled out; Jaylon Tyson out at least 7-10 days",
-     "summary": "Searches for “is anthony davis playing tonight” are spiking (500+ searches). Also making headlines: “Are Anthony Davis, Kyshawn George playing today?",
-     "more": "Wizards vs. Trail Blazers injury report” (Yahoo Sports).",
-     "url": "https://www.espn.com/nba/story/_/id/50869599/anthony-davis-ruled-jaylon-tyson-least-7-10-days",
-     "source": "ESPN",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSy-k-tk1xDTPR2kHz3z8-rQE_e6UA5_uirCFSC5zAK9jfEW-lkY3OgFvgT4uU",
-     "publishedAt": "2026-12-26T17:20:00.000Z",
-     "also": [
-      {
-       "source": "Yahoo Sports",
-       "url": "https://sports.yahoo.com/nba/articles/anthony-davis-kyshawn-george-playing-162523427.html",
-       "title": "Are Anthony Davis, Kyshawn George playing today? Wizards vs. Trail Blazers injury report"
-      },
-      {
-       "source": "Hoops Rumors",
-       "url": "https://www.hoopsrumors.com/2026/12/wizards-notes-davis-coulibaly-george-riley-dybantsa-ukomadu.html",
-       "title": "Wizards Notes: Davis, Coulibaly, George, Riley, Dybantsa, Ukomadu"
-      }
-     ],
-     "trend": {
-      "query": "is anthony davis playing tonight",
-      "traffic": 500,
-      "trafficLabel": "500+"
-     }
-    },
-    {
-     "id": "1xcof2s",
-     "title": "Game Preview: Virginia Tech vs. Army in the 2026 Military Bowl",
-     "summary": "Searches for “virginia tech football” are spiking (500+ searches). Also making headlines: “Three Virginia Tech Players to Watch in the Military Bowl” (Sports Illustrated).",
-     "more": "",
-     "url": "https://247sports.com/college/virginia-tech/longformarticle/virginia-tech-army-military-bowl-preview-2026-294812089/",
-     "source": "247Sports",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQG4NLZlTyWAYSvnby4ZCoq6lQ_YblhuJRGcSVTxRfXQ_hA_qvYNAeiNcYqlTI",
-     "publishedAt": "2026-12-26T17:20:00.000Z",
-     "also": [
-      {
-       "source": "Sports Illustrated",
-       "url": "https://www.si.com/college/virginiatech/football/three-virginia-tech-players-to-watch-in-the-military-bowl-01mahnzyvep5",
-       "title": "Three Virginia Tech Players to Watch in the Military Bowl"
-      },
-      {
-       "source": "Fighting Gobbler",
-       "url": "https://fightinggobbler.com/virginia-tech-football-list-of-transfer-portal-departures-opt-outs-for-the-military-bowl",
-       "title": "Virginia Tech football list of transfer portal departures & opt-outs for the Military Bowl"
-      }
-     ],
-     "trend": {
-      "query": "virginia tech football",
-      "traffic": 500,
-      "trafficLabel": "500+"
-     }
-    },
-    {
-     "id": "15kdvms",
-     "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
-     "summary": "Searches for “rio ngumoha” are spiking (200+ searches). Also making headlines: “Liverpool reveal Ngumoha latest as Chelsea get update on potential transfer profit” (London Evening Standard).",
-     "more": "",
-     "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool",
+     "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
      "source": "The Guardian",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQaGj91ywBvMyxh3VbjlgtgAjp09JbZKzfQQhJxXBcKStcn4t8-pPhzsKwJ89o",
-     "publishedAt": "2026-12-26T17:30:00.000Z",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDJkDlnTpJQdVrRSS8lCV0CI1Gq8cH2FeFyk2JcGE-PjcdjaQEfqVUJBuQ1gc",
+     "publishedAt": "2026-12-26T19:20:00.000Z",
      "also": [
       {
-       "source": "London Evening Standard",
-       "url": "https://www.standard.co.uk/sport/football/liverpool-fc-ngumoha-contract-chelsea-transfer-profit-b1310098.html",
-       "title": "Liverpool reveal Ngumoha latest as Chelsea get update on potential transfer profit"
+       "source": "ESPN",
+       "url": "https://www.espn.com.au/football/story/_/id/50885478/newcastle-vs-man-city-live-premier-league-updates-score",
+       "title": "Newcastle vs. Man City LIVE: Premier League updates, score and commentary"
       },
       {
-       "source": "Sky Sports",
-       "url": "https://www.skysports.com/football/video/13627096/andoni-iraola-quizzed-on-rio-ngumoha-links-to-bayern-munich",
-       "title": "Andoni Iraola quizzed on Rio Ngumoha links to Bayern Munich"
+       "source": "BBC",
+       "url": "https://www.bbc.com/news/articles/ckvggxvz4zeyo",
+       "title": "Newcastle fan on festive football travel issues made worse by TV kick-offs"
       }
      ],
      "trend": {
-      "query": "rio ngumoha",
-      "traffic": 200,
-      "trafficLabel": "200+"
-     }
-    },
-    {
-     "id": "uo5m7f",
-     "title": "Taylor Sheridan’s ‘Tulsa King’ Is Officially Changing Its Winning Formula For Season 5",
-     "summary": "Searches for “taylor sheridan tulsa king season 5” are spiking (1000+ searches). Also making headlines: “‘Tulsa King’ Finale Leaves One Survivor: Episode 10 Ending Explained” (Taste of Country).",
-     "more": "",
-     "url": "https://collider.com/tulsa-king-season-5-new-york-sylvester-stallone-paramount-plus/",
-     "source": "Collider",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwRZlYqB3f8wuqBLA3ZLxmxwm1y13UlUpx-rS59xCFked6_rOOnk9A1elJoXY",
-     "publishedAt": "2026-12-26T17:00:00.000Z",
-     "also": [
-      {
-       "source": "Taste of Country",
-       "url": "https://tasteofcountry.com/tulsa-king-review-season-4-episode-10-ending-explained/",
-       "title": "‘Tulsa King’ Finale Leaves One Survivor: Episode 10 Ending Explained"
-      },
-      {
-       "source": "IMDb",
-       "url": "https://www.imdb.com/news/ni66166868/?ref_=nmnw_art_perm",
-       "title": "Taylor Sheridan’s Best Crime Show Officially Kills Off 2 Major Characters"
-      }
-     ],
-     "trend": {
-      "query": "taylor sheridan tulsa king season 5",
-      "traffic": 1000,
-      "trafficLabel": "1000+"
-     }
-    },
-    {
-     "id": "hu9g6o",
-     "title": "WNBA star Sophie Cunningham shows off shotgun skills on Christmas Day in latest pitch to cowboys",
-     "summary": "Searches for “sophie cunningham” are spiking (5000+ searches). Also making headlines: “Sophie Cunningham shows off impressive skeet shooting on Christmas Day” (Yahoo Sports).",
-     "more": "",
-     "url": "https://www.foxnews.com/outkick-sports/wnba-star-sophie-cunningham-shows-shotgun-skills-christmas-day-latest-pitch-cowboys",
-     "source": "Fox News",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSqrfrQMMEi39MHWEKXRtPIxI5fEfCBAIiQAhVkyFv89tNj2xd1tBMe6YC7u74",
-     "publishedAt": "2026-12-26T16:50:00.000Z",
-     "also": [
-      {
-       "source": "Yahoo Sports",
-       "url": "https://sports.yahoo.com/wnba/articles/sophie-cunningham-shows-off-impressive-133541576.html",
-       "title": "Sophie Cunningham shows off impressive skeet shooting on Christmas Day"
-      },
-      {
-       "source": "Limapagi",
-       "url": "https://www.limapagi.id/en/cunningham-offseason-shooting-wnba-future",
-       "title": "Cunningham Displays Shooting Skills as WNBA Future Remains Uncertain"
-      }
-     ],
-     "trend": {
-      "query": "sophie cunningham",
+      "query": "newcastle vs man city",
       "traffic": 5000,
       "trafficLabel": "5000+"
      }
     },
     {
-     "id": "106bw9s",
-     "title": "Liverpool star's contract talks hit deadlock as Reds decide to accept offer in January on one condition",
-     "summary": "Searches for “joe gomez” are spiking (200+ searches). Also making headlines: “Is Joe Gomez Liverpool's left-back SOLUTION?” (OneFootball).",
+     "id": "lxdxp",
+     "title": "Elizabeth Hurley celebrates the holidays with nearly nude photo and her ‘Daddy’s favorite Christmas song’",
+     "summary": "Searches for “liz hurley” are spiking (1000+ searches). Also making headlines: “Elizabeth Hurley Shares Cheeky Christmas Photo Posing Nude in Front of the Tree” (People.com).",
      "more": "",
-     "url": "https://www.football365.com/news/liverpool-stars-contract-talks-hit-deadlock-reds-accept-offer-january-one-condition",
-     "source": "Football365",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQwggK-xc7y6ZkOs8Zt7wzZNC3pdQGSywjpaLNKi4aA1Pn3-3VJ4vAaDgNoV8k",
-     "publishedAt": "2026-12-26T17:30:00.000Z",
+     "url": "https://ew.com/elizabeth-hurley-celebrates-christmas-nude-pic-daddys-favorite-song-12415855",
+     "source": "Entertainment Weekly",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSdwYpbYY_Li6FVXXsGV4SX9BxE6JNSRXfIEGrew_BD_huIZ3rmMYE2Yae0NEw",
+     "publishedAt": "2026-12-26T21:30:00.000Z",
      "also": [
       {
-       "source": "OneFootball",
-       "url": "https://onefootball.com/en/video/is-joe-gomez-liverpools-left-back-solution-43975660",
-       "title": "Is Joe Gomez Liverpool's left-back SOLUTION?"
+       "source": "People.com",
+       "url": "https://people.com/elizabeth-hurley-shares-christmas-photo-nude-12415857",
+       "title": "Elizabeth Hurley Shares Cheeky Christmas Photo Posing Nude in Front of the Tree"
       },
       {
-       "source": "Tribuna.com",
-       "url": "https://tribuna.com/en/news/2026-12-26-joe-gomez-ready-to-leave-liverpool-as-contract-talks-stall/",
-       "title": "Joe Gomez ready to leave Liverpool as contract talks stall"
+       "source": "PinkNews",
+       "url": "https://www.thepinknews.com/2026/12/26/elizabeth-hurley-nude-christmas-2026/",
+       "title": "Elizabeth Hurley, 61, poses nude behind a Christmas stocking in cheeky photo"
       }
      ],
      "trend": {
-      "query": "joe gomez",
+      "query": "liz hurley",
+      "traffic": 1000,
+      "trafficLabel": "1000+"
+     }
+    },
+    {
+     "id": "hfvsx9",
+     "title": "Daniel Jones takes reins as Falcons' QB1 with focus on Sunday vs. Bucs, future",
+     "summary": "Searches for “daniel jones” are spiking (500+ searches). Also making headlines: “Falcons use standard practice squad elevation on QB Daniel Jones, WR Antwane Wells Jr.”",
+     "more": "(Atlanta Falcons).",
+     "url": "https://www.espn.com/nfl/story/_/id/50869082/daniel-jones-takes-falcons-qb1-eye-future",
+     "source": "ESPN",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiWJtPks12J0j2dr6P6Vyv055El8QXar9nnyawebjUo-jIB33OxaStCIvFL4Q",
+     "publishedAt": "2026-12-26T21:40:00.000Z",
+     "also": [
+      {
+       "source": "Atlanta Falcons",
+       "url": "https://www.atlantafalcons.com/news/falcons-standard-practice-squad-elevation-qb-daniel-jones-wr-antwane-wells",
+       "title": "Falcons use standard practice squad elevation on QB Daniel Jones, WR Antwane Wells Jr."
+      },
+      {
+       "source": "CBS Sports",
+       "url": "https://www.cbssports.com/fantasy/football/news/falcons-daniel-jones-elevated-from-practice-squad-655314/",
+       "title": "Falcons' Daniel Jones: Elevated from practice squad"
+      }
+     ],
+     "trend": {
+      "query": "daniel jones",
+      "traffic": 500,
+      "trafficLabel": "500+"
+     }
+    },
+    {
+     "id": "166vzx6",
+     "title": "Joe Burrow’s rumored gf Olivia Ponton flaunts Victoria’s Secret Christmas collection",
+     "summary": "Searches for “joe burrow girlfriend” are spiking (500+ searches). Also making headlines: “Joe Burrow's rumored model girlfriend Olivia Ponton stuns in Victoria's Secret style workout video” (The Big Lead).",
+     "more": "",
+     "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/joe-burrow-rumored-gf-olivia-191210195.html",
+     "source": "Yahoo",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTMh-C5twuVicn0nxOLx4HXqIWUiiB13WS4D3d84qAhvs3Wbj1qpRiDtL2fdxs",
+     "publishedAt": "2026-12-26T21:40:00.000Z",
+     "also": [
+      {
+       "source": "The Big Lead",
+       "url": "https://www.thebiglead.com/joe-burrow-model-girlfriend-olivia-ponton-stuns-victorias-secret-style-workout-video/",
+       "title": "Joe Burrow's rumored model girlfriend Olivia Ponton stuns in Victoria's Secret style workout video"
+      },
+      {
+       "source": "The Blast",
+       "url": "https://theblast.com/905651/olivia-ponton-shows-little-xmas-secret/",
+       "title": "Olivia Ponton In Plunging Undies Shows Her ‘Victoria’s Little Xmas Secret’"
+      }
+     ],
+     "trend": {
+      "query": "joe burrow girlfriend",
+      "traffic": 500,
+      "trafficLabel": "500+"
+     }
+    },
+    {
+     "id": "vxan9e",
+     "title": "Inside Dakota Johnson and MGK’s First Holiday Plans as a Couple (Exclusive Source)",
+     "summary": "Searches for “dakota johnson” are spiking (200+ searches). Also making headlines: “Fans Are Just Discovering Dakota Johnson’s Connection With MGK & They’re Not Happy” (Yahoo).",
+     "more": "",
+     "url": "https://people.com/dakota-johnson-and-mgk-first-holiday-plans-together-exclusive-12403300",
+     "source": "People.com",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRL4A0ZT6Namjhzm8nh1D5xiqqeaE2HjDBGe_t49Xd0Sitf4V8gk3Ci5vC1kTU",
+     "publishedAt": "2026-12-26T21:40:00.000Z",
+     "also": [
+      {
+       "source": "Yahoo",
+       "url": "https://www.yahoo.com/entertainment/celebrity/articles/fans-just-discovering-dakota-johnson-160000594.html",
+       "title": "Fans Are Just Discovering Dakota Johnson’s Connection With MGK & They’re Not Happy"
+      },
+      {
+       "source": "ELLE",
+       "url": "https://www.elle.com/culture/celebrities/a74782001/dakota-johnson-machine-gun-kelly-christmas-holiday-plans-2026/",
+       "title": "Dakota Johnson and Machine Gun Kelly Are Taking a New Step in Their Relationship"
+      }
+     ],
+     "trend": {
+      "query": "dakota johnson",
       "traffic": 200,
       "trafficLabel": "200+"
      }
     },
     {
-     "id": "v1rpgo",
-     "title": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
-     "summary": "Searches for “hms glasgow” are spiking (200+ searches). Also making headlines: “HMS Glasgow suffers Boxing Day flooding incident” (Navy Lookout).",
+     "id": "bief8w",
+     "title": "‘This is my fiance’: Mary Fowler and Nathan Cleary announce engagement",
+     "summary": "Searches for “nathan cleary” are spiking (1000+ searches). Also making headlines: “‘My fiance’: Nathan Cleary and Mary Fowler announce engagement after two years” (Nine.com.au).",
      "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/cm79914yllelo",
-     "source": "BBC",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRK7fAQJAWrXu-tbdSDu3YfP0gQDXTGLX8m9TS4J97cyCoyXIvm7C1PbZE7-hA",
-     "publishedAt": "2026-12-26T17:30:00.000Z",
+     "url": "https://www.smh.com.au/national/this-is-my-fiance-mary-fowler-and-nathan-cleary-announce-engagement-20261227-p61ovh.html",
+     "source": "SMH.com.au",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzJyUWrA_4xo52r-dKvkSzeG3QvwJ4K1mx7N-Nkb1_UosEOGXIoKwxZvAYTuc",
+     "publishedAt": "2026-12-26T21:00:00.000Z",
      "also": [
       {
-       "source": "Navy Lookout",
-       "url": "https://www.navylookout.com/hms-glasgow-suffers-boxing-day-flooding-incident/",
-       "title": "HMS Glasgow suffers Boxing Day flooding incident"
+       "source": "Nine.com.au",
+       "url": "https://www.nine.com.au/entertainment/celebrity/nathan-cleary-mary-fowler-engaged-20261227-p61ovg.html",
+       "title": "‘My fiance’: Nathan Cleary and Mary Fowler announce engagement after two years"
       },
       {
-       "source": "The Herald",
-       "url": "https://www.heraldscotland.com/news/26847805.fire-crews-called-incident-bae-systems-shipyard-glasgow/",
-       "title": "Fire crews called after HMS Glasgow takes on water at Scotstoun shipyard"
+       "source": "The Australian",
+       "url": "https://www.theaustralian.com.au/sport/nrl/penrith-panthers-champion-nathan-cleary-proposes-to-matildas-star-mary-fowler/news-story/438e00c788f3c18f22c071bd23f9b6fe",
+       "title": "‘This is my fiance’: Nathan Cleary and Mary Fowler engaged"
       }
      ],
      "trend": {
-      "query": "hms glasgow",
+      "query": "nathan cleary",
+      "traffic": 1000,
+      "trafficLabel": "1000+"
+     }
+    },
+    {
+     "id": "11doe59",
+     "title": "How To Watch Bengals at Colts Week 16: TV, Streaming and Radio Information",
+     "summary": "Searches for “colts vs bengals” are spiking (500+ searches). Also making headlines: “How to watch the Cincinnati Bengals at Indianapolis Colts on December 26, 2026” (Colts.com).",
+     "more": "",
+     "url": "https://www.bengals.com/news/how-to-watch-listen-stream-colts-bengals-week-16-2026",
+     "source": "Cincinnati Bengals",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTBOtOyWOKuGIL2ZaoTH_DcKYrQtUQkBlAIvzdyYrS9pcYW2YfY5n8cm2gGkNs",
+     "publishedAt": "2026-12-26T21:20:00.000Z",
+     "also": [
+      {
+       "source": "Colts.com",
+       "url": "https://www.colts.com/news/where-to-watch-indianapolis-colts-vs-cincinnati-bengals-regular-nfl-season-week-16-2026",
+       "title": "How to watch the Cincinnati Bengals at Indianapolis Colts on December 26, 2026"
+      },
+      {
+       "source": "IndyStar",
+       "url": "https://www.indystar.com/story/sports/nfl/colts/2026/12/26/9-things-to-watch-as-colts-try-to-slow-down-joe-burrow-cincinnati-bengals/93303465007/",
+       "title": "9 things to watch as Colts try to slow down Joe Burrow, Cincinnati Bengals"
+      }
+     ],
+     "trend": {
+      "query": "colts vs bengals",
+      "traffic": 500,
+      "trafficLabel": "500+"
+     }
+    },
+    {
+     "id": "1lhhl5t",
+     "title": "Colts Week 16 Inactives, Gameday Roster vs. Bengals",
+     "summary": "Searches for “colts qb” are spiking (500+ searches). Also making headlines: “Colts release Week 16 inactives vs. Bengals” (NBC Sports).",
+     "more": "",
+     "url": "https://sports.yahoo.com/nfl/articles/colts-week-16-inactives-gameday-201908900.html",
+     "source": "Yahoo Sports",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSI9UCIacSNwyn5hJVv459wD_UKEI1YWJHNEI0BCm7ZVIXBAw4ETAHL08t2bnY",
+     "publishedAt": "2026-12-26T21:30:00.000Z",
+     "also": [
+      {
+       "source": "NBC Sports",
+       "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-26/colts-release-week-16-inactives-vs-bengals",
+       "title": "Colts release Week 16 inactives vs. Bengals"
+      },
+      {
+       "source": "Colts.com",
+       "url": "https://www.colts.com/news/practice-notebook-cb-justin-walley-only-nonparticipant-wednesday",
+       "title": "Practice Notebook: CB Justin Walley only nonparticipant Wednesday"
+      }
+     ],
+     "trend": {
+      "query": "colts qb",
+      "traffic": 500,
+      "trafficLabel": "500+"
+     }
+    },
+    {
+     "id": "1im8fxw",
+     "title": "Colts vs. Bengals preview: How Anthony Richardson Sr.'s 'steady' demeanor can help QB bounce back in Week 16",
+     "summary": "Searches for “anthony richardson” are spiking (200+ searches). Also making headlines: “Stephen Holder on the Colts’ Collapse and Anthony Richardson’s Accuracy” (93.5 / 107.5 The Fan).",
+     "more": "",
+     "url": "https://www.colts.com/news/colts-vs-bengals-preview-how-anthony-richardson-sr-s-steady-demeanor-can-help-qb-bounce-back-in-week-16",
+     "source": "Colts.com",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRLk9OT84NJcRGkM31T3yuUtxyKampYLdx19FWZXAR0awAXwo981IEpzD3qlYI",
+     "publishedAt": "2026-12-26T21:50:00.000Z",
+     "also": [
+      {
+       "source": "93.5 / 107.5 The Fan",
+       "url": "https://1075thefan.com/739013/stephen-holder-colts-breaking-down-the-collapse/",
+       "title": "Stephen Holder on the Colts’ Collapse and Anthony Richardson’s Accuracy"
+      },
+      {
+       "source": "Yahoo Sports",
+       "url": "https://sports.yahoo.com/nfl/articles/3-questions-colts-must-answer-190003917.html",
+       "title": "3 Questions the Colts Must Answer in Final Stretch"
+      }
+     ],
+     "trend": {
+      "query": "anthony richardson",
       "traffic": 200,
       "trafficLabel": "200+"
      }
@@ -1738,6 +1761,17 @@
    "color": "#eab308",
    "description": "Bitcoin, blockchain and digital assets",
    "items": [
+    {
+     "id": "19psljk",
+     "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+     "summary": "US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congressional power leaves the future of broader reforms uncertain.",
+     "more": "",
+     "url": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027",
+     "source": "Cointelegraph",
+     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg",
+     "publishedAt": "2026-12-26T18:00:00.000Z",
+     "also": []
+    },
     {
      "id": "1redefo",
      "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
@@ -1836,17 +1870,6 @@
      "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/Doge4-gID_7.png",
      "publishedAt": "2026-12-25T14:01:03.000Z",
      "also": []
-    },
-    {
-     "id": "qz2szn",
-     "title": "Here’s what happened in crypto today",
-     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-     "more": "",
-     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-     "source": "Cointelegraph",
-     "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-     "publishedAt": "2026-12-25T13:33:38.000Z",
-     "also": []
     }
    ]
   },
@@ -1891,17 +1914,6 @@
      "also": []
     },
     {
-     "id": "ejv1yx",
-     "title": "Local Leaders Are Cheering Chesapeake Pollution Grades. Scientists Say It’s Not So Simple",
-     "summary": "Virginia Gov. Abigail Spanberger’s recent election as chair of the Chesapeake Bay Program’s executive council has prompted fresh questions about whether the program’s governance, policies and progress indicators are adequate for attaining cleanup successes that have remained elusive for the past four decades.",
-     "more": "The official statements that followed Spanberger’s election celebrated the program’s successes in",
-     "url": "https://insideclimatenews.org/news/26122026/local-leaders-are-cheering-chesapeake-pollution-grades-scientists-say-its-not-so-simple/",
-     "source": "Inside Climate News",
-     "image": "",
-     "publishedAt": "2026-12-26T09:55:00.000Z",
-     "also": []
-    },
-    {
      "id": "nigs1q",
      "title": "‘My house blew into the mangrove’: rebuilding the lives torn apart by Hurricane Melissa",
      "summary": "Organisations such as Sea the Change Foundation are helping people to recover from the deadliest storm to hit the Caribbean. Donate to the charity appeal here.",
@@ -1910,6 +1922,17 @@
      "source": "The Guardian",
      "image": "https://i.guim.co.uk/img/media/f724e344b8f9437bb6d311ad15ed05ea7f005113/564_0_4100_3280/master/4100.jpg?width=700&quality=85&auto=format&fit=max&s=96d95997c2e8ef3686a5eaaf030c4213",
      "publishedAt": "2026-12-26T08:00:17.000Z",
+     "also": []
+    },
+    {
+     "id": "ejv1yx",
+     "title": "Local Leaders Are Cheering Chesapeake Pollution Grades. Scientists Say It’s Not So Simple",
+     "summary": "Virginia Gov. Abigail Spanberger’s recent election as chair of the Chesapeake Bay Program’s executive council has prompted fresh questions about whether the program’s governance, policies and progress indicators are adequate for attaining cleanup successes that have remained elusive for the past four decades.",
+     "more": "The official statements that followed Spanberger’s election celebrated the program’s successes in",
+     "url": "https://insideclimatenews.org/news/26122026/local-leaders-are-cheering-chesapeake-pollution-grades-scientists-say-its-not-so-simple/",
+     "source": "Inside Climate News",
+     "image": "",
+     "publishedAt": "2026-12-26T09:55:00.000Z",
      "also": []
     },
     {
