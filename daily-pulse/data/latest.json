@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-29T23:46:17.353Z",
- "date": "2026-12-29",
+ "generatedAt": "2026-12-30T06:47:49.731Z",
+ "date": "2026-12-30",
  "categories": [
   {
    "id": "world",
@@ -9,6 +9,23 @@
    "color": "#3b82f6",
    "description": "Top headlines from around the globe",
    "items": [
+    {
+     "id": "182hskc",
+     "title": "Adoption rights campaigner Philomena Lee dies",
+     "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1592/live/30b478e0-03e3-11f2-980a-3786c72e5a8a.jpg",
+     "publishedAt": "2026-12-30T05:07:00.000Z",
+     "also": [
+      {
+       "source": "The Guardian",
+       "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+       "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93"
+      }
+     ]
+    },
     {
      "id": "ayo2y6",
      "title": "Putin Apologized For Missile Over Finland. Here’s What We Know",
@@ -32,70 +49,19 @@
      ]
     },
     {
-     "id": "1cexipy",
-     "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-     "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
-     "publishedAt": "2026-12-29T20:40:58.000Z",
-     "also": [
-      {
-       "source": "NPR",
-       "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
-       "title": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting"
-      }
-     ]
-    },
-    {
      "id": "1507ye9",
-     "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+     "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
      "more": "",
      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
-     "publishedAt": "2026-12-29T22:06:58.000Z",
+     "publishedAt": "2026-12-30T02:28:36.000Z",
      "also": [
       {
        "source": "The Guardian",
        "url": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
        "title": "Three killed as nor’easter hits US east coast while powerful storms threaten west"
-      }
-     ]
-    },
-    {
-     "id": "1owivak",
-     "title": "US isolated as UN security council members condemn attack on Cuba",
-     "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law. US attack on Cuba – latest updates.",
-     "more": "The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing. An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags.",
-     "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=1095eabedfb74402ed92d40466fa997b",
-     "publishedAt": "2026-12-29T21:44:29.000Z",
-     "also": [
-      {
-       "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-       "title": "UN Security Council members spar over US strike on Cuba, international law"
-      }
-     ]
-    },
-    {
-     "id": "orwjn",
-     "title": "The Pope Got a Surprise Present: A Puppy",
-     "summary": "An anonymous donor gave Pope Leo XIV the 6-month-old chow chow. The Vatican said the puppy will be raised by the entire papal household.",
-     "more": "",
-     "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
-     "source": "The New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29xp-vatican-dog-ltwv/29xp-vatican-dog-ltwv-mediumSquareAt3X.jpg",
-     "publishedAt": "2026-12-29T22:46:05.000Z",
-     "also": [
-      {
-       "source": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-       "title": "Pope welcomes Chow Chow puppy Max to Vatican"
       }
      ]
     },
@@ -107,7 +73,7 @@
      "url": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html",
      "source": "The New York Times",
      "image": "https://static01.nyt.com/images/2026/12/30/multimedia/30int-theworld-cuba-taiwan-vhcp-promo/30int-theworld-cuba-taiwan-vhcp-promo-mediumSquareAt3X.jpg",
-     "publishedAt": "2026-12-29T20:42:31.000Z",
+     "publishedAt": "2026-12-30T06:26:08.000Z",
      "also": [
       {
        "source": "NPR",
@@ -117,59 +83,81 @@
      ]
     },
     {
-     "id": "16lfam",
-     "title": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
-     "summary": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response. US attack on Cuba – live updates.",
-     "more": "Could Trump’s attack backfire? What you need to know. Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes. The UK “can’t support” Donald Trump’s military strikes on Cuba, Andy Burnham has said, as ministers urged the US to de-escalate the growing crisis. The prime minister gave his first statement on Cuba more than 24 hours after Washington launched missile attacks on Havana, saying the UK had seen no evidence to justify the US president’s actions.",
-     "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=700&quality=85&auto=format&fit=max&s=37c2176ec850c2760a482a5b48ac3dcc",
-     "publishedAt": "2026-12-29T18:57:39.000Z",
-     "also": [
-      {
-       "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/29/uk-pm-cant-support-but-avoids-condemning-us-attack-on-cuba?traffic_source=rss",
-       "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba"
-      }
-     ]
-    },
-    {
-     "id": "1ihv8s5",
-     "title": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
-     "summary": "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading.",
-     "more": "Dozens of newly created accounts placed bets on the prediction market platform Polymarket ahead of the US strike on Cuba early on Monday, raising concerns about insider trading, according to a report from analytics firm BetInt. The report says 61 newly created Polymarket accounts ‌placed bets worth a total of about $17,000 on a ‌US strike against Cuba, with many making their first and only wagers within an hour ‌of creating their accounts. The accounts stood to collect roughly $143,000 ​as of early Monday, the company said.",
-     "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/ce270d27341cd4286aaad1c26af16e1b99eaf892/307_0_3154_2524/master/3154.jpg?width=700&quality=85&auto=format&fit=max&s=bd136e274f19be4efe9962249eedb277",
-     "publishedAt": "2026-12-29T17:22:00.000Z",
-     "also": [
-      {
-       "source": "The New York Times",
-       "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
-       "title": "What to Know About the U.S. Military Strikes on Cuba"
-      }
-     ]
-    },
-    {
-     "id": "1xv4gw",
-     "title": "Cubans tell of anxiety and fears over what could follow US strikes",
-     "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+     "id": "1cexipy",
+     "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+     "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
      "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/47a5/live/194ac520-03d3-11f2-9789-d34d7df2383c.jpg",
-     "publishedAt": "2026-12-29T21:34:32.000Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
+     "publishedAt": "2026-12-30T06:20:15.000Z",
      "also": []
     },
     {
-     "id": "ymdqbe",
-     "title": "Life goes on in Havana the day after",
-     "summary": "Casablanca, the neighborhood where the naval shipyard is located in Cuba, is a working-class fishing community where people already struggle with shortages of food, electricity, water and other basic necessities.",
+     "id": "1pqe6dp",
+     "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+     "summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling.",
+     "more": "Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the International Space Station, completing work to restore full functionality to one of the space station’s two external cooling loops, according to a statement from the US space agency. Nasa astronaut Anil Menon and CSA astronaut Joshua Kutryk’s final spacewalk spanned six hours and 27 minutes. During that time, the duo connected four fluid lines to finish installing a spare pump module that would address the affected hardware, which helps regulate temperatures to keep station systems operating.",
+     "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/1b93b3eea4238d2af601bf8931fd074deea796c1/457_0_1782_1426/master/1782.jpg?width=700&quality=85&auto=format&fit=max&s=990a1adb9384b2d8043e64abcd3c2f03",
+     "publishedAt": "2026-12-29T21:03:34.000Z",
+     "also": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/astronauts-complete-spacewalk-to-repair-iss-cooling-system?traffic_source=rss",
+       "title": "Astronauts complete spacewalk to repair ISS cooling system"
+      }
+     ]
+    },
+    {
+     "id": "103f5wq",
+     "title": "Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana",
+     "summary": "The U.S. ambassador defended the internationally condemned strikes in Havana, while the representative from Cuba said it was a peaceful country.",
+     "more": "President Trump is hosting Latin American leaders for dinner at his South Florida club.",
+     "url": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump",
+     "source": "The New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-cuba-live-promo8p-qzlm/29int-cuba-live-promo8p-qzlm-mediumSquareAt3X.jpg",
+     "publishedAt": "2026-12-30T05:12:18.000Z",
+     "also": []
+    },
+    {
+     "id": "1owivak",
+     "title": "US isolated as UN security council members condemn attack on Cuba",
+     "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law. The United States stood diplomatically isolated on Tuesday as allies joined other world powers in condemning its attack on Cuba as a breach of international law and demanded to see evidence to justify the bombing.",
+     "more": "An emergency meeting of the UN security council turned into a series of denunciations and expressions of concern about the Trump administration’s military strike against Havana, while around the world protesters condemned Washington and burned American flags.",
+     "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=700&quality=85&auto=format&fit=max&s=1095eabedfb74402ed92d40466fa997b",
+     "publishedAt": "2026-12-30T06:05:02.000Z",
+     "also": []
+    },
+    {
+     "id": "1mkmnp4",
+     "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+     "summary": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
      "more": "",
-     "url": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes",
-     "source": "NPR",
-     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7979x5517+0+0/resize/7979x5517!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F9e%2F8178fee74c82934d58e7a3847a20%2Fdsc8253-copy.jpg",
-     "publishedAt": "2026-12-29T21:41:24.000Z",
+     "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+     "source": "Al Jazeera",
+     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29int-yemen-mokha-1-wtcz/29int-yemen-mokha-1-wtcz-mediumSquareAt3X.jpg",
+     "publishedAt": "2026-12-30T02:30:36.000Z",
+     "also": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+       "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say"
+      }
+     ]
+    },
+    {
+     "id": "1xefaji",
+     "title": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
+     "summary": "LIV Golf, launched with the financial muscle of PIF, filed for bankruptcy protection in New Jersey in September.",
+     "more": "",
+     "url": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
+     "source": "Al Jazeera",
+     "image": "",
+     "publishedAt": "2026-12-30T06:28:42.000Z",
      "also": []
     }
    ]
@@ -182,21 +170,32 @@
    "description": "Gadgets, apps, startups and big tech",
    "items": [
     {
-     "id": "sc89bz",
-     "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
-     "summary": "He also described the company's previous AI work as a \"s**t show.\"",
-     "more": "",
-     "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
-     "source": "Engadget",
-     "image": "https://www.engadget.com/img/gallery/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/l-intro-1798584488.jpg",
-     "publishedAt": "2026-12-29T22:49:58.000Z",
+     "id": "1y2uxk4",
+     "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+     "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times.",
+     "more": "In a recording obtained by the paper, he said, \"We're such retards. Humans are so",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "publishedAt": "2026-12-29T22:44:41.000Z",
      "also": [
       {
-       "source": "The Verge",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work"
+       "source": "Engadget",
+       "url": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+       "title": "Meta AI chief says 'humans are so stupid' in leaked comments"
       }
      ]
+    },
+    {
+     "id": "952uh8",
+     "title": "How to block any website on Chrome",
+     "summary": "The internet can be dangerous, and sometimes the only way to keep the threat at bay is to block certain sites outright. Here's how to do that in Chrome.",
+     "more": "",
+     "url": "https://www.engadget.com/2355973/how-to-block-websites-on-chrome/",
+     "source": "Engadget",
+     "image": "https://www.engadget.com/img/gallery/how-to-block-any-website-on-chrome/l-intro-1798008677.jpg",
+     "publishedAt": "2026-12-30T01:00:00.000Z",
+     "also": []
     },
     {
      "id": "aw5dsz",
@@ -207,6 +206,17 @@
      "source": "The Verge",
      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&strip=all&crop=0,0,100,100",
      "publishedAt": "2026-12-29T23:24:45.000Z",
+     "also": []
+    },
+    {
+     "id": "35s514",
+     "title": "The reason why some USB ports are white",
+     "summary": "Older USB hardware plays by different rules, and one clue on its connector reveals that. Learn to read the sign, where it misleads and how to confirm the rest.",
+     "more": "",
+     "url": "https://www.engadget.com/2354142/reason-why-usb-ports-white/",
+     "source": "Engadget",
+     "image": "https://www.engadget.com/img/gallery/the-reason-why-some-usb-ports-are-white/l-intro-1797005346.jpg",
+     "publishedAt": "2026-12-30T00:00:00.000Z",
      "also": []
     },
     {
@@ -221,17 +231,6 @@
      "also": []
     },
     {
-     "id": "ah06sl",
-     "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-     "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-     "more": "",
-     "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-     "source": "TechCrunch",
-     "image": "",
-     "publishedAt": "2026-12-29T23:23:56.000Z",
-     "also": []
-    },
-    {
      "id": "v46ck1",
      "title": "Politics overrules personal experience: partisanship and antidepressants",
      "summary": "Over the decades, the US has seen a lot of basic scientific information become polarized. Evolution, climate change, and (more recently) vaccine safety have all seen differences grow in the views of partisans, driven by factors unrelated to the quality of our knowledge regarding these topics.",
@@ -243,14 +242,25 @@
      "also": []
     },
     {
-     "id": "i9qad9",
-     "title": "How long is a new Samsung Galaxy phone actually supposed to last?",
-     "summary": "Before you buy a Samsung Galaxy phone, take a look at what the expected lifespan actually is, factoring in both software updates and hardware durability.",
+     "id": "1pz8ogq",
+     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+     "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
      "more": "",
-     "url": "https://www.engadget.com/2355966/how-long-should-samsung-galaxy-phone-last/",
-     "source": "Engadget",
-     "image": "https://www.engadget.com/img/gallery/how-long-is-a-new-samsung-galaxy-phone-actually-supposed-to-last/l-intro-1798056676.jpg",
-     "publishedAt": "2026-12-29T21:00:00.000Z",
+     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+     "source": "TechCrunch",
+     "image": "",
+     "publishedAt": "2026-12-30T00:02:26.000Z",
+     "also": []
+    },
+    {
+     "id": "ah06sl",
+     "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+     "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+     "more": "",
+     "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+     "source": "TechCrunch",
+     "image": "",
+     "publishedAt": "2026-12-29T23:23:56.000Z",
      "also": []
     },
     {
@@ -274,28 +284,6 @@
      "image": "",
      "publishedAt": "2026-12-29T20:15:00.000Z",
      "also": []
-    },
-    {
-     "id": "6f27u2",
-     "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
-     "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
-     "more": "",
-     "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
-     "source": "TechCrunch",
-     "image": "",
-     "publishedAt": "2026-12-29T19:44:30.000Z",
-     "also": []
-    },
-    {
-     "id": "1pexz3e",
-     "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
-     "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price.",
-     "more": "Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 off) at Best Buy. Other colors are also on sale for $10",
-     "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/Beats-Powerbeats-Pro-2-Deal-Header.png?quality=90&strip=all&crop=0,0,100,100",
-     "publishedAt": "2026-12-29T16:30:00.000Z",
-     "also": []
     }
    ]
   },
@@ -306,6 +294,28 @@
    "color": "#10b981",
    "description": "Artificial intelligence, models and research",
    "items": [
+    {
+     "id": "1y2uxk4",
+     "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+     "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times.",
+     "more": "In a recording obtained by the paper, he said, \"We're such retards. Humans are so",
+     "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "publishedAt": "2026-12-29T22:44:41.000Z",
+     "also": []
+    },
+    {
+     "id": "1pz8ogq",
+     "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+     "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+     "more": "",
+     "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+     "source": "TechCrunch",
+     "image": "",
+     "publishedAt": "2026-12-30T00:02:26.000Z",
+     "also": []
+    },
     {
      "id": "ah06sl",
      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
@@ -362,17 +372,6 @@
      "also": []
     },
     {
-     "id": "1ssdj81",
-     "title": "A guide to Congress’ big plans for Big Tech",
-     "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action.",
-     "more": "The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech",
-     "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "publishedAt": "2026-12-29T13:00:00.000Z",
-     "also": []
-    },
-    {
      "id": "txsth2",
      "title": "AI will get cheaper to use, and pricier to build, in 2027",
      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
@@ -384,14 +383,14 @@
      "also": []
     },
     {
-     "id": "1plnz2t",
-     "title": "Anthropic removes Claude feature that silently scanned your devices",
-     "summary": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\"",
-     "more": "The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and",
-     "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+     "id": "1ssdj81",
+     "title": "A guide to Congress’ big plans for Big Tech",
+     "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action.",
+     "more": "The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech",
+     "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
      "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "publishedAt": "2026-12-29T11:11:29.000Z",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "publishedAt": "2026-12-29T13:00:00.000Z",
      "also": []
     },
     {
@@ -404,17 +403,6 @@
      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
      "publishedAt": "2026-12-28T13:00:38.000Z",
      "also": []
-    },
-    {
-     "id": "srh0he",
-     "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-     "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-     "more": "",
-     "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-     "source": "TechCrunch",
-     "image": "",
-     "publishedAt": "2026-12-28T22:30:28.000Z",
-     "also": []
     }
    ]
   },
@@ -426,119 +414,125 @@
    "description": "Economy, companies and the markets",
    "items": [
     {
-     "id": "173jdd6",
-     "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-     "summary": "Incoming House Energy and Commerce Chair Frank Pallone, D-N.J., announced Tuesday that leading frontier AI CEOs would testify before his committee in February.",
+     "id": "1tqcz0p",
+     "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+     "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
      "more": "",
-     "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+     "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
      "source": "CNBC",
-     "image": "https://i.guim.co.uk/img/media/dc78004d494fd54b683c1575f0828645d8e13701/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=641972e21968cc0da2092d09b0cc151e",
-     "publishedAt": "2026-12-29T21:53:43.000Z",
+     "image": "https://i.guim.co.uk/img/media/5a0726c71af19332d1a3095553ff3acc6e341a62/1043_0_5270_4216/master/5270.jpg?width=700&quality=85&auto=format&fit=max&s=596ba3d2019739e719893041bb4db60a",
+     "publishedAt": "2026-12-30T04:37:33.000Z",
      "also": [
       {
        "source": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
-       "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI"
+       "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+       "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops"
       }
      ]
     },
     {
-     "id": "qgwamn",
-     "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
-     "summary": "Wall Street’s forecasts largely failed to anticipate the volatile market run in 2026. Here’s what strategists are saying about the year ahead.",
-     "more": "",
-     "url": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
-     "source": "The New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/29/multimedia/29db-nyse-cmlf/29db-nyse-cmlf-mediumSquareAt3X.jpg",
-     "publishedAt": "2026-12-29T21:20:59.000Z",
+     "id": "gddk3r",
+     "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+     "summary": "Hearing comes as Democrats prepare to regulate artificial intelligence amid mounting concerns over its risks.",
+     "more": "Five of the world’s most prominent technology executives, including Elon Musk, Mark Zuckerberg and Sam Altman, will testify before US lawmakers in February as Democrats prepare an ambitious push to regulate artificial intelligence. The incoming House energy and commerce committee chair, Frank Pallone, announced on Tuesday that the 9 February hearing would bring together leaders of companies at the forefront of AI development.",
+     "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/dc78004d494fd54b683c1575f0828645d8e13701/0_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=641972e21968cc0da2092d09b0cc151e",
+     "publishedAt": "2026-12-29T18:11:47.000Z",
+     "also": [
+      {
+       "source": "CNBC",
+       "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+       "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February"
+      }
+     ]
+    },
+    {
+     "id": "rmisqf",
+     "title": "AI growth, rising interest rates and more: five charts that underpin the UK economy in 2027",
+     "summary": "Britain has been more resilient than expected despite the Iran war, but growth is forecast to slow. Britain’s economy defied expectations for a slowdown in 2026 amid the fallout from the conflict in the Middle East.",
+     "more": "Despite the US-Israeli war on Iran triggering the biggest energy price shock of the modern age, an AI-driven investment boom and resilience in consumer spending eased the impact.",
+     "url": "https://www.theguardian.com/business/2026/dec/30/ai-interest-rates-uk-economy-2027-iran-war",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/ec63cb16f445d0edfab5627224295056e3e39a62/1300_0_6501_5203/master/6501.jpg?width=700&quality=85&auto=format&fit=max&s=7f9738c8be624fa6a0ee9c948dcdec55",
+     "publishedAt": "2026-12-30T06:00:13.000Z",
      "also": []
     },
     {
-     "id": "1cieaa1",
-     "title": "How Megaspeed Became a Conduit for Nvidia Chips to China",
-     "summary": "Internal documents show how the Megaspeed executive Alice Huang, with help from Mr. Huang and others, turned her obscure Singaporean company into a conduit for American A.I. chips to China.",
+     "id": "ykobb3",
+     "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+     "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
      "more": "",
-     "url": "https://www.nytimes.com/2026/12/29/technology/nvidia-jensen-huang-megaspeed-china-ai-chips.html",
-     "source": "The New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/29/business/29biz-jensen-alice-rise/29biz-jensen-alice-rise-mediumSquareAt3X.jpg",
-     "publishedAt": "2026-12-29T21:30:47.000Z",
-     "also": []
-    },
-    {
-     "id": "1iycxi6",
-     "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
-     "summary": "Trump reportedly warned lawmakers over the holidays that a Chinese attack on Taiwan is \"inevitable\" now that an export controls bill has passed.",
-     "more": "",
-     "url": "https://www.cnbc.com/2026/12/29/trump-cuba-china-taiwan.html",
+     "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
      "source": "CNBC",
      "image": "",
-     "publishedAt": "2026-12-29T21:31:47.000Z",
+     "publishedAt": "2026-12-30T06:07:04.000Z",
      "also": []
     },
     {
-     "id": "1jt4h9j",
-     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-     "summary": "Google said in a filing that an attacker used an employee credential to steal code from two of its popular AI models from a testing environment last week.",
+     "id": "1takmx2",
+     "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
+     "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
      "more": "",
-     "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+     "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
      "source": "CNBC",
      "image": "",
-     "publishedAt": "2026-12-29T21:08:46.000Z",
+     "publishedAt": "2026-12-30T06:44:35.000Z",
      "also": []
     },
     {
-     "id": "17g9cyi",
-     "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-     "summary": "Rising tensions in the waterways around Cuba, which carry a large share of U.S. energy shipments, could increase insurance and freight costs, according to analysts.",
+     "id": "1pw5hld",
+     "title": "Google says cutting-edge AI code stolen in Christmas hack",
+     "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
      "more": "",
-     "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-     "source": "The New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/11/multimedia/29int-cuba-live-shipping/11int-Cuba-WTK-thml-mediumSquareAt3X.jpg",
-     "publishedAt": "2026-12-29T17:31:00.000Z",
-     "also": []
-    },
-    {
-     "id": "r7oxuy",
-     "title": "Discount retailer Poundstretcher on brink of administration",
-     "summary": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cc69/live/c4e5d310-02bc-11f2-8f7a-674c63c71558.jpg",
-     "publishedAt": "2026-12-29T16:18:28.000Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+     "publishedAt": "2026-12-30T03:43:45.000Z",
      "also": []
     },
     {
-     "id": "9se10d",
-     "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
-     "summary": "Directors of retailer, owned by US private equity firm Fortress, file notice of intention after failing to find buyer. Do you work for Poundstretcher?",
-     "more": "Tell us how you’re affected by the retailer’s uncertain future. Poundstretcher says it intends to appoint administrators, putting about 3,000 high street jobs at risk across the UK. The directors of the budget retailer, which is owned by the US private equity firm Fortress, have filed a notice of intention to appoint administrators after failing to find a buyer.",
-     "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/79a5b436a11dd9349f79121c1edb154a53f7779d/57_321_3868_3094/master/3868.jpg?width=700&quality=85&auto=format&fit=max&s=43f6452bb1ef289fae9356a3b8ef9177",
-     "publishedAt": "2026-12-29T14:57:05.000Z",
+     "id": "120c6sy",
+     "title": "How We’ll Eat in 2027: Liquid Meals, Smaller Portions, Smiling Waiters",
+     "summary": "The food forecast calls for a year of sharper flavors on the plate and a softer, more human touch at restaurants.",
+     "more": "",
+     "url": "https://www.nytimes.com/2026/12/29/dining/how-well-eat-in-2027-liquid-meals-smaller-portions-smiling-waiters.html",
+     "source": "The New York Times",
+     "image": "https://static01.nyt.com/images/2026/12/30/dining/30Food-Forecast-Top-Art-Paper-Fortune/30Food-Forecast-Top-Art-Paper-Fortune-mediumSquareAt3X.jpg",
+     "publishedAt": "2026-12-30T03:20:30.000Z",
      "also": []
     },
     {
-     "id": "6jtv8s",
-     "title": "Three petrochemical companies produce ‘staggering concentration of toxic pollution’",
-     "summary": "Ineos, Dow and BASF accounted for over 80% of toxic chemical pollution from sector’s 10 biggest companies between 2019 and 2023, analysis finds.",
-     "more": "Just three petrochemical companies are responsible for over 80% of the toxic chemical pollution released by 10 of the world’s largest petrochemical companies, analysis shows. An assessment of the chemical pollution emitted from 770 facilities operated by the 10 petrochemical companies found that Ineos, Dow and BASF accounted for 82.9% of the total toxicity-weighted air releases between 2019 and 2023.",
-     "url": "https://www.theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
+     "id": "kcbni8",
+     "title": "How an AI ‘nowcast’ could make our flights less turbulent",
+     "summary": "A breakthrough with the Navier-Stokes problem is a big advance in our understanding of airflow. Complete understanding of airflow would be a huge boost to meteorology.",
+     "more": "In 2026, AI made a breakthrough with the Navier-Stokes problem, mathematical tools to model smooth and turbulent airflow. Navier-Stokes has been one of the knottier problems of advanced mathematics, with a $1m Millennium prize offered for a solution. Cracking it is a big advance. One obvious application for AI could be helping airliners avoid turbulence, the fast-moving swirls of air that can turn a smooth flight into a jolting, bucking nightmare and even cause injuries. The problem is that turbulence happens on a tiny scale in a vast atmosphere.",
+     "url": "https://www.theguardian.com/news/2026/dec/30/how-ai-could-make-our-flights-less-turbulent-navier-stokes",
      "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/b00e38d61342b1f47982296acded404db8047043/1005_0_6630_5303/master/6630.jpg?width=700&quality=85&auto=format&fit=max&s=332a7a4e291e3e09765eb0bfc72fa121",
-     "publishedAt": "2026-12-29T14:37:50.000Z",
+     "image": "https://i.guim.co.uk/img/media/46fd9b007e809f78055571d11282977eadc0c109/1578_0_4133_3307/master/4133.jpg?width=700&quality=85&auto=format&fit=max&s=af8ce991fde77d3ba88bd6cfd3293635",
+     "publishedAt": "2026-12-30T06:00:13.000Z",
      "also": []
     },
     {
-     "id": "xago1f",
-     "title": "UK electric car charger rollout slows for second year in a row",
-     "summary": "Firms focus on most profitable locations amid uncertainty over government’s plans for EV sales targets. Britain’s rollout of electric car chargers slowed for the second year in a row in 2026, according to data which has raised concerns over the infrastructure needed to transition away from fossil fuels.",
-     "more": "The number of public chargers installed in the UK rose by 13,200 in 2026 to 129,400, according to the data company Zapmap. That represented an 11% increase, compared with a 13% rise the year before, when 13,400 chargers were installed.",
-     "url": "https://www.theguardian.com/environment/2026/dec/29/uk-electric-car-charger-rollout-ev-sales-targets",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/9dd26bf5dbf5412c246ddc134adcd0bca751c518/0_0_5806_4645/master/5806.jpg?width=700&quality=85&auto=format&fit=max&s=8bf4362b0856e323a9433cd713099a12",
-     "publishedAt": "2026-12-29T14:00:53.000Z",
+     "id": "rgmbkx",
+     "title": "India's biggest corporate feuds that went public in 2026",
+     "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a5f8/live/7291bb40-03f9-11f2-ab2d-b3a3434c66a4.jpg",
+     "publishedAt": "2026-12-30T01:40:10.000Z",
+     "also": []
+    },
+    {
+     "id": "1jgadj6",
+     "title": "HBO’s ‘Harry Potter’ Is a Huge Hit. The J.K. Rowling Boycott Is Not.",
+     "summary": "The series premiere drew 46.8 million viewers in three days, underscoring the boy wizard’s enduring appeal amid a debate over Ms. Rowling’s views on transgender rights.",
+     "more": "",
+     "url": "https://www.nytimes.com/2026/12/29/business/media/hbo-harry-potter-jk-rowling.html",
+     "source": "The New York Times",
+     "image": "",
+     "publishedAt": "2026-12-30T00:21:26.000Z",
      "also": []
     }
    ]
@@ -551,36 +545,58 @@
    "description": "Discoveries, research and space exploration",
    "items": [
     {
+     "id": "1kye1f6",
+     "title": "'The space mission that's kept me awake at night'",
+     "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b362/live/476e1410-fd30-11f1-bbf3-2f61110603a9.jpg",
+     "publishedAt": "2026-12-30T06:05:25.000Z",
+     "also": []
+    },
+    {
+     "id": "1nk7kpc",
+     "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+     "summary": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+     "more": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminids Above the",
+     "url": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+     "source": "NASA",
+     "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/geminids_puer.jpg?w=2048&h=2048&fit=clip",
+     "publishedAt": "2026-12-30T05:05:00.000Z",
+     "also": []
+    },
+    {
+     "id": "v34g2p",
+     "title": "Counting Down to 2027: Two",
+     "summary": "Earth Observatory. Science. Earth Observatory. Counting Down to 2027:… Earth. Earth Observatory.",
+     "more": "Image of the Day. EO Explorer. Topics. All Topics. Atmosphere. Land. Heat & Radiation. Life on Earth. Human Dimensions. Natural Events. Oceans. Remote Sensing Technology. Snow & Ice. Water. More Content. Collections. Global Maps. World of Change. Articles. Earth Matters Blog. Blue Marble: Next Generation. EO Kids. Mission: Biomes. About. About Us. Subscribe. 🛜 RSS. Contact Us. Search. Editor’s note: Today’s story is part of a countdown to 2027, which features satellite images and astronaut photographs of natural phenomena that happen to be shaped like numbers.",
+     "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+     "source": "NASA",
+     "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/counting-down-to-2027--two/countdowntwo_iss062e040353.jpg?w=1440&h=1600&fit=clip",
+     "publishedAt": "2026-12-30T05:00:00.000Z",
+     "also": []
+    },
+    {
+     "id": "mr74sl",
+     "title": "What is the state of wildlife and nature in the West?",
+     "summary": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2339/live/fb95ca70-f3c9-11f1-b69c-7967aa6eaa8e.png",
+     "publishedAt": "2026-12-30T06:20:43.000Z",
+     "also": []
+    },
+    {
      "id": "1507ye9",
-     "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+     "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
      "more": "",
      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
-     "publishedAt": "2026-12-29T22:06:58.000Z",
-     "also": []
-    },
-    {
-     "id": "1mbesqu",
-     "title": "NASA Awards Program Analysis, Support Services Contract",
-     "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million.",
-     "more": "The contract’s five-year ordering period is anticipated to begin April 1,",
-     "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
-     "source": "NASA",
-     "image": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp?w=1920",
-     "publishedAt": "2026-12-29T21:05:59.000Z",
-     "also": []
-    },
-    {
-     "id": "ta3jmg",
-     "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
-     "summary": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
-     "more": "",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
-     "source": "ScienceDaily",
-     "image": "",
-     "publishedAt": "2026-12-29T23:18:10.000Z",
+     "publishedAt": "2026-12-30T02:28:36.000Z",
      "also": []
     },
     {
@@ -595,6 +611,28 @@
      "also": []
     },
     {
+     "id": "ta3jmg",
+     "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+     "summary": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
+     "more": "",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+     "source": "ScienceDaily",
+     "image": "",
+     "publishedAt": "2026-12-29T23:18:10.000Z",
+     "also": []
+    },
+    {
+     "id": "1mbesqu",
+     "title": "NASA Awards Program Analysis, Support Services Contract",
+     "summary": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1 million and a maximum ordering value of $495 million.",
+     "more": "The contract’s five-year ordering period is anticipated to begin April 1,",
+     "url": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
+     "source": "NASA",
+     "image": "https://www.nasa.gov/wp-content/uploads/2026/04/nasa-meatball-1.webp?w=1920",
+     "publishedAt": "2026-12-29T21:05:59.000Z",
+     "also": []
+    },
+    {
      "id": "45jrzb",
      "title": "Birds of a different feather | Space photo of the day for Dec. 29, 2026",
      "summary": "Bird watching takes on a new angle... What is it? NASA photographer Brandon Hancock caught this shot of a small brown and white osprey resting the grass as NASA's Artemis III SLS (Space Launch System) \"short stack\" rocket rolled by in the background.",
@@ -603,17 +641,6 @@
      "source": "Space.com",
      "image": "https://cdn.mos.cms.futurecdn.net/LqDA66AUw3hsxHgnuQwZQP-1920-80.jpg",
      "publishedAt": "2026-12-29T14:47:07.000Z",
-     "also": []
-    },
-    {
-     "id": "97sbh6",
-     "title": "Dramatic, Colorful Scene in Orion A",
-     "summary": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026. Clouds like this are ideal locations for star formation.",
-     "more": "X-rays from the Chandra X-ray Observatory and ESA’s (European Space Agency) XMM-Newton (pink and purple) reveal young stars that send bursts of X-rays and strong winds out",
-     "url": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-     "source": "NASA",
-     "image": "https://www.nasa.gov/wp-content/uploads/2026/12/winter-oriona-copy.jpg?w=2048",
-     "publishedAt": "2026-12-29T15:23:02.000Z",
      "also": []
     },
     {
@@ -626,39 +653,6 @@
      "image": "https://cdn.mos.cms.futurecdn.net/LfoVFGePJaTywHjSYnt3fQ-1920-80.jpg",
      "publishedAt": "2026-12-29T14:00:00.000Z",
      "also": []
-    },
-    {
-     "id": "mk69rl",
-     "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
-     "summary": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots.",
-     "more": "Surprisingly, researchers observed these potentially harmful changes in human cells after exposure to an amount equivalent to just one sugar-free beverage.",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
-     "source": "ScienceDaily",
-     "image": "",
-     "publishedAt": "2026-12-29T16:28:00.000Z",
-     "also": []
-    },
-    {
-     "id": "14o71wl",
-     "title": "Cushendun teenager joins project to save hometown coastline",
-     "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7181/live/4e627940-fdf4-11f1-857b-116d6e26972c.jpg",
-     "publishedAt": "2026-12-29T06:58:34.000Z",
-     "also": []
-    },
-    {
-     "id": "1h6xmus",
-     "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
-     "summary": "Scientists analyzing astonishing footage of Myanmar’s 2025 earthquake have captured the first visual evidence that earthquake faults can slip along curved paths.",
-     "more": "The discovery confirms a long-standing geological theory and could improve models of earthquake behavior and future seismic risks.",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
-     "source": "ScienceDaily",
-     "image": "",
-     "publishedAt": "2026-12-29T12:31:37.000Z",
-     "also": []
     }
    ]
   },
@@ -669,6 +663,28 @@
    "color": "#ef4444",
    "description": "Medicine, wellbeing and public health",
    "items": [
+    {
+     "id": "4rx8dr",
+     "title": "Living in my car meant I had to turn down bowel surgery",
+     "summary": "Sarah, 40, said she became homeless after she was unable to get a guarantor for a rental property.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/cwn88lnv1ygvo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/58b4/live/c4c5d050-87ea-11ef-b403-c1aa1d1a1676.jpg",
+     "publishedAt": "2026-12-30T06:38:54.000Z",
+     "also": []
+    },
+    {
+     "id": "1cflvlk",
+     "title": "Through something utterly traumatic, I found a true passion",
+     "summary": "After being diagnosed with a rare disease, one woman says she feels oddly lucky.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/cxr5gpmpjm83o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8faf/live/ce7def60-f48a-11f1-82ed-d7a9ea026b70.jpg",
+     "publishedAt": "2026-12-30T06:14:20.000Z",
+     "also": []
+    },
     {
      "id": "15ovkny",
      "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
@@ -681,6 +697,17 @@
      "also": []
     },
     {
+     "id": "7ys3nc",
+     "title": "The last working day for Link, the hospital dog",
+     "summary": "It can be difficult to leave a job, and a retirement can have a huge impact on a working environment. That was especially true for one worker at a children's hospital in Missouri.",
+     "more": "",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6069964/the-last-working-day-for-link-the-hospital-dog",
+     "source": "NPR",
+     "image": "",
+     "publishedAt": "2026-12-29T21:46:35.000Z",
+     "also": []
+    },
+    {
      "id": "mk69rl",
      "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
      "summary": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots.",
@@ -689,17 +716,6 @@
      "source": "ScienceDaily",
      "image": "",
      "publishedAt": "2026-12-29T16:28:00.000Z",
-     "also": []
-    },
-    {
-     "id": "tt5ub7",
-     "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
-     "summary": "Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical models, offering hope for a new treatment strategy.",
-     "more": "",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
-     "source": "ScienceDaily",
-     "image": "",
-     "publishedAt": "2026-12-29T09:46:34.000Z",
      "also": []
     },
     {
@@ -714,6 +730,17 @@
      "also": []
     },
     {
+     "id": "tt5ub7",
+     "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
+     "summary": "Scientists have uncovered a hidden weakness in breast cancers that develop resistance to standard treatments. Targeting this vulnerability slowed tumor growth and extended survival in preclinical models, offering hope for a new treatment strategy.",
+     "more": "",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
+     "source": "ScienceDaily",
+     "image": "",
+     "publishedAt": "2026-12-29T09:46:34.000Z",
+     "also": []
+    },
+    {
      "id": "1bvlm13",
      "title": "Study examines the effect of ICE raids on healthcare providers",
      "summary": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and healthy.",
@@ -722,39 +749,6 @@
      "source": "NPR",
      "image": "",
      "publishedAt": "2026-12-29T09:44:39.000Z",
-     "also": []
-    },
-    {
-     "id": "1518ovw",
-     "title": "I travelled six hours a day by bus to watch my husband die",
-     "summary": "Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a15e/live/cf993be0-035b-11f2-857b-116d6e26972c.jpg",
-     "publishedAt": "2026-12-29T07:10:25.000Z",
-     "also": []
-    },
-    {
-     "id": "1xlxjmt",
-     "title": "Health economist discusses the annual influx in gym memberships in the new year",
-     "summary": "NPR's A Martinez speaks with Heather Royer, a health economist at UC Santa Barbara, about the financial boom for gyms in the new year.",
-     "more": "",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6085436/health-economist-discusses-the-annual-influx-in-gym-memberships-in-the-new-year",
-     "source": "NPR",
-     "image": "",
-     "publishedAt": "2026-12-29T09:44:29.000Z",
-     "also": []
-    },
-    {
-     "id": "1qpj10z",
-     "title": "Surprise sisters to epic journeys - five remarkable stories we heard this year",
-     "summary": "We reflect on some of the tales of triumph and joy we've heard on BBC podcasts this year.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/cjx2rrpgpxgro?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dbca/live/a4810570-97c0-11f1-9963-d1f200dff659.jpg",
-     "publishedAt": "2026-12-28T10:02:37.000Z",
      "also": []
     },
     {
@@ -790,18 +784,35 @@
    "items": [
     {
      "id": "1irk7ke",
-     "title": "Electric Cross ends Greaves' dream run",
-     "summary": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Michael van Gerwen suffers a shock early exit.",
+     "title": "Cross ends Greaves' dream run as Littler marches on",
+     "summary": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.",
      "more": "",
      "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7ee1/live/120ab0e0-03d3-11f2-9789-d34d7df2383c.jpg",
-     "publishedAt": "2026-12-29T22:29:51.000Z",
+     "publishedAt": "2026-12-29T23:45:50.000Z",
      "also": [
       {
        "source": "Sky Sports",
        "url": "https://www.skysports.com/darts/news/12040/13628352/world-darts-championship-rob-cross-ends-beau-greaves-historic-run-and-sets-up-luke-littler-quarter-final-at-alexandra-palace",
        "title": "Cross ends Greaves' historic Ally Pally run to book Littler showdown"
+      }
+     ]
+    },
+    {
+     "id": "ey99j3",
+     "title": "Manchester City drop Donnarumma then two points at improved Everton",
+     "summary": "Enzo Maresca lamented Manchester City’s toils against an Everton team that “were great defensively” and their inability to close the gap on Arsenal, but there was solace in his biggest call of a demanding night at Hill Dickinson Stadium.",
+     "more": "Gianluigi Donnarumma looked on from the bench as his replacement, Gerónimo Rulli, made a decisive contribution to a hard-earned point. There was frustration for the City head coach but respite for Everton’s manager David Moyes as his team produced a vastly improved display following a players’ meeting called by the captain, James Tarkowski. There was no win for Everton, who are now eight games without one in the Premier League, but an overdue show of resilience, collective commitment and craft eased some pressure on the Scot.",
+     "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/a1ebea8a10aa9c901e2bbb5a50eabff9882db199/432_117_3739_2991/master/3739.jpg?width=700&quality=85&auto=format&fit=max&s=380931c8272e796bab2d92f7e8b0042c",
+     "publishedAt": "2026-12-29T22:22:14.000Z",
+     "also": [
+      {
+       "source": "BBC Sport",
+       "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss",
+       "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal"
       }
      ]
     },
@@ -823,70 +834,64 @@
      ]
     },
     {
-     "id": "2hokxp",
-     "title": "Former England cricketer could face charges over sexual assault and drink-spiking allegations",
-     "summary": "Alleged incidents occurred in May 2025 at pub in London. Police have submitted evidence file to CPS. Police investigating a former England cricketer over allegations of sexual assault and spiking two women’s drinks have submitted a file of evidence to the Crown Prosecution Service (CPS).",
-     "more": "The man was questioned under caution by Scotland Yard 18 months ago after a complaint about an alleged spiking incident at a London pub co-owned by a group of current and former sport stars.",
-     "url": "https://www.theguardian.com/sport/2026/dec/29/former-england-cricketer-could-face-charges-over-sexual-assault-and-drink-spiking-allegations",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/734506c8262f2c0603765a9b4a28b057fd27b852/908_488_3454_2763/master/3454.jpg?width=700&quality=85&auto=format&fit=max&s=94963e7a0ae33fa4f169604a8c7c358f",
-     "publishedAt": "2026-12-29T18:32:37.000Z",
-     "also": [
-      {
-       "source": "BBC Sport",
-       "url": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
-       "title": "Well-known English cricket figure linked to spiking and sexual assault allegations"
-      }
-     ]
-    },
-    {
-     "id": "u48eia",
-     "title": "Warriors reportedly agree to trade Draymond Green to Wizards for Anthony Davis in blockbuster deal",
-     "summary": "Deal ends Green’s 14-year run with Golden State. Wizards also land Porziņģis, Moody and first-round pick. Davis traded for third time in less than two years.",
-     "more": "The Golden State Warriors have agreed to acquire 10-time NBA All-Star Anthony Davis from the Washington Wizards in a blockbuster trade that will bring Draymond Green’s 14-year run with the franchise to an end, ESPN reported on Tuesday. The Wizards will receive Green, Kristaps Porziņģis, Moses Moody and an unprotected first-round pick in 2032 in exchange for Davis, according to the report, which cited unnamed sources.",
-     "url": "https://www.theguardian.com/sport/2026/dec/29/warriors-reportedly-agree-to-trade-draymond-green-to-wizards-for-anthony-davis-in-blockbuster-deal",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/caa3aeb9440a1128e51e1976148337576ebedc6b/482_0_3920_3136/master/3920.jpg?width=700&quality=85&auto=format&fit=max&s=999a00cfd079477037b2a738179afb6e",
-     "publishedAt": "2026-12-29T18:40:51.000Z",
+     "id": "8b8ug3",
+     "title": "Marmoush scores but Tottenham held at home by Brighton",
+     "summary": "Omar Marmoush responds to recent criticism from his manager Roberto De Zerbi by scoring for Tottenham, but it's not enough for victory, as the home side are held to a 1-1 draw with Brighton in the Premier League.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/sport/football/videos/cr0jx666v1yjo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/27c9/live/d7ce2fa0-03d8-11f2-857b-116d6e26972c.jpg",
+     "publishedAt": "2026-12-29T22:29:05.000Z",
      "also": [
       {
        "source": "Sky Sports",
-       "url": "https://www.skysports.com/nba/news/12040/13628399/anthony-davis-set-to-be-heading-to-golden-state-warriors-in-stunning-trade-with-draymond-green-going-to-washington-wizards",
-       "title": "All-Star Davis heading to Warriors in blockbuster trade"
+       "url": "https://www.skysports.com/football/tottenham-hotspur-vs-brighton-and-hove-albion/report/559623",
+       "title": "Marmoush scores but wasteful Spurs draw with Brighton"
       }
      ]
     },
     {
-     "id": "1vfqzxg",
-     "title": "Australia v New Zealand: third men’s Test, day five – live",
-     "summary": "Updates from the Boxing Day Test at the MCG. Get our cricket newsletter The Spin | Get in touch with an email. 82nd over: Australia 242-5 (Smith 69, Carey 1) Kyle Jamieson from the southern end, and he hits Smith!",
-     "more": "Such nasty bounce he can get with his height. First of the over is short and Smith rides that bounce well, but the second cuts off the seam and smashes the batter’s glove. Smith waves his hand in pain, but is soon back over his bat. He often has problems with this sort of bounce – it’s reminiscent of him playing Morne Morkel. And his decision-making often gets scrambled after being hit. Here, he leans away and pummels the next ball through midwicket. That short one doesn’t get up, but Smith picks it.",
-     "url": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates",
+     "id": "11zyotq",
+     "title": "The alternative 2026 sports awards: quotes, gaffes and animal cameos",
+     "summary": "The best and worst of 2026 – featuring Manchester City’s budget, 53 red cards and a duck who met the president. “Tuesday will be Power Plant Day, and Bridge Day …",
+     "more": "There will be nothing like it!!! Open the Fuckin’ Strait, you crazy bastards, or you’ll be living in Hell – JUST WATCH! Praise be to Allah” – Fifa peace prize winner, Easter Sunday.",
+     "url": "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos",
      "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/13e968c68065c00251a15965e967371799f482c4/0_202_3891_3113/master/3891.jpg?width=700&quality=85&auto=format&fit=max&s=f48ad1b021b018d5b6c08baed85e5686",
-     "publishedAt": "2026-12-29T23:33:43.000Z",
+     "image": "https://i.guim.co.uk/img/media/3c56f73f262d599678e97f272981964af23e066a/0_0_15000_12000/master/15000.jpg?width=700&quality=85&auto=format&fit=max&s=a76ba0f0bbef4cec89b8d1020bc2c0ed",
+     "publishedAt": "2026-12-30T06:00:14.000Z",
      "also": []
     },
     {
-     "id": "etlu3g",
-     "title": "Spurs on the up but De Zerbi must fix obvious striker flaw",
-     "summary": "Tottenham Hotspur's clear improvement under Roberto de Zerbi risks stalling unless they sign a capable striker in January, says chief football writer Phil McNulty.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cm3vvw70lek6o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7950/live/c5afbca0-03d6-11f2-987f-918cf10ebde9.jpg",
-     "publishedAt": "2026-12-29T23:23:18.000Z",
+     "id": "76ai5x",
+     "title": "Rain ruins grandstand finish to third Test as MCG draw sets up decider in Sydney",
+     "summary": "The Trans-Tasman Trophy will be decided in Sydney after rain ruined a potentially thrilling end to the third Test between Australia and New Zealand at the MCG.",
+     "more": "Just two balls were bowled after tea on day five, leaving the Black Caps stranded on 1-27 with 174 runs still required for victory. It was the second rain delay on Wednesday, after six overs were lost earlier during a 55-minute break. The match was called a draw just before 5pm, with neither team having enough time to win even if play did resume.",
+     "url": "https://www.theguardian.com/sport/2026/dec/30/australia-new-zealand-third-test-boxing-day-five-report",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/b52f3193b911fccecd7d3280f1d8c55c8b464250/250_0_2488_1991/master/2488.jpg?width=700&quality=85&auto=format&fit=max&s=c48cfb7035cc4352f63aa73f357df8ea",
+     "publishedAt": "2026-12-30T06:12:51.000Z",
      "also": []
     },
     {
-     "id": "pagvc6",
-     "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
-     "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+     "id": "1ijfqrx",
+     "title": "Who am I? Plus today's other quizzes",
+     "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
      "more": "",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cvwyypj4wzy6o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1555/live/6d9d6430-03d7-11f2-987f-918cf10ebde9.jpg",
-     "publishedAt": "2026-12-29T23:12:26.000Z",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+     "publishedAt": "2026-12-30T06:15:54.000Z",
+     "also": []
+    },
+    {
+     "id": "1rclh8x",
+     "title": "Papers: Everton and Man Utd keen on Stones",
+     "summary": "The top stories and transfer rumours from Wednesday's newspapers...",
+     "more": "",
+     "url": "https://www.skysports.com/football/news/12040/13628549/man-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk",
+     "source": "Sky Sports",
+     "image": "https://e2.365dm.com/26/08/1920x1080/skysports-paper-talk-football_7317647.jpg?20260809160824",
+     "publishedAt": "2026-12-29T23:39:00.000Z",
      "also": []
     },
     {
@@ -910,17 +915,6 @@
      "image": "https://e0.365dm.com/26/12/1920x1080/skysports-man-city-everton_7444074.jpg?20261229222756",
      "publishedAt": "2026-12-29T22:23:00.000Z",
      "also": []
-    },
-    {
-     "id": "1qo08u1",
-     "title": "Soucek fires West Ham to win at Southampton",
-     "summary": "Tomas Soucek marked his 300th West Ham appearance in style by scoring twice in a 3-0 victory over fellow promotion hopefuls Southampton.",
-     "more": "",
-     "url": "https://www.skysports.com/football/southampton-vs-west-ham-united/report/560781",
-     "source": "Sky Sports",
-     "image": "https://e2.365dm.com/26/12/1920x1080/skysports-taty-castellanos_7444027.jpg?20261229220458",
-     "publishedAt": "2026-12-29T22:00:00.000Z",
-     "also": []
     }
    ]
   },
@@ -931,6 +925,56 @@
    "color": "#e11d48",
    "description": "Box office, streaming, trailers and Hollywood",
    "items": [
+    {
+     "id": "fmkhli",
+     "title": "Avengers: Doomsday Theory: Doctor Doom Is A Variant Of The Real Fantastic Four Villain",
+     "summary": "Is Avengers: Doomsday's Doctor Doom a variant? And could a future Marvel movie introduce the real deal? Let's look at the arguments for and against the idea.",
+     "more": "",
+     "url": "https://www.slashfilm.com/2357267/avengers-doomsday-theory-doctor-doom-variant-real-fantastic-four-villain/",
+     "source": "/Film",
+     "image": "https://www.slashfilm.com/img/gallery/avengers-doomsday-theory-doctor-doom-is-a-variant-of-the-real-fantastic-four-villain/l-intro-1798463880.jpg",
+     "publishedAt": "2026-12-30T01:45:00.000Z",
+     "also": [
+      {
+       "source": "Variety",
+       "url": "https://variety.com/2026/film/news/doctor-doom-avengers-doomsday-release-fantastic-four-movie-1236985846/",
+       "title": "Original Doctor Doom Actor Who Appears in ‘Avengers: Doomsday’ Urges Fans to Sign Petition Calling for the Release of 1994’s Shelved ‘Fantastic Four’…"
+      }
+     ]
+    },
+    {
+     "id": "xulre",
+     "title": "Marvel Studios Is Developing a ‘Canon Map’ Database So That MCU Screenwriters Can ‘Pull Up, Access and Reference Anything’ in the Franchise",
+     "summary": "If you’ve ever wondered how Marvel’s screenwriters keep track of every character, plot point and storyline within the 39-film franchise, you’re not alone.",
+     "more": "During a recent episode of the “HUGE Conversations” podcast, host Cleo Abram asked Marvel Studios president Kevin Feige how he keeps every detail straight — “Is there a map somewhere, a notebook,",
+     "url": "https://variety.com/2026/film/news/marvel-developing-story-database-screenwriters-franchise-1236985873/",
+     "source": "Variety",
+     "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD042.jpg",
+     "publishedAt": "2026-12-30T03:35:28.000Z",
+     "also": []
+    },
+    {
+     "id": "nc50vi",
+     "title": "Bomb Cyclone Forecast To Dump More Than Half A Year’s Worth Of Rain On L.A. In Just A Few Days",
+     "summary": "El Niño may have finally arrived. ABC7 Chief Meteorologist Dallas Raines warned this evening of an impending “bomb cyclone” set to hit Los Angeles in the next few days.",
+     "more": "A bomb cyclone would generate an atmospheric river into Southern California, feeding off the record warm ocean temperatures for this time of year. Such a storm",
+     "url": "https://deadline.com/2026/12/los-angeles-bomb-cyclone-rain-1237259916/",
+     "source": "Deadline",
+     "image": "https://deadline.com/wp-content/uploads/2026/12/nws-rain.png",
+     "publishedAt": "2026-12-30T03:04:56.000Z",
+     "also": []
+    },
+    {
+     "id": "1l390d8",
+     "title": "Law Roach Reveals He Hasn’t Invoiced Zendaya in a Decade: “A True Partnership”",
+     "summary": "\"When I first started working with Zendaya, her rate for me was $350 a look,\" the stylist and image architect shared.",
+     "more": "",
+     "url": "https://www.hollywoodreporter.com/lifestyle/style/law-roach-hasnt-invoiced-zendaya-decade-partnership-1236787281/",
+     "source": "The Hollywood Reporter",
+     "image": "",
+     "publishedAt": "2026-12-30T05:36:55.000Z",
+     "also": []
+    },
     {
      "id": "nl58r7",
      "title": "‘Harry Potter’ Series Shatters Ratings Records for HBO Max — but Will Those Numbers Keep Their Magic?",
@@ -949,42 +993,36 @@
      ]
     },
     {
-     "id": "9ridd8",
-     "title": "Broadway Box Office Has Bountiful Christmas Week; ‘Hamilton’ Tops $4 Million Take",
-     "summary": "Broadway had a solid Christmas last week, with grosses for the 38 productions jumping a combined 12% over the previous week to land at $56,348,571.",
-     "more": "That’s about 4% better than last year’s Christmas week. Total attendance for the week ending December 27 was 341,618, about the same as the previous week but up 12% year",
-     "url": "https://deadline.com/2026/12/broadway-box-office-december-27-2026-1237259724/",
-     "source": "Deadline",
-     "image": "https://deadline.com/wp-content/uploads/2026/12/Marcus-John-Lauren-Mariasoosay-Lencia-Kebede-Matthew-Murphy-and-Evan-Zimmerman-copy.jpg",
-     "publishedAt": "2026-12-29T21:02:59.000Z",
-     "also": [
-      {
-       "source": "The Hollywood Reporter",
-       "url": "https://www.hollywoodreporter.com/business/business-news/broadway-box-office-christmas-week-1236786923/",
-       "title": "Broadway Sees Biggest Box Office in Eight Years During Christmas Week"
-      }
-     ]
-    },
-    {
-     "id": "18agemi",
-     "title": "The Next Level: Video Game Adaptations Heading To Film & TV In 2027 And Beyond",
-     "summary": "After Mario, Luigi and Sonic became movie stars – and Street Fighter and Mortal Kombat and Resident Evil brought their video game worlds to the big screen – studios, producers and writers are advancing to the next level with a raft of new adaptations.",
-     "more": "On the heels of Fallout, The Last of Us and Arcane",
-     "url": "https://deadline.com/2026/12/video-game-movies-tv-shows-2027-beyond-1237253275/",
-     "source": "Deadline",
-     "image": "https://deadline.com/wp-content/uploads/2026/12/2027-A-Look-Ahead-Stewart-Clarke.jpg",
-     "publishedAt": "2026-12-29T23:45:00.000Z",
+     "id": "mz0xj",
+     "title": "Meta Chief AI Officer Apologizes for Using Slur at Private Tech Retreat: “Totally Dumb and Wrong”",
+     "summary": "Alexandr Wang allegedly called humans \"retards\" and \"stupid\" while speaking to startup founders at the private event.",
+     "more": "",
+     "url": "https://www.hollywoodreporter.com/business/digital/meta-chief-ai-officer-apologizes-slur-private-tech-retreat-1236787249/",
+     "source": "The Hollywood Reporter",
+     "image": "",
+     "publishedAt": "2026-12-30T04:14:26.000Z",
      "also": []
     },
     {
-     "id": "1bbxt3a",
-     "title": "‘Coyote Vs. Acme’: Read The Screenplay For Samy Burch’s Take On Looney Tunes Meets ‘The Insider’",
-     "summary": "Deadline’s Read the Screenplay series spotlighting the scripts behind awards season’s buzziest movies continues with Coyote vs. Acme, which this year became Exhibit A in a case of life imitating art.",
-     "more": "The Warner Bros Animation movie, which was greenlit during the Toby Emmerich run-era of the motion picture studio in 2019 and shelved in November",
-     "url": "https://deadline.com/2026/12/coyote-vs-acme-script-read-the-screenplay-samy-burch-1237259754/",
+     "id": "1yfdyrn",
+     "title": "With NFL Playoff Field Nearly Set, Final Weekend Of Regular Season May Not Be Must-See TV",
+     "summary": "It may be a champagne problem, but a problem nonetheless for the NFL and its media partners. The league, for all its dominance in the ratings and popular culture, is heading toward a final regular-season weekend in early January with potentially ho-hum stakes for viewers.",
+     "more": "With 15 of the season’s 17 games now in the",
+     "url": "https://deadline.com/2026/12/nfl-week-18-tv-schedule-playoffs-1237259822/",
      "source": "Deadline",
-     "image": "https://deadline.com/wp-content/uploads/2026/12/Coyote-Vs-ACME.jpg",
-     "publishedAt": "2026-12-29T23:15:00.000Z",
+     "image": "https://deadline.com/wp-content/uploads/2026/12/Panthers-Bucs.jpg",
+     "publishedAt": "2026-12-30T00:15:09.000Z",
+     "also": []
+    },
+    {
+     "id": "wromj8",
+     "title": "Broadcast And Cable News Ratings Takeaways For 2026: Fox And ABC Come Out On Top, With Some Rivals Posting Notable Gains",
+     "summary": "The ratings snapshot for 2026 looks much the way it did in 2025: Fox News will top the cable news numbers, and ABC News will come out ahead in total viewers, each by wide margins.",
+     "more": "But beneath the figures, there has been some movement, including NBC Nightly News narrowing the gap with ABC World News",
+     "url": "https://deadline.com/2026/12/news-ratings-2026-broadcast-cable-1237256587/",
+     "source": "Deadline",
+     "image": "https://deadline.com/wp-content/uploads/2026/07/tv-ratings.jpg",
+     "publishedAt": "2026-12-30T00:01:43.000Z",
      "also": []
     },
     {
@@ -999,58 +1037,14 @@
      "also": []
     },
     {
-     "id": "fns6rx",
-     "title": "Seth Rogen’s Mom Slams Author Joyce Carol Oates for Calling Him ‘Thoroughly Unattractive’ in ‘The Invite’: ‘You Are Not a Nice Person!’",
-     "summary": "Joyce Carol Oates may be lauded for her literary work, but she’s made an enemy for her film criticism. The author, who sometimes weighs in with movie opinions on X, wrote about “The Invite” on Dec. 28.",
-     "more": "Although Olivia Wilde’s film, which stars her, Seth Rogen, Penélope Cruz and Edward Norton as two couples who",
-     "url": "https://variety.com/2026/film/news/seth-rogen-mom-slams-joyce-carol-oates-unattractive-1236985654/",
+     "id": "1twjiim",
+     "title": "Chevy Chase Drops Out of National Lampoon Live Event Due to Health Issues",
+     "summary": "Chevy Chase will no longer appear at an upcoming National Lampoon event, the actor confirmed Tuesday. A rep for Chase told TMZ that he’d dropped out of the appearance as he was still recovering from earlier health issues.",
+     "more": "The comedian shared a screenshot of the story on Instagram the same day, further confirming his absence.",
+     "url": "https://variety.com/2026/film/news/chevy-chase-drops-out-national-lampoon-event-health-1236985828/",
      "source": "Variety",
-     "image": "https://variety.com/wp-content/uploads/2026/12/seth-rogen-Joyce-Carol-Oates.jpg",
-     "publishedAt": "2026-12-29T21:32:34.000Z",
-     "also": []
-    },
-    {
-     "id": "15cnh2w",
-     "title": "How To Watch Wild Horse Nine At Home",
-     "summary": "Martin McDonagh's comedy-drama Wild Horse Nine now has a home release date, along with a slew of promised bonus features.",
-     "more": "",
-     "url": "https://www.slashfilm.com/2359470/how-watch-wild-horse-nine-home/",
-     "source": "/Film",
-     "image": "https://www.slashfilm.com/img/gallery/how-to-watch-wild-horse-nine-at-home/l-intro-1798578068.jpg",
-     "publishedAt": "2026-12-29T21:24:31.000Z",
-     "also": []
-    },
-    {
-     "id": "1ray6pf",
-     "title": "IndieWire Announces Future of Filmmaking Video Contest Results — Watch the Winners",
-     "summary": "The winners receive a scholarship to one of our Future of Filmmaking Intensives in Cannes, Venice, Austin, or London — and applications are still open for all four.",
-     "more": "",
-     "url": "https://www.indiewire.com/news/events/indiewire-future-of-filmmaking-video-contest-winners-1235239777/",
-     "source": "IndieWire",
-     "image": "",
-     "publishedAt": "2026-12-29T23:09:48.000Z",
-     "also": []
-    },
-    {
-     "id": "1c6bm3n",
-     "title": "Suki Ewers, Mazzy Star Co-Founder, Dies at 66",
-     "summary": "\"We have lost a true artist,\" the band said in a social media post.",
-     "more": "",
-     "url": "https://www.hollywoodreporter.com/music/music-news/suki-ewers-dead-mazzy-star-co-founder-66-1236786996/",
-     "source": "The Hollywood Reporter",
-     "image": "",
-     "publishedAt": "2026-12-29T23:04:37.000Z",
-     "also": []
-    },
-    {
-     "id": "zc3exe",
-     "title": "The Ivy Reveals How Many $54 Lobster Salads It’s Really Selling After Nicky Hilton Uproar",
-     "summary": "It's more than you think, but perhaps less than you've heard.",
-     "more": "",
-     "url": "https://www.hollywoodreporter.com/news/local-news/nicky-hilton-lobster-salad-ivy-sales-1236786975/",
-     "source": "The Hollywood Reporter",
-     "image": "",
-     "publishedAt": "2026-12-29T22:53:56.000Z",
+     "image": "https://variety.com/wp-content/uploads/2026/01/GettyImages-1462589247.jpg",
+     "publishedAt": "2026-12-29T23:52:00.000Z",
      "also": []
     }
    ]
@@ -1062,6 +1056,23 @@
    "color": "#ec4899",
    "description": "New releases, artists and tours",
    "items": [
+    {
+     "id": "1cxuodm",
+     "title": "Olivia Rodrigo Finishes the Chart Year In Australia at No. 1",
+     "summary": "Rodrigo takes out top spot on the final ARIA Albums Chart for 2026 with \"You Seem Pretty Sad For A Girl So In Love,\" and brings some festive cheer to the singles frame with “take me home (4 christmas).”",
+     "more": "",
+     "url": "https://www.billboard.com/music/chart-beat/olivia-rodrigo-finishes-chart-year-australia-no-1-1236414916/",
+     "source": "Billboard",
+     "image": "",
+     "publishedAt": "2026-12-30T05:15:57.000Z",
+     "also": [
+      {
+       "source": "Rolling Stone",
+       "url": "https://www.rollingstone.com/music/music-news/olivia-rodrigo-take-me-home-4-christmas-chart-history-1235684581/",
+       "title": "Olivia Rodrigo Makes ‘Billboard’ Chart History With ‘Take Me Home (4 Christmas)’"
+      }
+     ]
+    },
     {
      "id": "1swjwz7",
      "title": "Mazzy Star’s Suki Ewers Dies at 66",
@@ -1076,57 +1087,40 @@
        "source": "Rolling Stone",
        "url": "https://www.rollingstone.com/music/music-news/mazzy-star-suki-ewers-dead-obituary-1235684727/",
        "title": "Mazzy Star’s Suki Ewers Dead at 66"
-      },
-      {
-       "source": "Billboard",
-       "url": "https://www.billboard.com/music/pop/suki-ewers-death-founding-member-mazzy-star-dies-obituary-1236414396/",
-       "title": "Suki Ewers, Founding Member of ‘Fade Into You’ Band Mazzy Star, Dies at 66"
       }
      ]
     },
     {
-     "id": "1ra1opn",
-     "title": "Future’s ex-girlfriend accuses rapper of rape and domestic violence in lawsuit",
-     "summary": "Future is facing a civil lawsuit from his former girlfriend Brittni Mealy, who has accused the rapper of rape and domestic violence. Mealy, who shares a son with the Atlanta rapper, filed the lawsuit at Los Angeles Superior Court on Christmas Eve (December 24).",
-     "more": "According to court documents obtained by USA Today, the pair were in an on-and-off relationship between 2011 and 2024. The complaint includes allegations of sexual battery, gender-based violence and intentional infliction of emotional distress. Mealy alleges that Future, real name Nayvadius DeMun Wilburn, raped her on multiple occasions during their relationship. The complaint details alleged sexual assaults in 2016, 2018 and 2021, with Mealy claiming that the rapper repeatedly disregarded her refusal to consent.",
-     "url": "https://www.nme.com/news/music/futures-ex-girlfriend-accuses-rapper-of-rape-and-domestic-violence-in-lawsuit-3980010",
-     "source": "NME",
-     "image": "https://www.nme.com/wp-content/uploads/2026/12/future_rapper_2026.jpg",
-     "publishedAt": "2026-12-29T15:33:26.000Z",
-     "also": [
-      {
-       "source": "Pitchfork",
-       "url": "https://pitchfork.com/story/future-sued-by-ex-girlfriend-alleging-rape-and-domestic-violence/",
-       "title": "Future Sued by Ex-Girlfriend Alleging Rape and Domestic Violence"
-      }
-     ]
-    },
-    {
-     "id": "185wz3o",
-     "title": "SZA & Travis Scott Race Aboard the ‘USS Solana’ in ‘SOS’ Era ‘Low’ Music Video: ‘End of the Year, End of an Era’",
-     "summary": "SZA is cleaning out the vault and she put a bow on the SOS era by releasing the “Low” music video featuring an appearance by Travis Scott on Tuesday (Dec. 29).",
-     "more": "The Grammy-winning singer cleared the decks heading into 2027 and delivered fans the Gibson Hazard-directed visual. Related. SZA & Travis Scott Bring ‘Love Galore’ to ‘The Tonight Show Starring Jimmy Fallon’ SZA Says Songs Are ‘Ruined’ When They’re Leaked. Dua Lipa, Tame Impala & SZA to Headline Coachella 2027. Sporting a flamethrower, SZA hops into an exotic sports car with La Flame and hits the gas full speed ahead toward the USS Solana ship. She powers through a choreographed dance scene as the walls cave in and the ship starts to take on water.",
-     "url": "https://www.billboard.com/music/rb-hip-hop/sza-travis-scott-low-video-1236414568/",
-     "source": "Billboard",
-     "image": "https://media.pitchfork.com/photos/6b33f31fb69be957da1ec405/master/pass/IMG_2999.jpg",
-     "publishedAt": "2026-12-29T21:19:01.000Z",
-     "also": [
-      {
-       "source": "Pitchfork",
-       "url": "https://pitchfork.com/story/watch-sza-drag-race-through-a-new-low-video/",
-       "title": "Watch SZA and Travis Scott Drag Race Through a New “Low” Video"
-      }
-     ]
-    },
-    {
-     "id": "vdw8ut",
-     "title": "2026 Kennedy Center Honors Viewership Jumps 28% Over 2025 Edition",
-     "summary": "The 49th annual Kennedy Center Honors averaged 3.85 million preliminary viewers, up 28% compared to the 2025 edition. The biggest difference between the two shows is that President Donald Trump’s role was lessened.",
-     "more": "Last year, he became the first sitting or former president to host the show. This year, there was no formal host. There were three reaction shots of President Trump in the audience at Capital One Arena in Washington, D.C., but his role was not so great as to drive people who can’t stand him (reportedly, there are a few) to switch the channel. Related. Inside the 2026 Kennedy Center Honors, Where Paul Anka, David Foster, Barbara Mandrell & More Got Their Flowers. Paul Anka, Stevie Wonder, Cher & More Kennedy Center Honorees Who Were Teenagers When They First Hit the Billboard Hot 100 (Full List) Country Artists Who Have Been Voted Kennedy…",
-     "url": "https://www.billboard.com/music/awards/kennedy-center-honors-2026-viewership-1236414742/",
+     "id": "16fo5na",
+     "title": "Baekhyun, Chen and Xiumin Will Split With EXO In Early 2027",
+     "summary": "K-pop boyband EXO will turn over a new leaf in 2027 with the departure of Baekhyun, Chen, and Xiumin. The lineup change was confirmed in social post from SM Entertainment, which insists the three singers will officially split with effect from Jan. 8.",
+     "more": "“The exclusive contracts between the company and these three individuals, along with the agreement dated June 18, 2023, will conclude on January 7, 2027, upon the expiration of their respective terms,” reads the statement, translated from Korean. “Consequently, as of January 8, 2027, these three individuals will no longer be members of EXO.” Following their exit, Byun Baek-hyun (Baekhyun), Kim Jong-dae (Chen), and Kim Min-seok (Xiumin) will no longer be permitted to use the name, logo, or imagery associated with EXO or its sub-unit, EXO-CBX, the message continues, and they won’t be authorized to use any content, including recordings or music…",
+     "url": "https://www.billboard.com/pro/baekhyun-chen-xiumin-split-exo-early-2027/",
      "source": "Billboard",
      "image": "",
-     "publishedAt": "2026-12-29T22:17:45.000Z",
+     "publishedAt": "2026-12-30T06:06:16.000Z",
+     "also": []
+    },
+    {
+     "id": "ee19bx",
+     "title": "Journey’s Neal Schon and Jonathan Cain End Bitter Feud Thanks to Their Wives",
+     "summary": "“They got us together to talk, and they say, ‘Look at all these fans. Are you guys gonna end up going out hating each other?’\" said Cain.",
+     "more": "",
+     "url": "https://www.rollingstone.com/music/music-news/journey-neal-schon-jonathan-end-feud-1235685022/",
+     "source": "Rolling Stone",
+     "image": "",
+     "publishedAt": "2026-12-30T04:20:30.000Z",
+     "also": []
+    },
+    {
+     "id": "yqrnfb",
+     "title": "J.Lo’s NSFW Christmas Gift Is Not for the Easily Offended: Here’s Where to Buy the Naughty Socks Online",
+     "summary": "All products and services featured are independently chosen by editors. However, Billboard may receive a commission on orders placed through its retail links, and the retailer may receive certain auditable data for accounting purposes.",
+     "more": "Jennifer Lopez‘s signature smolder isn’t the only sassy attitude she’s serving. The multi-hyphenate took to TikTok on Dec. 27 with a video offering a peek at her Christmas hosting duties and the presents she received, including a silk robe and a copy of The Untethered Soul. The TikTok, soundtracked by The Cranberries’ “Dreams,” also showed off one particularly naughty present she received: a pair of “C*nty” socks from Gumball Poodle. FOR SASSY GYM RATS. 'C*unty' Gym Socks. $15. Buy Now at Gumball Poodle.",
+     "url": "https://www.billboard.com/culture/product-recommendations/jennifer-lopez-gifted-nsfw-socks-christmas-shop-them-online-1236414477/",
+     "source": "Billboard",
+     "image": "https://www.billboard.com/wp-content/uploads/2026/12/Heres-Where-to-Buy-J.Los-NSFW-Cunty-Socks-Online.jpg?w=942&h=623&crop=1",
+     "publishedAt": "2026-12-30T01:50:14.000Z",
      "also": []
     },
     {
@@ -1147,6 +1141,34 @@
      ]
     },
     {
+     "id": "18zz6dr",
+     "title": "SZA Drops ‘Low’ Video With Travis Scott: ‘Let’s See What Else We Got on the Hard Drive’",
+     "summary": "The visual release comes more than four years after the release of SZA's second studio album SOS.",
+     "more": "",
+     "url": "https://www.rollingstone.com/music/music-news/sza-low-music-video-travis-scott-1235684671/",
+     "source": "Rolling Stone",
+     "image": "https://media.pitchfork.com/photos/6b33f31fb69be957da1ec405/master/pass/IMG_2999.jpg",
+     "publishedAt": "2026-12-29T17:59:53.000Z",
+     "also": [
+      {
+       "source": "Pitchfork",
+       "url": "https://pitchfork.com/story/watch-sza-drag-race-through-a-new-low-video/",
+       "title": "Watch SZA and Travis Scott Drag Race Through a New “Low” Video"
+      }
+     ]
+    },
+    {
+     "id": "1ra1opn",
+     "title": "Future’s ex-girlfriend accuses rapper of rape and domestic violence in lawsuit",
+     "summary": "Future is facing a civil lawsuit from his former girlfriend Brittni Mealy, who has accused the rapper of rape and domestic violence. Mealy, who shares a son with the Atlanta rapper, filed the lawsuit at Los Angeles Superior Court on Christmas Eve (December 24).",
+     "more": "According to court documents obtained by USA Today, the pair were in an on-and-off relationship between 2011 and 2024. The complaint includes allegations of sexual battery, gender-based violence and intentional infliction of emotional distress. Mealy alleges that Future, real name Nayvadius DeMun Wilburn, raped her on multiple occasions during their relationship. The complaint details alleged sexual assaults in 2016, 2018 and 2021, with Mealy claiming that the rapper repeatedly disregarded her refusal to consent.",
+     "url": "https://www.nme.com/news/music/futures-ex-girlfriend-accuses-rapper-of-rape-and-domestic-violence-in-lawsuit-3980010",
+     "source": "NME",
+     "image": "https://www.nme.com/wp-content/uploads/2026/12/future_rapper_2026.jpg",
+     "publishedAt": "2026-12-29T15:33:26.000Z",
+     "also": []
+    },
+    {
      "id": "awgu4d",
      "title": "PJ Harvey Closes Out the Year With Two-Hour Playlist Featuring Kim Gordon, Fontaines D.C.",
      "summary": "Singer-songwriter picked 35 songs she said inspired her as she worked on her new book and album this year.",
@@ -1158,28 +1180,6 @@
      "also": []
     },
     {
-     "id": "1javpl0",
-     "title": "After Court Victories, K-Pop Star Ju Haknyeon Wants to Restore, Rebuild and ‘Return to the Stage’",
-     "summary": "Days before the breach-of-contract lawsuit filed against former THE BOYZ member Ju Haknyeon by his agency was set to go to trial last December, the K-pop star told Billboard that losing the case would be financially ruinous.",
-     "more": "But two recent rulings from a Seoul court have gone his way. On July 16, according to Korean outlet The Fact, the Seoul Central District Court dismissed in full ONE HUNDRED’s damages claim of roughly 7.97 billion Korean won (about $5.83 million at current exchange rates) against Haknyeon and ordered the company to cover his litigation costs. And on Oct. 23, a separate division of the same court ruled that a 2025 news report claiming Haknyeon had paid for sex and admitted it to his agency was false and defamatory, ordering the TenAsia reporter who wrote it, Choi Ji-ye, to pay him 200 million won (about $150,000) for emotional distress.",
-     "url": "https://www.billboard.com/pro/the-boyz-ju-haknyeon-reacts-court-wins-label-fight/",
-     "source": "Billboard",
-     "image": "",
-     "publishedAt": "2026-12-29T21:35:04.000Z",
-     "also": []
-    },
-    {
-     "id": "162nfjh",
-     "title": "Jay-Z Demands Tony Buzbee’s Cellphone, Seeks Polygraph Results for Accuser Who Recanted",
-     "summary": "The music mogul, who is suing Buzbee for malicious prosecution, says discovery has confirmed his rape accuser took a lie detector test before publicly recanting.",
-     "more": "",
-     "url": "https://www.rollingstone.com/music/music-news/jay-z-tony-buzbee-cellphone-polygraph-accuser-recanted-1235684663/",
-     "source": "Rolling Stone",
-     "image": "",
-     "publishedAt": "2026-12-29T19:11:46.000Z",
-     "also": []
-    },
-    {
      "id": "1xsufes",
      "title": "The Darkness’ Justin Hawkins compares upcoming solo album to Teenage Fanclub: “It’s an art project”",
      "summary": "The frontman has confirmed that his first solo record, due for release in 2027, has been recorded and mastered.",
@@ -1188,17 +1188,6 @@
      "source": "NME",
      "image": "https://www.nme.com/wp-content/uploads/2026/12/justin_hawkins_darkness.jpg",
      "publishedAt": "2026-12-29T14:13:55.000Z",
-     "also": []
-    },
-    {
-     "id": "18zz6dr",
-     "title": "SZA Drops ‘Low’ Video With Travis Scott: ‘Let’s See What Else We Got on the Hard Drive’",
-     "summary": "The visual release comes more than four years after the release of SZA's second studio album SOS.",
-     "more": "",
-     "url": "https://www.rollingstone.com/music/music-news/sza-low-music-video-travis-scott-1235684671/",
-     "source": "Rolling Stone",
-     "image": "",
-     "publishedAt": "2026-12-29T17:59:53.000Z",
      "also": []
     }
    ]
@@ -1228,6 +1217,23 @@
      ]
     },
     {
+     "id": "1ei4p0h",
+     "title": "GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness",
+     "summary": "Court documents have shone new light on actor George Anthony Richardson's lawsuit with Rockstar Games over the character Boobie Ike in GTA 6.",
+     "more": "Richardson sparked headlines earlier this week when he filed a lawsuit against Rockstar Games, alleging the developer used his likeness for Boobie Ike in GTA 6 without his permission. Richardson did work on GTA 6, but is credited under \"The Local Population,\" which is basically a collection of NPCs in the game. Boobie, however, is a prominent character in the game's third chapter and is also featured on the game's cover art, in addition to various promotional materials. Richardson believed that Boobie bore a close resemblance to him, prompting him to seek answers from Rockstar.",
+     "url": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness",
+     "source": "IGN",
+     "image": "https://assets-prd.ignimgs.com/2026/12/29/officialscreenshots-gtavi-promotionalwebsite-boobieike-ss2-1798583538406.jpg",
+     "publishedAt": "2026-12-29T23:22:11.000Z",
+     "also": [
+      {
+       "source": "Kotaku",
+       "url": "https://kotaku.com/actor-sues-rockstar-games-claiming-his-likeness-was-used-for-a-main-character-in-gta-6-2001014446",
+       "title": "Actor Claims Rockstar Stole His Likeness For GTA 6′s Boobie Ike In New Lawsuit"
+      }
+     ]
+    },
+    {
      "id": "1vanxoz",
      "title": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
      "summary": "The CEO of Marbles on Stream developer Pixel by Pixel Studios has insisted the studio won't stop using AI tools despite a backlash from players and streamers over the game's use of generative AI.",
@@ -1245,21 +1251,37 @@
      ]
     },
     {
-     "id": "1mkhyod",
-     "title": "GTA 6's credited Boobie Ike hits back at lawsuit claiming the character was based on someone else",
-     "summary": "An actor who worked on GTA 6 is suing Rockstar Games, claiming the studio used his likeness for the character Boobie Ike, who is credited to a different actor.",
-     "more": "",
-     "url": "https://www.eurogamer.net/gta-6-actor-lawsuit-rockstar-boobie-ike-likeness",
-     "source": "Eurogamer",
-     "image": "https://assetsio.gnwcdn.com/GTA-6-Bricked-Up---Header.png?width=690&quality=85&format=jpg&auto=webp",
-     "publishedAt": "2026-12-29T15:14:20.000Z",
-     "also": [
-      {
-       "source": "Kotaku",
-       "url": "https://kotaku.com/actor-sues-rockstar-games-claiming-his-likeness-was-used-for-a-main-character-in-gta-6-2001014446",
-       "title": "Actor Claims Rockstar Stole His Likeness For GTA 6′s Boobie Ike In New Lawsuit"
-      }
-     ]
+     "id": "5mnke4",
+     "title": "6 Modern Fantasy Books That Rival The Lord of the Rings",
+     "summary": "J.R.R. Tolkien's The Lord of the Rings remains one of the most remarkable achievements in fantasy literature.",
+     "more": "With the sprawling world of Middle-earth, its ancient civilizations and intricate mythology, and the unforgettable journey of friendship and sacrifice, Tolkien created a fictional landscape that feels as tangible as New York City. More than seven decades after its publication, the story of Frodo Baggins and the Fellowship continues to set the standard for epic fantasy, inspiring generations of authors to dream bigger and build worlds of their own.",
+     "url": "https://www.polygon.com/6-modern-fantasy-books-like-lord-of-the-rings/",
+     "source": "Polygon",
+     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/lotr-saruman-dc6c2ed0a427672f640da37cc7c83f26.jpg",
+     "publishedAt": "2026-12-30T04:03:42.000Z",
+     "also": []
+    },
+    {
+     "id": "17iyxsf",
+     "title": "Michael C. Hall Had to Stop Watching Dexter: Original Sin Because It Was 'Weird' to See Someone Imitating Him",
+     "summary": "Dexter actor Michael C. Hall has revealed that he stopped watching prequel series Dexter: Original Sin because it was too \"weird\" to see someone else imitating him.",
+     "more": "In 2024, Patrick Gibson played a much younger version of Dexter Morgan in Dexter: Original Sin. The prequel series was intended to fill in the gaps leading up to the first season of the original show. Given so much of Dexter's character is based on creative choices in Hall's performance, Gibson had to channel some of those mannerisms and behaviors to keep the performance consistent. When speaking with GQ about his time as the titular serial killer, Hall was asked what it was like seeing someone else playing the character he gave life to.",
+     "url": "https://www.ign.com/articles/michael-c-hall-had-to-stop-watching-dexter-original-sin-because-it-was-weird-to-see-someone-imitating-him",
+     "source": "IGN",
+     "image": "https://assets-prd.ignimgs.com/2024/12/10/g5sv25jfupxg-1733862042450.jpg",
+     "publishedAt": "2026-12-29T23:38:26.000Z",
+     "also": []
+    },
+    {
+     "id": "g3m5hg",
+     "title": "5 Hilarious ‘Peanuts’ Comics Starring Snoopy as an Ice Skater",
+     "summary": "Everyone knows about the World War I Flying Ace, Snoopy’s alter ego in Peanuts, in which he flies atop his doghouse in combat with the famous Red Baron.",
+     "more": "There’s also Joe Cool, Snoopy’s suave, sunglasses-wearing persona in which he’s the coolest dog in history. But Snoopy has many, many more alter-egos, so many that I’d be concerned about him having an identity crisis.",
+     "url": "https://www.polygon.com/5-best-peanuts-snoopy-ice-skating/",
+     "source": "Polygon",
+     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/screenshot-2026-12-23-at-1-47-22-pm.png",
+     "publishedAt": "2026-12-30T01:00:21.000Z",
+     "also": []
     },
     {
      "id": "174dyn4",
@@ -1270,17 +1292,6 @@
      "source": "PC Gamer",
      "image": "https://cdn.mos.cms.futurecdn.net/DoTAkfcg3KWfvEgNRNGcQS-1920-80.jpg",
      "publishedAt": "2026-12-29T23:07:14.000Z",
-     "also": []
-    },
-    {
-     "id": "idgy66",
-     "title": "Dave Filoni Insists Returning to Clone Wars and Rebels Characters Doesn't Mean Star Wars Is Playing It Safe",
-     "summary": "Star Wars boss Dave Filoni doesn't agree with critics who think the franchise relies too heavily on old characters and stories. In a recent interview with SFX Magazine, Filoni addressed criticisms of Star Wars being stuck in the past.",
-     "more": "This came up as he's currently promoting Ahsoka Season 2, which centers on a character Filoni helped create roughly 20 years ago and who has continued to pop up across different shows over the years. The show has also been a vehicle to bring back Hayden Christensen as Anakin Skywalker. Filoni, however, believes that these stories will always be new to somebody. “So I get the reason [fans] see these characters that I helped create, and that I’m very comfortable with them, and I feel like I have a lot of agency over what happens to them.",
-     "url": "https://www.ign.com/articles/dave-filoni-insists-returning-to-clone-wars-and-rebels-characters-doesnt-mean-star-wars-is-playing-it-safe",
-     "source": "IGN",
-     "image": "https://assets-prd.ignimgs.com/2023/10/13/ahsokafinale-blogroll-1697155213632.jpg",
-     "publishedAt": "2026-12-29T21:16:13.000Z",
      "also": []
     },
     {
@@ -1306,36 +1317,14 @@
      "also": []
     },
     {
-     "id": "i9eqph",
-     "title": "Marvel Is Encouraging Repeat Viewings of Avengers: Doomsday Thanks to New Director's Commentary",
-     "summary": "Marvel has given fans a reason to see Avengers: Doomsday again, as it is releasing a director's commentary track that you can listen to in theaters.",
-     "more": "As revealed by The Hollywood Reporter, Marvel is teaming up with an app known as TheaterEars, which lets fans listen to alternate language dubs and director commentaries in the actual cinema. Starting this Friday, fans will be able to hear the Russo Brothers talk over Avengers: Doomsday and learn various insights about how they put this behemoth of a film together. Fans can listen to the commentary for free via the TheaterEars app, but they will have to go to the theater to listen to it (with headphones, please).",
-     "url": "https://www.ign.com/articles/marvel-is-encouraging-repeat-viewings-of-avengers-doomsday-thanks-to-new-directors-commentary",
+     "id": "idgy66",
+     "title": "Dave Filoni Insists Returning to Clone Wars and Rebels Characters Doesn't Mean Star Wars Is Playing It Safe",
+     "summary": "Star Wars boss Dave Filoni doesn't agree with critics who think the franchise relies too heavily on old characters and stories. In a recent interview with SFX Magazine, Filoni addressed criticisms of Star Wars being stuck in the past.",
+     "more": "This came up as he's currently promoting Ahsoka Season 2, which centers on a character Filoni helped create roughly 20 years ago and who has continued to pop up across different shows over the years. The show has also been a vehicle to bring back Hayden Christensen as Anakin Skywalker. Filoni, however, believes that these stories will always be new to somebody. “So I get the reason [fans] see these characters that I helped create, and that I’m very comfortable with them, and I feel like I have a lot of agency over what happens to them.",
+     "url": "https://www.ign.com/articles/dave-filoni-insists-returning-to-clone-wars-and-rebels-characters-doesnt-mean-star-wars-is-playing-it-safe",
      "source": "IGN",
-     "image": "https://assets-prd.ignimgs.com/2026/12/18/avengersdoomsday-blogroll-04-1797629431665.jpg",
-     "publishedAt": "2026-12-29T19:54:30.000Z",
-     "also": []
-    },
-    {
-     "id": "1nzizha",
-     "title": "Tom Holland's Blockbuster Video Game Adaptation Is About to Be Pulled From Streaming",
-     "summary": "Tom Holland has had a huge 2026. He journeyed across ancient Greece as Telemachus in Christopher Nolan's The Odyssey, then swung back into theaters as Peter Parker in Spider-Man: Brand New Day just weeks later.",
-     "more": "If that double feature has you in the mood for more Holland heroics, there's another adventure you'll want to catch soon.",
-     "url": "https://www.polygon.com/uncharted-movie-leaving-hulu-january-2027/",
-     "source": "Polygon",
-     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/23243771/uncharted_action_scene.jpg",
-     "publishedAt": "2026-12-29T20:06:31.000Z",
-     "also": []
-    },
-    {
-     "id": "vnnd9c",
-     "title": "GameCube Emulator Devs Criticized For Suddenly Relying On AI To Code 23-Year-Old Software",
-     "summary": "The devs behind the Dolphin emulator responded to the controversy by explaining that their GenAI policy on GitHub 'is not perfect'.",
-     "more": "",
-     "url": "https://kotaku.com/gamecube-emulator-devs-criticized-for-suddenly-relying-on-ai-to-code-23-year-old-software-2001014491",
-     "source": "Kotaku",
-     "image": "https://kotaku.com/app/uploads/2026/12/Dolphins-from-official-Dolphin-Emulator-video-1280x720.jpg",
-     "publishedAt": "2026-12-29T21:11:00.000Z",
+     "image": "https://assets-prd.ignimgs.com/2023/10/13/ahsokafinale-blogroll-1697155213632.jpg",
+     "publishedAt": "2026-12-29T21:16:13.000Z",
      "also": []
     }
    ]
@@ -1348,21 +1337,26 @@
    "description": "Runways, streetwear, drops and style",
    "items": [
     {
-     "id": "8oaxyg",
-     "title": "The 11 Best Activewear Brands of 2026",
-     "summary": "These sartorial winners have mastered the balance between performance and lifestyle. Here's what to snag from their online shelves.",
+     "id": "1rov8d1",
+     "title": "Futura, Stüssy, Maharishi, and Carhartt Unite Again on a 20-Year-Old Classic",
+     "summary": "The Futura x Stüssy x MHI by Maharishi x Carhartt \"Stüssy Fukuoka Chapter Exclusive Hoodie\" is returning for a rare archival release.",
+     "more": "Originally dropped in 2006, the ultra-limited four-way collaboration brings together graffiti legend Futura, California streetwear staple Stüssy, MHI by Maharishi, and workwear mainstay Carhartt.As a true time capsule from the mid-2000s, this upcoming drop is strictly an archival release rather than a brand-new production run. The silhouette takes the form of a zip hoodie stamped throughout with logo hits from all four partners, uniting Futura's graphic identity, Stüssy's West Coast heritage, Maharishi's London-born diffusion line founded by Hardy Blechman in 1994, and Carhartt's utilitarian roots.First released exclusively at the Stüssy…",
+     "url": "https://hypebeast.com/2026/12/futura-stussy-mhi-by-maharishi-carhartt-fukuoka-chapter-exclusive-hoodie-collaboration-release-info",
+     "source": "Hypebeast",
+     "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Ffutura-stussy-mhi-by-maharishi-carhartt-fukuoka-chapter-exclusive-hoodie-collaboration-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+     "publishedAt": "2026-12-30T05:05:47.000Z",
+     "also": []
+    },
+    {
+     "id": "1gl1vra",
+     "title": "Y2K Golden Globes Beauty Looks Worth Revisiting: Frosted Eyeshadow, Glossy Lips and More",
+     "summary": "A look back at the Golden Globes red carpet beauty moments that defined 2000 to 2009.",
      "more": "",
-     "url": "https://wwd.com/shop/shop-fashion/best-activewear-brands-to-shop-online-this-year-1238989501/",
+     "url": "https://wwd.com/beauty-industry-news/beauty-features/y2k-golden-globes-beauty-looks-1239504129/",
      "source": "WWD",
-     "image": "https://fashionista.com/.image/NTg6MDAwMDAwMDAwNzkwNDQ2/untitled.jpg?profile=rss&x=51&y=47",
-     "publishedAt": "2026-12-29T20:27:31.000Z",
-     "also": [
-      {
-       "source": "Fashionista",
-       "url": "https://fashionista.com/2026/12/live-shopping-indie-beauty-brands-2",
-       "title": "How Do Small Beauty Brands Compete in the Labor-Intensive World of Live Selling? (Best of 2026)"
-      }
-     ]
+     "image": "",
+     "publishedAt": "2026-12-30T06:00:00.000Z",
+     "also": []
     },
     {
      "id": "4jfhcx",
@@ -1382,58 +1376,47 @@
      ]
     },
     {
-     "id": "ddb0wy",
-     "title": "Kering CEO’s “Milk Like Cows” Remark Puts Luxury’s VIP Strategy Under Scrutiny",
-     "summary": "Kering CEO Luca de Meo has drawn scrutiny for describing how luxury houses treat their biggest spenders.",
-     "more": "In a video from a December 4 Gucci staff meeting near Florence, he describes a circle of 20 or 30 familiar customers as people “you milk like cows.”The clip, which former Kering executive Carmine Rotondaro shared on December 29, opens midway through de Meo’s account of the past decade. Speaking in Italian, he describes customers who spend as much as €100,000 a year and become almost friends with the people who take them to dinner in Venice.Kering declined to comment to WWD. A source close to the group told the publication that de Meo was criticizing the industry for focusing on big spenders and aspirational shoppers at the expense of loyal…",
-     "url": "https://hypebeast.com/2026/12/kering-ceo-luca-de-meo-gucci-vip-clients-milk-like-cows-video",
+     "id": "8bjabm",
+     "title": "BTS, Stray Kids and aespa Turn Their Paintings Into Tamagotchis and BE@RBRICKs",
+     "summary": "Paintings by 47 K-pop artists are making the jump from gallery walls to the shells of Bandai’s Original Tamagotchi and Medicom Toy’s BE@RBRICK.",
+     "more": "Both collections debut at D’FESTA THE ORIGIN in Tokyo’s Harajuku district on January 8, 2027.For the exhibition’s “THE SQUEEZE” series, each member started with a color shared by their group, then layered their own colors on top. The resulting designs come from members of BTS, Stray Kids, TOMORROW X TOGETHER, aespa, ENHYPEN, IVE, RIIZE and CORTIS.All 47 Tamagotchi designs are priced at ¥5,500 JPY each. Visitors can order their pick at the venue from opening day, with shipping and in-store sales expected to begin around mid-February.The ¥1,980 JPY BE@RBRICK 100% lets buyers choose a group, but the member inside is a surprise.",
+     "url": "https://hypebeast.com/2026/12/dfesta-tokyo-bts-stray-kids-aespa-tamagotchi-bearbrick-release-info",
      "source": "Hypebeast",
-     "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fkering-luca-de-meo-vip-clients-9-00.jpg?w=800&cbr=1&q=90&fit=max",
-     "publishedAt": "2026-12-29T23:18:59.000Z",
+     "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fdfesta-tokyo-tamagotchi-bearbrick-00.jpg?w=800&cbr=1&q=90&fit=max",
+     "publishedAt": "2026-12-30T03:50:32.000Z",
      "also": []
     },
     {
-     "id": "17edv09",
-     "title": "SOMEWHERE Opens a Draw for Its Friends & Family Reebok Workout Plus",
-     "summary": "SOMEWHERE has opened a US draw for its blue Friends & Family Reebok Workout Plus. The Washington, D.C. retailer is taking entries for the gray edition of its “Set in Stone” collaboration separately.On the gray pair, the brightest detail is a set of blue laces printed with the shop’s name in white.",
-     "more": "The Friends & Family version carries that blue across the suede upper, from the toe to the H-shaped side panel and heel. Both sit on pale gray soles.SOMEWHERE’s Will Sharp traced the project back to the way hip-hop artists wore sportswear in the 1980s, according to Modern Notoriety.Name: SOMEWHERE x Reebok Workout Plus “Set in Stone”SKU: 100280120 (Grey), 100295025 (Blue)MSRP: $150 USD eachWhere to enter: Grey closes January 5, 2027 and Blue closes January 6, 2027, both at noon ET.Each draw allows one entry per person and gives verified local addresses a boost.",
-     "url": "https://hypebeast.com/2026/12/somewhere-reebok-workout-plus-set-in-stone-blue-grey-raffle-release-info",
+     "id": "1ysz87n",
+     "title": "OHTNYC’s T1 Windbreaker Reveals Flames Under a Camera Flash",
+     "summary": "A camera flash reveals T1’s flame graphic on the black Overdrive Windbreaker.",
+     "more": "For the Thermal Red version, OHTNYC swapped light for heat, bringing out the esports team’s signature red as the fabric warms up.The two jackets anchor “STARBOUND,” the first collaboration between Jinsol Woo’s New York label and the Korean League of Legends team. Both have wrist pads for gaming, according to PAP Magazine. YUYEON, NAKYOUNG, JIWOO and YEONJI of tripleS model the collection in OHTNYC’s lookbook.In a recent interview with Hypebeast Korea, Woo described how moving a familiar object to a different spot on the body can change the way it reads.",
+     "url": "https://hypebeast.com/2026/12/t1-ohtnyc-starbound-triples-overdrive-windbreaker-seoul-pop-up",
      "source": "Hypebeast",
-     "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fsomewhere-reebok-workout-plus-stone-00.jpg?w=800&cbr=1&q=90&fit=max",
-     "publishedAt": "2026-12-29T23:02:16.000Z",
+     "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fohtnyc-jinsol-woo-t1-00.jpg?w=800&cbr=1&q=90&fit=max",
+     "publishedAt": "2026-12-30T03:50:26.000Z",
      "also": []
     },
     {
-     "id": "p49kis",
-     "title": "Brad Pitt’s ‘Cliff Booth’ Debuts at No. 1 on Netflix With 20.9 Million Views",
-     "summary": "Brad Pitt’s first solo outing as Cliff Booth drew 20.9 million views on Netflix.",
-     "more": "The Further Mis-Adventures of Cliff Booth debuted at No. 1 on the streamer’s global English-language film chart for the week of December 21 to 27.According to Netflix’s weekly rankings, the film landed in the Top 10 in 83 countries and took the top spot in 28 of them.Pitt returns to the role that won him an Oscar for Once Upon a Time… in Hollywood. This time, Quentin Tarantino handed directing duties to David Fincher and wrote the screenplay himself.Set in 1977, eight years after Booth’s run-in with the Manson family, the follow-up finds the former stuntman tending bar and running a projector between jobs as a Hollywood fixer.",
-     "url": "https://hypebeast.com/2026/12/brad-pitt-cliff-booth-netflix-top-10-debut-20-9-million-views",
-     "source": "Hypebeast",
-     "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fbrad-pitt-cliff-booth-chart-00.jpg?w=800&cbr=1&q=90&fit=max",
-     "publishedAt": "2026-12-29T22:53:13.000Z",
-     "also": []
-    },
-    {
-     "id": "1hvokdp",
-     "title": "Pharrell Williams’ Billionaire Boys Club to Close Its Two U.S. Standalone Flagships in January",
-     "summary": "The streetwear brand will close its Miami store on Jan. 3 and its NYC door on Jan. 10.",
+     "id": "k7yr4u",
+     "title": "From the ‘Dune’ Cast to a CNN Anchor, These Are the Best-Dressed People of 2026",
+     "summary": "According to WWD's style director Alex Badia, what resonated most was their authenticity.",
      "more": "",
-     "url": "https://wwd.com/footwear-news/shoe-industry-news/pharrell-williams-billionaire-boys-club-store-closures-1239514726/",
+     "url": "https://wwd.com/pop-culture/celebrity-news/best-dressed-people-of-2026-1239513908/",
      "source": "WWD",
      "image": "",
-     "publishedAt": "2026-12-29T20:48:28.000Z",
+     "publishedAt": "2026-12-30T05:01:00.000Z",
      "also": []
     },
     {
-     "id": "1m5og1i",
-     "title": "Rita Ora Gleams in Glossy Winter Ensemble at Dick Clark’s New Year’s Rockin’ Eve Press Conference",
-     "summary": "Ora appeared in a vibrant red Kulakovsky coat and sleek black boots.",
+     "id": "joku2h",
+     "title": "Step Into Perfumer Henry Jacques’ New Store in Milan",
+     "summary": "The opening is part of a bigger retail rollout that will see the fragrance house unveil a seven-story unit in New York next year.",
      "more": "",
-     "url": "https://wwd.com/pop-culture/celebrity-news/rita-ora-glossy-winter-ensemble-times-square-nye-press-1239515408/",
+     "url": "https://wwd.com/beauty-industry-news/fragrance/henry-jacques-artisanal-perfumer-fragrance-milan-store-ceo-1239514453/",
      "source": "WWD",
      "image": "",
-     "publishedAt": "2026-12-29T20:35:03.000Z",
+     "publishedAt": "2026-12-30T05:00:00.000Z",
      "also": []
     },
     {
@@ -1479,276 +1462,271 @@
    "description": "What the world is searching for right now",
    "items": [
     {
-     "id": "11ps0",
-     "title": "See the best moments from Iowa women's basketball vs Illinois",
-     "summary": "Searches for “illini basketball” are spiking (10000+ searches). Also making headlines: “‘Boom, it’s right into the frying pan:’ Iowa faces unbeaten Illinois” (The Gazette).",
+     "id": "e6sz63",
+     "title": "NBA MVP tiers: What coaches, execs say about eight players leading the race",
+     "summary": "Searches for “lakers standings” are spiking (10000+ searches). Also making headlines: “And-Ones: MVP Race, All-Stars, Davis, Deadline Needs” (Hoops Rumors).",
      "more": "",
-     "url": "https://www.hawkcentral.com/picture-gallery/sports/college/iowa/basketball-women/2026/12/29/iowa-womens-basketball-illinois-highlights-big-ten-photos-hawkeyes/93409229007/",
-     "source": "Hawk Central",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7iJOB-woTX2_4b6cptb5Ycn7p-8sspIRO6GNjYac8az83CKlQUf3qOBP6DiU",
-     "publishedAt": "2026-12-29T23:30:00.000Z",
+     "url": "https://www.espn.com/nba/story/_/id/50900926/nba-mvp-race-tiers-luka-wemby-giannis",
+     "source": "ESPN",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT_qEG-bg-a55fN9dnquTnZzKFfw2pUUB83zyN2l_p635EwBZnr-QYxfj3KFvw",
+     "publishedAt": "2026-12-30T06:30:00.000Z",
      "also": [
       {
-       "source": "The Gazette",
-       "url": "https://www.thegazette.com/sports/college/iowa-hawkeyes/boom-it-s-right-into-the-frying-pan-iowa-faces-unbeaten-illinois/article_082da618-1463-4c65-bffc-daef49392476.html",
-       "title": "‘Boom, it’s right into the frying pan:’ Iowa faces unbeaten Illinois"
+       "source": "Hoops Rumors",
+       "url": "https://www.hoopsrumors.com/2026/12/and-ones-mvp-race-all-stars-davis-deadline-needs.html",
+       "title": "And-Ones: MVP Race, All-Stars, Davis, Deadline Needs"
       },
       {
-       "source": "ESPN",
-       "url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401921856",
-       "title": "Iowa 85-61 Illinois (Dec 29, 2026) Game Recap"
+       "source": "Bleacher Report",
+       "url": "https://bleacherreport.com/articles/25550165-luka-doncic-vs-wemby-mvp-race-addressed-nba-execs-and-more-giannis-flagg-top-contenders",
+       "title": "Luka Doncic vs. Wemby MVP Race Addressed by NBA Execs and More on Giannis, Flagg, Top Contenders"
       }
      ],
      "trend": {
-      "query": "illini basketball",
+      "query": "lakers standings",
       "traffic": 10000,
       "trafficLabel": "10000+"
      }
     },
     {
-     "id": "1uzfuc0",
-     "title": "Chicago Bulls vs Atlanta Hawks Prediction, Picks & Odds | NBA Tuesday",
-     "summary": "Searches for “hawks vs bulls” are spiking (200+ searches). Also making headlines: “Bulls vs. Hawks Preview: How to Watch, Injury Report & Odds” (Yahoo Sports).",
+     "id": "1p1vb7h",
+     "title": "Shai has a monster 40 and nine assists",
+     "summary": "Searches for “nba scores” are spiking (500+ searches). Also making headlines: “NBA: Milwaukee Bucks at Oklahoma City Thunder” (Reuters Connect).",
      "more": "",
-     "url": "https://www.sportsgambler.com/betting-tips/basketball/chicago-bulls-vs-atlanta-hawks-prediction-odds-6020024/",
-     "source": "Sportsgambler",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQuMxRm9TK44fUk1XKwNe0aRjxOHncTrvHqB8hxog900zQqybGXOifCYnM-8O8",
-     "publishedAt": "2026-12-29T23:20:00.000Z",
+     "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-29/shai-has-a-monster-40-and-nine-assists",
+     "source": "NBC Sports",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQE19BPtN_7-OvMSC9CO6_d262DxwWyldMJJo5u06iwujfkYLA5IkYPogaQbHE",
+     "publishedAt": "2026-12-30T06:20:00.000Z",
      "also": [
       {
-       "source": "Yahoo Sports",
-       "url": "https://sports.yahoo.com/nba/articles/bulls-vs-hawks-preview-watch-220048295.html",
-       "title": "Bulls vs. Hawks Preview: How to Watch, Injury Report & Odds"
+       "source": "Reuters Connect",
+       "url": "https://www.reutersconnect.com/item/nba-milwaukee-bucks-at-oklahoma-city-thunder/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2ODE1NzU",
+       "title": "NBA: Milwaukee Bucks at Oklahoma City Thunder"
       },
       {
-       "source": "Sports Illustrated",
-       "url": "https://www.si.com/nba/hawks/onsi/three-bold-predictions-for-tonight-s-matchup-between-the-hawks-and-the-bulls-01mb16sgt90m",
-       "title": "Three Bold Predictions For Tonight's Matchup Between The Hawks and the Bulls"
-      },
-      {
-       "source": "Sportsbook Wire",
-       "url": "https://sportsbookwire.usatoday.com/story/sports/nba/2026/12/28/bulls-at-hawks-odds-picks-and-predictions/93404491007/",
-       "title": "Chicago Bulls at Atlanta Hawks odds, picks and predictions"
+       "source": "ESPN India",
+       "url": "https://www.espn.in/video/clip/_/id/50916188/jared-mccain-nails-trey-vs-milwaukee-bucks",
+       "title": "Jared McCain nails the trey vs. Milwaukee Bucks"
       }
      ],
      "trend": {
-      "query": "hawks vs bulls",
-      "traffic": 200,
-      "trafficLabel": "200+"
-     }
-    },
-    {
-     "id": "1hyq1h0",
-     "title": "Wycombe Wanderers v Stevenage: League One stats & head-to-head",
-     "summary": "Searches for “wycombe wanderers f.c. vs stevenage f.c. standings” are spiking (2000+ searches). Also making headlines: “Wycombe 4-0 Stevenage” (Sky Sports).",
-     "more": "",
-     "url": "https://www.bbc.co.uk/sport/football/live/cqm22mgm0yxjt",
-     "source": "BBC",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQxvZAJ2H_rKONEmd_SJ9H2B8jLy3YtgVmk9DtafnCtbln1-xzajux8hb0ZLPE",
-     "publishedAt": "2026-12-29T23:10:00.000Z",
-     "also": [
-      {
-       "source": "Sky Sports",
-       "url": "https://www.skysports.com/football/news/13622360/wycombe-4-0-stevenage",
-       "title": "Wycombe 4-0 Stevenage"
-      },
-      {
-       "source": "Sports Mole",
-       "url": "https://www.sportsmole.co.uk/football/wycombe-wanderers/preview/wycombe-vs-stevenage-prediction-team-news-lineups_611894.html",
-       "title": "Preview: Wycombe Wanderers vs Stevenage - prediction, team news, lineups"
-      }
-     ],
-     "trend": {
-      "query": "wycombe wanderers f.c. vs stevenage f.c. standings",
-      "traffic": 2000,
-      "trafficLabel": "2000+"
-     }
-    },
-    {
-     "id": "3v6of4",
-     "title": "Jacob Kvasnicka Gets The Last Laugh As Team USA Beats Finland In Overtime At World Juniors",
-     "summary": "Searches for “world juniors” are spiking (1000+ searches). Also making headlines: “GAME DAY | U.S. Continues World Juniors Preliminary Round Against Finland” (Team USA Hockey).",
-     "more": "",
-     "url": "https://www.flohockey.tv/articles/16711802-usa-vs-finland-hockey-live-score-updates-world-juniors-2027",
-     "source": "FloHockey",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJBv4K-wiD73zbf80ju6lYos-w3ezr1B3LiIWR7HMig1DV9_yYbHwaOui_SXs",
-     "publishedAt": "2026-12-29T23:30:00.000Z",
-     "also": [
-      {
-       "source": "Team USA Hockey",
-       "url": "https://teamusa.usahockey.com/news_article/show/1372757",
-       "title": "GAME DAY | U.S. Continues World Juniors Preliminary Round Against Finland"
-      },
-      {
-       "source": "USA Today",
-       "url": "https://www.usatoday.com/story/sports/hockey/juniors/2026/12/29/usa-finland-world-juniors-hockey-time-score-results-highlights--live/93403884007/",
-       "title": "USA beats Finland in overtime at world juniors hockey | Highlights"
-      }
-     ],
-     "trend": {
-      "query": "world juniors",
-      "traffic": 1000,
-      "trafficLabel": "1000+"
-     }
-    },
-    {
-     "id": "i7i0tw",
-     "title": "‘Avengers: Doomsday’ actor calls for his shelved Marvel movie to finally be released",
-     "summary": "Searches for “joseph culp avengers doomsday cameo” are spiking (500+ searches). Also making headlines: “Marvel Unveils 'Avengers: Doomsday' God Emperor Doom Scene 10 Days After Release” (MovieWeb).",
-     "more": "",
-     "url": "https://ew.com/avengers-doomsday-actor-calls-for-release-of-his-shelved-marvel-movie-12428688",
-     "source": "Entertainment Weekly",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ7xLjLbUxZTYm1ZqKLbT-1-MNBluyw0yhR1MSeIc71Bk1tX-2fzat6c6oZUTo",
-     "publishedAt": "2026-12-29T23:30:00.000Z",
-     "also": [
-      {
-       "source": "MovieWeb",
-       "url": "https://movieweb.com/avengers-doomsday-god-emperor-doom-scene/",
-       "title": "Marvel Unveils 'Avengers: Doomsday' God Emperor Doom Scene 10 Days After Release"
-      },
-      {
-       "source": "GeekTyrant",
-       "url": "https://geektyrant.com/news/avengers-doomsday-director-says-doctor-doom-was-already-god-emperor-doom-before-the-movie-even-began",
-       "title": "AVENGERS: DOOMSDAY Director Says Doctor Doom Was Already God Emperor Doom Before the Movie Even Began"
-      }
-     ],
-     "trend": {
-      "query": "joseph culp avengers doomsday cameo",
+      "query": "nba scores",
       "traffic": 500,
       "trafficLabel": "500+"
      }
     },
     {
-     "id": "1kaykv6",
-     "title": "WJC takeaways: Canada's Maddox Schultz, 16, delivers historic hat trick",
-     "summary": "Searches for “tsn” are spiking (10000+ searches). Also making headlines: “Sask. world junior hockey players make parents, fans proud” (CBC).",
+     "id": "9qpiet",
+     "title": "A glance at Wednesday’s TaxSlayer Gator Bowl at EverBank Stadium",
+     "summary": "Searches for “louisville vs auburn prediction” are spiking (2000+ searches). Also making headlines: “KICKOFF | Louisville vs. Auburn in the Gator Bowl: How to watch, what to watch” (WDRB).",
      "more": "",
-     "url": "https://www.sportsnet.ca/world-juniors/article/wjc-takeaways-canadas-maddox-schultz-16-delivers-historic-hat-trick/",
-     "source": "Sportsnet.ca",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRJMNWQuCEBPJqCQZFIL_Gg0ccNUtKlhMQLpvW_S4ZCfMYjF-a5s6K84QtAbPc",
-     "publishedAt": "2026-12-29T23:20:00.000Z",
+     "url": "https://www.news4jax.com/sports/2026/12/29/a-glance-at-wednesdays-taxslayer-gator-bowl-at-everbank-stadium/",
+     "source": "News4JAX",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2lbXMSl4bD85RlTXVgFtpFEscEafpXjyLhVIQntdZR4SgmJXK1puBbzklZpk",
+     "publishedAt": "2026-12-30T06:10:00.000Z",
      "also": [
       {
-       "source": "CBC",
-       "url": "https://www.cbc.ca/lite/story/9.7476562",
-       "title": "Sask. world junior hockey players make parents, fans proud"
+       "source": "WDRB",
+       "url": "https://www.wdrbwave.com/2026/12/29/kickoff-louisville-vs-auburn-gator-bowl-how-watch-what-watch/",
+       "title": "KICKOFF | Louisville vs. Auburn in the Gator Bowl: How to watch, what to watch"
       },
       {
-       "source": "IIHF",
-       "url": "https://www.iihf.com/news-press-releases/canada-rolls-over-latvia",
-       "title": "Canada rolls over Latvia"
+       "source": "AL.com",
+       "url": "https://www.al.com/auburnfootball/2026/12/alex-golesh-reveals-the-scout-players-who-stood-out-in-auburns-gator-bowl-prep.html",
+       "title": "Alex Golesh reveals the scout players who stood out in Auburn’s Gator Bowl prep"
       }
      ],
      "trend": {
-      "query": "tsn",
-      "traffic": 10000,
-      "trafficLabel": "10000+"
-     }
-    },
-    {
-     "id": "18yt09b",
-     "title": "Rochdale 0-0 Salford",
-     "summary": "Searches for “rochdale a.f.c. vs salford city standings” are spiking (2000+ searches). Also making headlines: “PREVIEW | ROCHDALE VS SALFORD CITY” (Salford City FC).",
-     "more": "",
-     "url": "https://www.skysports.com/football/news/13622375/rochdale-0-0-salford",
-     "source": "Sky Sports",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRLOVfBIFWQoPliafuTECAcJqS4e7EzI-1SLBpNWutiYjlPOZwMYNRc7K7YCmQ",
-     "publishedAt": "2026-12-29T23:00:00.000Z",
-     "also": [
-      {
-       "source": "Salford City FC",
-       "url": "https://www.salfordcityfc.co.uk/news/2026/december/28/preview-rochdale-vs-salford-city/",
-       "title": "PREVIEW | ROCHDALE VS SALFORD CITY"
-      },
-      {
-       "source": "Express and Star",
-       "url": "https://www.expressandstar.com/uk-sports/ian-henderson-hails-rochdale-togetherness-in-draw-with-salford-9531472",
-       "title": "Ian Henderson hails Rochdale togetherness in draw with Salford"
-      }
-     ],
-     "trend": {
-      "query": "rochdale a.f.c. vs salford city standings",
+      "query": "louisville vs auburn prediction",
       "traffic": 2000,
       "trafficLabel": "2000+"
      }
     },
     {
-     "id": "1cvhvs",
-     "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-     "summary": "Searches for “kailum graves” are spiking (200+ searches). Also making headlines: “Brisbane author’s work pulled by publisher amid AI allegations” (SMH.com.au).",
+     "id": "mln578",
+     "title": "PDC World Darts Championship results: Second seed Gian van Veen stunned by brilliant Daryl Gurney comeback",
+     "summary": "Searches for “darts results yesterday” are spiking (1000+ searches). Also making headlines: “Gurney fights back to stun second seed Van Veen while Humphries sails through” (The Guardian).",
      "more": "",
-     "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-     "source": "The Guardian",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTI36JL2jq-h5WgIkS7rQJtYZGHCkwzpA-u_NkCdrvi0TVNop-RVbLKvAB2yL0",
-     "publishedAt": "2026-12-29T23:30:00.000Z",
+     "url": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o",
+     "source": "BBC",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTU3x3YDZExD3UKfE0fJqm5bAZrq0hciHLG5qziVlGa2jZX43Y7iGp1RAYHcyE",
+     "publishedAt": "2026-12-30T05:50:00.000Z",
+     "also": [
+      {
+       "source": "The Guardian",
+       "url": "https://www.theguardian.com/sport/2026/dec/28/archie-self-andrew-gilding-gary-anderson-justin-hood-luke-humphries-pdc-world-darts-championship-alexandra-palace",
+       "title": "Gurney fights back to stun second seed Van Veen while Humphries sails through"
+      },
+      {
+       "source": "The Times",
+       "url": "https://www.thetimes.com/sport/darts/article/darly-gurney-stuns-second-seed-gian-van-veen-with-incredible-comeback-after-archie-self-beaten-andrew-goldfinger-f85q5rvz2",
+       "title": "Daryl Gurney stuns second seed Gian van Veen with incredible comeback"
+      }
+     ],
+     "trend": {
+      "query": "darts results yesterday",
+      "traffic": 1000,
+      "trafficLabel": "1000+"
+     }
+    },
+    {
+     "id": "52kdhm",
+     "title": "‘Love you’: Keith Urban’s emotional public plea to his family",
+     "summary": "Searches for “keith urban message faith margaret” are spiking (1000+ searches). Also making headlines: “Nicole Kidman Celebrates Daughter Faith’s Birthday with Personalized Cake: ‘My Baby’s 16’” (People.com).",
+     "more": "",
+     "url": "https://www.news24.com.au/lifestyle/celebrity-life/love-you-keith-urbans-emotional-public-plea-to-his-family-as-his-and-nicole-kidmans-daughter-faith-margaret-marks-milestone-birthday/news-story/09144b90082fa17cd7ef9b2e0d6351e6",
+     "source": "News24",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiSO8v13n_MO3Ib4TSs7NVEOGEEi-gIjYJqRCp5FpHSgVnV_i2d9VGdl_gI-4",
+     "publishedAt": "2026-12-30T06:10:00.000Z",
+     "also": [
+      {
+       "source": "People.com",
+       "url": "https://people.com/nicole-kidman-celebrates-daughter-faiths-16th-birthday-with-personalized-cake-12426702",
+       "title": "Nicole Kidman Celebrates Daughter Faith’s Birthday with Personalized Cake: ‘My Baby’s 16’"
+      },
+      {
+       "source": "Now To Love",
+       "url": "https://www.nowtolove.com.au/lifestyle/parenting/celebrity-families/keith-urbans-emotional-public-plea-to-his-family/",
+       "title": "Keith Urban’s emotional public plea to his family: ‘Dad loves you’"
+      }
+     ],
+     "trend": {
+      "query": "keith urban message faith margaret",
+      "traffic": 1000,
+      "trafficLabel": "1000+"
+     }
+    },
+    {
+     "id": "1wkuw2j",
+     "title": "Sir Tony Robinson to join EastEnders for special appearance",
+     "summary": "Searches for “eastenders eastenders” are spiking (200+ searches). Also making headlines: “British comedy legend joins EastEnders for guest appearance” (The Independent).",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo",
+     "source": "BBC",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSaM13Be3cOaChFGa5_PLzjXWCXFvwKojMgdrUx0ZQA4tepht8o_k0ETYyhbBU",
+     "publishedAt": "2026-12-30T05:50:00.000Z",
+     "also": [
+      {
+       "source": "The Independent",
+       "url": "https://www.independent.co.uk/arts-entertainment/tv/news/eastenders-tony-robinson-alfie-moon-b3109100.html",
+       "title": "British comedy legend joins EastEnders for guest appearance"
+      },
+      {
+       "source": "Radio Times",
+       "url": "https://www.radiotimes.com/tv/soaps/eastenders/eastenders-tony-robinson-cast-alfie-moon-storyline-newsupdate/",
+       "title": "EastEnders casts British TV legend Tony Robinson in new storyline for Alfie Moon and family in 2027"
+      }
+     ],
+     "trend": {
+      "query": "eastenders eastenders",
+      "traffic": 200,
+      "trafficLabel": "200+"
+     }
+    },
+    {
+     "id": "ko0irc",
+     "title": "Police blame 'antisocial jet ski behaviour' for deaths as victim remembered",
+     "summary": "Searches for “jess wilson” are spiking (200+ searches). Also making headlines: “Victoria’s jet-ski laws are among the world’s toughest. Many say we can get tougher” (The Age).",
+     "more": "",
+     "url": "https://www.abc.net.au/news/2026-12-29/vic-altona-beach-pier-fatal-jetski-crash-police/107542622",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_EOZ7K3S7RYbiaS2gg_Gk05xYdSl7jr2SFxIlBmWKnv8nOxd-IRwO-pUyFXM",
+     "publishedAt": "2026-12-30T06:30:00.000Z",
+     "also": [
+      {
+       "source": "The Age",
+       "url": "https://www.theage.com.au/national/victoria/victoria-s-jet-ski-laws-are-among-the-world-s-toughest-many-say-we-can-get-tougher-20261230-p61p92.html",
+       "title": "Victoria’s jet-ski laws are among the world’s toughest. Many say we can get tougher"
+      },
+      {
+       "source": "The Guardian",
+       "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+       "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two"
+      }
+     ],
+     "trend": {
+      "query": "jess wilson",
+      "traffic": 200,
+      "trafficLabel": "200+"
+     }
+    },
+    {
+     "id": "1raz9e9",
+     "title": "WWE legend, 70, issues health update after being rushed to hospital following weeks of ignoring symptoms",
+     "summary": "Searches for “ricky morton” are spiking (1000+ searches). Also making headlines: “Ricky Morton of the Rock ‘n’ Roll Express hospitalized” (Wrestling-Online.com).",
+     "more": "",
+     "url": "https://www.thesun.co.uk/sport/41544417/wwe-legend-70-ricky-morton-hospital-update-wife/",
+     "source": "The Sun",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQk9tlrN5EMPMEAQX3dK05lct8S9svRUKpIUl-xE55o11MuZzXC6zWGkPEOyY0",
+     "publishedAt": "2026-12-30T05:40:00.000Z",
+     "also": [
+      {
+       "source": "Wrestling-Online.com",
+       "url": "https://wrestling-online.com/general/ricky-morton-of-the-rock-n-roll-express-hospitalized/",
+       "title": "Ricky Morton of the Rock ‘n’ Roll Express hospitalized"
+      },
+      {
+       "source": "Boston 25 News",
+       "url": "https://www.boston25news.com/news/trending/pro-wrestler-ricky-morton-recovering-after-experiencing-dizziness-shortness-breath/SA24VOXA7RCAZPIU6YHD24XXME/",
+       "title": "Pro wrestler Ricky Morton recovering after experiencing dizziness, shortness of breath"
+      }
+     ],
+     "trend": {
+      "query": "ricky morton",
+      "traffic": 1000,
+      "trafficLabel": "1000+"
+     }
+    },
+    {
+     "id": "1kgvev3",
+     "title": "EV company urges customers to ground trucks after charging station fire",
+     "summary": "Searches for “janus electric truck fire audit” are spiking (1000+ searches). Also making headlines: “Electric truck fleet grounded, shares plunge after Sydney charging station fire” (SMH.com.au).",
+     "more": "",
+     "url": "https://www.abc.net.au/news/2026-12-30/janus-electric-grounds-trucks-after-charging-station-fire/107544694",
+     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwo3_XkQcVuHEHUYrBktDRKgaD_qzK4-6o54Q4Plr_gAgbTqAcglLy3TbM6WA",
+     "publishedAt": "2026-12-30T06:10:00.000Z",
      "also": [
       {
        "source": "SMH.com.au",
-       "url": "https://www.smh.com.au/national/queensland/brisbane-author-s-work-pulled-by-publisher-amid-ai-allegations-20261229-p61p6y.html",
-       "title": "Brisbane author’s work pulled by publisher amid AI allegations"
+       "url": "https://www.smh.com.au/politics/federal/electric-truck-fleet-grounded-shares-plunge-after-sydney-charging-station-fire-20261229-p61p7z.html",
+       "title": "Electric truck fleet grounded, shares plunge after Sydney charging station fire"
       },
       {
-       "source": "The Courier Mail",
-       "url": "https://www.couriermail.com.au/news/queensland/kailum-graves-denies-using-ai-to-write-furphy-literary-award-winning-story/news-story/4c53a33cb153a30e33229af29319009a",
-       "title": "Brisbane author denies using AI to write award-winning stories"
+       "source": "The Daily Telegraph",
+       "url": "https://www.dailytelegraph.com.au/business/new-south-wales/battery-blaze-grounds-ev-truck-fleet-28m-wiped-off-shares/news-story/b703b17f229459f07620501dcaa841d2",
+       "title": "Battery blaze grounds EV truck fleet, $28m wiped off shares"
       }
      ],
      "trend": {
-      "query": "kailum graves",
-      "traffic": 200,
-      "trafficLabel": "200+"
+      "query": "janus electric truck fire audit",
+      "traffic": 1000,
+      "trafficLabel": "1000+"
      }
     },
     {
-     "id": "1v2vyww",
-     "title": "Home sales could fall next year. That doesn't mean prices will too.",
-     "summary": "Searches for “2027 housing interest rate predictions” are spiking (200+ searches). Also making headlines: “How to prevent theft and vandalism for commercial properties” (The Franklin News Post).",
-     "more": "",
-     "url": "https://finance.yahoo.com/markets/article/home-sales-could-fall-next-year-that-doesnt-mean-prices-will-too-100000397.html",
-     "source": "Yahoo Finance",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQaSb0Xy1XiGSi6Ktp1bVLkkZwvpOD2e9yIPqJQF92IxzZ096BSICZJeZJBLnk",
-     "publishedAt": "2026-12-29T23:30:00.000Z",
+     "id": "1ewt3yd",
+     "title": "Community remembers Girard College basketball standout killed in Philadelphia on Christmas Eve",
+     "summary": "Searches for “philly” are spiking (200+ searches). Also making headlines: “15-year-old Shacore Myatt dreamed of pro basketball. He was fatally shot in Point Breeze on Christmas Eve.”",
+     "more": "(Inquirer.com).",
+     "url": "https://www.cbsnews.com/philadelphia/news/shacore-myatt-vigil-point-breeze-shooting/",
+     "source": "CBS News",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyOedfAqAKWhTpL-Pg-wFBHDHwX3dtjIpU9h-8JvDlys9fsuvWR8cU5nBCMoA",
+     "publishedAt": "2026-12-30T06:00:00.000Z",
      "also": [
       {
-       "source": "The Franklin News Post",
-       "url": "https://thefranklinnewspost.com/news/nation-world/article_5abed64d-bac7-53fc-bb1b-1e26c206f7d4.html",
-       "title": "How to prevent theft and vandalism for commercial properties"
+       "source": "Inquirer.com",
+       "url": "https://www.inquirer.com/crime/teen-killed-shooting-christmas-eve-point-breeze-20261224.html",
+       "title": "15-year-old Shacore Myatt dreamed of pro basketball. He was fatally shot in Point Breeze on Christmas Eve."
       },
       {
-       "source": "Better Homes & Gardens",
-       "url": "https://www.bhg.com/realtorcom-top-markets-12352354",
-       "title": "These Metro Areas Are About to Become the Country’s Top Housing Markets Next Year"
+       "source": "6abc Philadelphia",
+       "url": "https://6abc.com/post/took-star-sky-philly-teen-remembered-fatal-christmas-eve-shooting/20206456/",
+       "title": "'You took a star out of the sky': Philly teen remembered after fatal Christmas Eve shooting"
       }
      ],
      "trend": {
-      "query": "2027 housing interest rate predictions",
-      "traffic": 200,
-      "trafficLabel": "200+"
-     }
-    },
-    {
-     "id": "ggib3r",
-     "title": "3 Goals as Magic Try Not to Get Scorched Again by Hornets",
-     "summary": "Searches for “hornets vs magic” are spiking (200+ searches). Also making headlines: “Magic vs Hornets Prediction, Pick, NBA Odds for Tuesday, December 29” (Action Network).",
-     "more": "",
-     "url": "https://sports.yahoo.com/nba/articles/3-goals-magic-try-not-174632043.html",
-     "source": "Yahoo Sports",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS68KzAprGLOaay7A5hhk3D6oYNUgQLstJ-whQXIC5YCjMKj7U2L6UfBx1VboQ",
-     "publishedAt": "2026-12-29T23:30:00.000Z",
-     "also": [
-      {
-       "source": "Action Network",
-       "url": "https://www.actionnetwork.com/nba/orlando-magic-vs-charlotte-hornets-prediction-pick-nba-odds-for-tuesday-december-29",
-       "title": "Magic vs Hornets Prediction, Pick, NBA Odds for Tuesday, December 29"
-      },
-      {
-       "source": "NBA.com",
-       "url": "https://orlandomagic.com/news/orlando-magic-charlotte-hornets-game-preview-injury-report-20261229",
-       "title": "Orlando Magic at Charlotte Hornets: Game Preview"
-      }
-     ],
-     "trend": {
-      "query": "hornets vs magic",
+      "query": "philly",
       "traffic": 200,
       "trafficLabel": "200+"
      }
@@ -1780,6 +1758,39 @@
      ]
     },
     {
+     "id": "qz2szn",
+     "title": "Here’s what happened in crypto today",
+     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+     "more": "",
+     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
+     "source": "Cointelegraph",
+     "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
+     "publishedAt": "2026-12-30T06:00:00.000Z",
+     "also": []
+    },
+    {
+     "id": "1o0qjpw",
+     "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+     "summary": "Coinbase said it detected the fraudulent deposits within eight minutes and has since introduced an automated safeguard to halt Solana processing.",
+     "more": "",
+     "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
+     "source": "Cointelegraph",
+     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase.jpg",
+     "publishedAt": "2026-12-30T03:58:16.000Z",
+     "also": []
+    },
+    {
+     "id": "eenddk",
+     "title": "Microsoft AI CEO calls for ‘outright ban’ on self-sustaining AI agents",
+     "summary": "Mustafa Suleyman predicts AI agents will be able to run entire companies in 2027, earn their own keep and purchase resources needed to keep themselves running.",
+     "more": "",
+     "url": "https://cointelegraph.com/news/microsoft-ai-ceo-calls-for-outright-ban-on-self-sustaining-ai-agents",
+     "source": "Cointelegraph",
+     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/09/01M368H3Z8D0XWGWSGQZKMAXQJ/ai-crypto.jpg",
+     "publishedAt": "2026-12-30T01:54:18.000Z",
+     "also": []
+    },
+    {
      "id": "y6d9d1",
      "title": "21Shares to shutter 9 US crypto ETFs in January",
      "summary": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
@@ -1791,14 +1802,14 @@
      "also": []
     },
     {
-     "id": "qz2szn",
-     "title": "Here’s what happened in crypto today",
-     "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+     "id": "1isv771",
+     "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
+     "summary": "Google confirmed a hacker stole code from two Gemini models over Christmas but hasn't disclosed whether the attacker also obtained the weights that could allow someone to recreate them independently.",
      "more": "",
-     "url": "https://cointelegraph.com/news/what-happened-in-crypto-today",
-     "source": "Cointelegraph",
-     "image": "https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg",
-     "publishedAt": "2026-12-29T22:19:46.000Z",
+     "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
+     "source": "Decrypt",
+     "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/google-decrypt-style-1-gID_7.png",
+     "publishedAt": "2026-12-29T20:34:57.000Z",
      "also": []
     },
     {
@@ -1824,28 +1835,6 @@
      "also": []
     },
     {
-     "id": "hr2dx7",
-     "title": "Solana lender Save to shut down after exploit, citing AI security risks",
-     "summary": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
-     "more": "",
-     "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks",
-     "source": "Cointelegraph",
-     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1R2X6QDTJWYBD6TDST56T4/hi-bancor-excludes-japan-users.png",
-     "publishedAt": "2026-12-29T21:59:45.000Z",
-     "also": []
-    },
-    {
-     "id": "1isv771",
-     "title": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model",
-     "summary": "Google confirmed a hacker stole code from two Gemini models over Christmas but hasn't disclosed whether the attacker also obtained the weights that could allow someone to recreate them independently.",
-     "more": "",
-     "url": "https://decrypt.co/385781/fbi-investigates-hack-stole-code-google-most-powerful-ai-model",
-     "source": "Decrypt",
-     "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/google-decrypt-style-1-gID_7.png",
-     "publishedAt": "2026-12-29T20:34:57.000Z",
-     "also": []
-    },
-    {
      "id": "e7kwff",
      "title": "CFTC Overstepped in Approving Stock Perps, Judge Rules, Halting Kalshi and Coinbase Bets",
      "summary": "Judge Lorna Schofield stayed the CFTC's approval of never-expiring single-stock futures, finding the agency likely overstepped and that the products are probably SEC-regulated security-based swaps.",
@@ -1857,25 +1846,14 @@
      "also": []
     },
     {
-     "id": "1k1utro",
-     "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
-     "summary": "With customer withdrawals suspended since August, uncertainty over BitMart’s remaining assets is growing ahead of a January court hearing.",
+     "id": "hr2dx7",
+     "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+     "summary": "Save is winding down after more than five years of operations, following a $10,000 exploit affecting three of its lending pools.",
      "more": "",
-     "url": "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers",
+     "url": "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks",
      "source": "Cointelegraph",
-     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAZCBBSA9RQA9D0AX91W5WN9/transactions-stopped.jpg",
-     "publishedAt": "2026-12-29T21:25:13.000Z",
-     "also": []
-    },
-    {
-     "id": "16wmxof",
-     "title": "One of the World's Top Bitcoin Mining Nations Is Now Mining for the State",
-     "summary": "Under Kazakhstan's new \"strategic mining\" program, investors who build unsubsidized data centers hand 10% of the Bitcoin they mine to the state—deepening the country's year-long push to build a national crypto reserve.",
-     "more": "",
-     "url": "https://decrypt.co/385760/kazakhstan-bitcoin-mining-state-crypto-reserve",
-     "source": "Decrypt",
-     "image": "https://cdn.decrypt.co/wp-content/uploads/2025/05/bitcoin-mining-decrypt-style-02-gID_7.png",
-     "publishedAt": "2026-12-29T19:16:03.000Z",
+     "image": "https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB1R2X6QDTJWYBD6TDST56T4/hi-bancor-excludes-japan-users.png",
+     "publishedAt": "2026-12-29T21:59:45.000Z",
      "also": []
     }
    ]
@@ -1888,14 +1866,47 @@
    "description": "Climate change, energy and nature",
    "items": [
     {
+     "id": "1kye1f6",
+     "title": "'The space mission that's kept me awake at night'",
+     "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b362/live/476e1410-fd30-11f1-bbf3-2f61110603a9.jpg",
+     "publishedAt": "2026-12-30T06:05:25.000Z",
+     "also": []
+    },
+    {
+     "id": "paxzon",
+     "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
+     "summary": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday. Get our Change by Degrees email, free app or daily news podcast.",
+     "more": "Residents along Australia’s east coast are bracing for severe storms, driven by hot and humid air, that is providing “ample energy needed for thunderstorms”. A cool change arrived in Sydney’s CBD about midday on Wednesday after temperatures had soared into the 30s. In far northern New South Wales, temperatures topped 40C, while they reached the mid-40s across much of Queensland.",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/2e6e8ec43f680ea34f7c568f231db5c5cd8844e3/175_0_6880_5504/master/6880.jpg?width=700&quality=85&auto=format&fit=max&s=6a13708561f802fa8cde5670cd4fd544",
+     "publishedAt": "2026-12-30T04:36:50.000Z",
+     "also": []
+    },
+    {
+     "id": "mr74sl",
+     "title": "What is the state of wildlife and nature in the West?",
+     "summary": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2339/live/fb95ca70-f3c9-11f1-b69c-7967aa6eaa8e.png",
+     "publishedAt": "2026-12-30T06:20:43.000Z",
+     "also": []
+    },
+    {
      "id": "1507ye9",
-     "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+     "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
      "more": "",
      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
-     "publishedAt": "2026-12-29T22:06:58.000Z",
+     "publishedAt": "2026-12-30T02:28:36.000Z",
      "also": []
     },
     {
@@ -1932,14 +1943,14 @@
      "also": []
     },
     {
-     "id": "6jtv8s",
-     "title": "Three petrochemical companies produce ‘staggering concentration of toxic pollution’",
-     "summary": "Ineos, Dow and BASF accounted for over 80% of toxic chemical pollution from sector’s 10 biggest companies between 2019 and 2023, analysis finds.",
-     "more": "Just three petrochemical companies are responsible for over 80% of the toxic chemical pollution released by 10 of the world’s largest petrochemical companies, analysis shows. An assessment of the chemical pollution emitted from 770 facilities operated by the 10 petrochemical companies found that Ineos, Dow and BASF accounted for 82.9% of the total toxicity-weighted air releases between 2019 and 2023.",
-     "url": "https://www.theguardian.com/environment/2026/dec/29/petrochemical-companies-toxic-pollution-ineos-dow-basf-analysis",
+     "id": "5uwkne",
+     "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+     "summary": "Former government officials used modelling tools to calculate the human toll of a methane air pollution rollback.",
+     "more": "A new analysis finds that the Environmental Protection Agency (EPA) plan to kill Biden-era methane air pollution limits would cause about 8,350 US deaths and about $159bn in economic damages – more than triple what Donald Trump’s administration estimates the move will save industry. The Trump EPA has stopped estimating the human health and economic toll of its regulatory cuts to air pollution, and only weighs the benefits to industry. But former agency air division officials now with the Environmental Protection Network (EPN) used the EPA’s peer-reviewed modelling tools to conduct the analysis.",
+     "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
      "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/b00e38d61342b1f47982296acded404db8047043/1005_0_6630_5303/master/6630.jpg?width=700&quality=85&auto=format&fit=max&s=332a7a4e291e3e09765eb0bfc72fa121",
-     "publishedAt": "2026-12-29T14:37:50.000Z",
+     "image": "https://i.guim.co.uk/img/media/8a696f61e55e37e1f678f34a5a5527f41f39e31c/9_0_3468_2775/master/3468.jpg?width=700&quality=85&auto=format&fit=max&s=390f939774290b4c605e7ae20f89dfae",
+     "publishedAt": "2026-12-29T11:00:51.000Z",
      "also": []
     },
     {
@@ -1963,39 +1974,6 @@
      "image": "",
      "publishedAt": "2026-12-29T09:55:00.000Z",
      "also": []
-    },
-    {
-     "id": "14o71wl",
-     "title": "Cushendun teenager joins project to save hometown coastline",
-     "summary": "Nineteen-year-old Xavier Logan says he worries about the change to the coast at Cushendun.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7181/live/4e627940-fdf4-11f1-857b-116d6e26972c.jpg",
-     "publishedAt": "2026-12-29T06:58:34.000Z",
-     "also": []
-    },
-    {
-     "id": "1myecur",
-     "title": "Wildlife shelter to honour farmer",
-     "summary": "The project at Bere Marsh Farm, near Shillingstone, was in memory of livestock farmer John Hawtin.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ab20/live/27982390-f58a-11f1-9a25-eb54c6bfc352.jpg",
-     "publishedAt": "2026-12-29T08:11:52.000Z",
-     "also": []
-    },
-    {
-     "id": "1ff0uxz",
-     "title": "Life Near America’s Deadliest Coal Plant",
-     "summary": "Unprotected: Ninth in a series about the Trump administration’s dismantling of environmental safeguards—and the consequences for public health.",
-     "more": "ST. LOUIS—When 8-year-old Ava Cole woke up the morning of Oct. 28, it felt like a monster was gripping her chest. She struggled to breathe, couldn’t stop coughing and barely managed to get up. Her little sister,",
-     "url": "https://insideclimatenews.org/news/28122026/life-near-americas-deadliest-coal-plant/",
-     "source": "Inside Climate News",
-     "image": "",
-     "publishedAt": "2026-12-28T12:40:00.000Z",
-     "also": []
     }
    ]
   }
@@ -2005,6 +1983,7 @@
   "failed": 4
  },
  "days": [
+  "2026-12-30",
   "2026-12-29",
   "2026-12-28",
   "2026-12-27",
@@ -2018,7 +1997,6 @@
   "2026-12-19",
   "2026-12-18",
   "2026-12-17",
-  "2026-12-16",
-  "2026-12-15"
+  "2026-12-16"
  ]
 }
