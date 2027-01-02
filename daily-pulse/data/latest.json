@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01T23:50:21.257Z",
- "date": "2027-01-01",
+ "generatedAt": "2027-01-02T06:43:53.725Z",
+ "date": "2027-01-02",
  "categories": [
   {
    "id": "world",
@@ -9,6 +9,62 @@
    "color": "#3b82f6",
    "description": "Top headlines from around the globe",
    "items": [
+    {
+     "id": "1hvjcsq",
+     "title": "What we know about US and Israel's latest strikes on Iran",
+     "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg",
+     "publishedAt": "2027-01-02T06:21:36.000Z",
+     "also": [
+      {
+       "source": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss",
+       "title": "US and Israel attack Iran again: What we know so far"
+      },
+      {
+       "source": "NPR",
+       "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+       "title": "The U.S. and Israel have launched new strikes against Iran"
+      }
+     ]
+    },
+    {
+     "id": "x92m8a",
+     "title": "Why did Trump attack Iran now?",
+     "summary": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran.",
+     "more": "",
+     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss",
+     "source": "Al Jazeera",
+     "image": "",
+     "publishedAt": "2027-01-02T05:47:36.000Z",
+     "also": [
+      {
+       "source": "NPR",
+       "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+       "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead"
+      }
+     ]
+    },
+    {
+     "id": "kz3c3h",
+     "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+     "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9e1c/live/9d8f9b70-f7bd-11f1-a11e-7d1d67700488.jpg",
+     "publishedAt": "2027-01-02T01:47:25.000Z",
+     "also": [
+      {
+       "source": "The New York Times",
+       "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
+       "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada"
+      }
+     ]
+    },
     {
      "id": "yl4tif",
      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
@@ -23,109 +79,25 @@
        "source": "The New York Times",
        "url": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
        "title": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say"
-      },
-      {
-       "source": "The Guardian",
-       "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank",
-       "title": "Israeli strikes in Gaza kill at least 20 Palestinians"
       }
      ]
     },
     {
-     "id": "1vt88ri",
-     "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
-     "summary": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.",
-     "more": "",
-     "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss",
-     "source": "Al Jazeera",
-     "image": "",
-     "publishedAt": "2027-01-01T23:14:56.000Z",
+     "id": "dpvujq",
+     "title": "Middle East crisis live: Iran’s supreme leader Mojtaba Khamenei reportedly targeted; US deploys ‘mother of all bombs’ in attacks",
+     "summary": "The US said it dropped the GBU-43 Massive Ordnance Air Blast munition - considered to be the military’s most powerful non-nuclear bomb - on an island in the strait of Hormuz.",
+     "more": "US and Israel launch airstrikes against Iran as Trump issues new threat. What we know so far about the latest strikes. Incoming US Senate majority leader Chuck Schumer has posted on social media saying he has spoken to US secretary of state Marco Rubio tonight, saying that he told Rubio that the military campaign in Iran “must end immediately”. “Trump has spent ten months digging America deeper into this disastrous war. The new Senate Democratic majority will use every constitutional tool at our disposal to rein him in.”",
+     "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=700&quality=85&auto=format&fit=max&s=154e2bd8aa2b326a7f8c951ae174cada",
+     "publishedAt": "2027-01-02T06:34:40.000Z",
      "also": [
       {
        "source": "The New York Times",
-       "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/blasts-heard-around-iran",
-       "title": "Blasts were heard in cities around Iran."
+       "url": "https://www.nytimes.com/2027/01/01/world/middleeast/airstrikes-target-iran-top-leaders.html",
+       "title": "Airstrikes on Iran Target Area Where Mojtaba Khamenei Was Believed to Be"
       }
      ]
-    },
-    {
-     "id": "19s4azg",
-     "title": "Truck explosion in New York City injures eight people",
-     "summary": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
-     "publishedAt": "2027-01-01T20:38:39.000Z",
-     "also": [
-      {
-       "source": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2027/jan/01/new-york-explosion-truck-street",
-       "title": "Manhattan explosion linked to makeshift stove on truck injures eight"
-      }
-     ]
-    },
-    {
-     "id": "19ytqw",
-     "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada",
-     "summary": "The decision by the White House to boost tariffs on Canadian autos comes as many Canadians say they would rather stand fast than give in to coercion.",
-     "more": "",
-     "url": "https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html",
-     "source": "The New York Times",
-     "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01int-canada-carney-tariffs-lvtk/01int-canada-carney-tariffs-lvtk-mediumSquareAt3X.jpg",
-     "publishedAt": "2027-01-01T21:28:26.000Z",
-     "also": [
-      {
-       "source": "The Guardian",
-       "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-       "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war"
-      }
-     ]
-    },
-    {
-     "id": "1nygxfi",
-     "title": "Trump cites Iran’s conduct and diplomatic failures in announcing the new strikes.",
-     "summary": "President Trump at a news conference at Mar-a-Lago on Monday.",
-     "more": "",
-     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/trump-cites-irans-conduct-and-diplomatic-failures-in-announcing-the-new-strikes.html",
-     "source": "The New York Times",
-     "image": "https://static01.nyt.com/images/2027/01/01/multimedia/01iran-blog-trump1-whbg/01iran-blog-trump1-whbg-mediumSquareAt3X.jpg",
-     "publishedAt": "2027-01-01T23:45:41.000Z",
-     "also": [
-      {
-       "source": "The Guardian",
-       "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-       "title": "Middle East crisis live: Trump says US conducted major strikes on Iran"
-      }
-     ]
-    },
-    {
-     "id": "urc3ph",
-     "title": "New year storm hits California",
-     "summary": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days.",
-     "more": "",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss",
-     "source": "Al Jazeera",
-     "image": "https://i.guim.co.uk/img/media/055452fc165b650bc72805846467ac69b9fe63d4/794_0_4383_3507/master/4383.jpg?width=700&quality=85&auto=format&fit=max&s=74c14a2fe2444c1d5c5d958d44e107a6",
-     "publishedAt": "2027-01-01T21:46:06.000Z",
-     "also": [
-      {
-       "source": "The Guardian",
-       "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
-       "title": "California starts new year drenched by powerful winter storm"
-      }
-     ]
-    },
-    {
-     "id": "r36tth",
-     "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-     "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
-     "publishedAt": "2027-01-01T23:42:46.000Z",
-     "also": []
     },
     {
      "id": "1iqomw4",
@@ -136,28 +108,56 @@
      "source": "The New York Times",
      "image": "https://static01.nyt.com/images/2027/01/01/world/europe/01vid-pope-peace-day-cover-image/01vid-pope-peace-day-cover-image-mediumSquareAt3X.jpg",
      "publishedAt": "2027-01-01T22:47:27.000Z",
-     "also": []
+     "also": [
+      {
+       "source": "NPR",
+       "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+       "title": "Pope urges peace and salvation for world dominated by 'worship of power'"
+      }
+     ]
     },
     {
-     "id": "nxcjml",
-     "title": "Avalanches kill dozens in the Indian Himalayas",
-     "summary": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.",
+     "id": "qdnyuz",
+     "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+     "summary": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
      "more": "",
-     "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+     "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
      "source": "NPR",
-     "image": "",
-     "publishedAt": "2027-01-01T23:13:48.000Z",
+     "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3333+0+0/resize/5000x3333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F94%2F20%2F3b24f63d4e6aa1627e3fee0d1ac8%2Fdsc8786-copy.jpg",
+     "publishedAt": "2027-01-02T03:38:24.000Z",
      "also": []
     },
     {
-     "id": "1xb800r",
-     "title": "UK migrant crossings fall to lowest level in six years in 2026",
-     "summary": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
+     "id": "1pefwxk",
+     "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+     "summary": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
      "more": "",
-     "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+     "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
      "source": "Al Jazeera",
      "image": "",
-     "publishedAt": "2027-01-01T22:52:42.000Z",
+     "publishedAt": "2027-01-02T06:01:19.000Z",
+     "also": []
+    },
+    {
+     "id": "63foa4",
+     "title": "Trump, in Interview, Says He Wants Victory Over Iran, Not a Deal",
+     "summary": "The president said he did not know yet whether the strikes had killed the supreme leader and that economic sanctions would take too long to sway Iran.",
+     "more": "“I’m more of a kinetic” person, he said.",
+     "url": "https://www.nytimes.com/2027/01/01/world/middleeast/iran-war-us-trump-interview.html",
+     "source": "The New York Times",
+     "image": "https://static01.nyt.com/images/2027/02/01/multimedia/01iran-blog-trump-interview/01iran-blog-trump-interview-mediumSquareAt3X.jpg",
+     "publishedAt": "2027-01-02T06:14:05.000Z",
+     "also": []
+    },
+    {
+     "id": "1mf9z9f",
+     "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+     "summary": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
+     "more": "",
+     "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
+     "source": "Al Jazeera",
+     "image": "",
+     "publishedAt": "2027-01-02T05:59:33.000Z",
      "also": []
     }
    ]
@@ -204,6 +204,50 @@
      ]
     },
     {
+     "id": "u3vi06",
+     "title": "Nomad Goods Promo Codes: Get 25% Off in January 2027",
+     "summary": "Save up to 25% on Nomad Goods accessories such as Nomad phone cases, Nomad wallets, and more.",
+     "more": "",
+     "url": "https://www.wired.com/story/nomad-discount-code/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/66ea077283cd4f2fbb17d478/master/pass/WIRED-Coupons-2.jpg",
+     "publishedAt": "2027-01-02T06:00:00.000Z",
+     "also": []
+    },
+    {
+     "id": "qnkof9",
+     "title": "Hoka Coupon Codes: 30% Off in January 2027",
+     "summary": "Unlock free expedited shipping or 10% off with today’s Hoka discount codes, plus save up to 30% with the best discounts for January 2027.",
+     "more": "",
+     "url": "https://www.wired.com/story/hoka-coupon-code/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg",
+     "publishedAt": "2027-01-02T06:00:00.000Z",
+     "also": []
+    },
+    {
+     "id": "jncopt",
+     "title": "NordVPN Coupons: 75% Off + 3 Months Free in January 2027",
+     "summary": "Save up to 77% on 2-year plans and get 3 free months with our NordVPN discount codes.",
+     "more": "",
+     "url": "https://www.wired.com/story/nordvpn-coupon/",
+     "source": "Wired",
+     "image": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg",
+     "publishedAt": "2027-01-02T06:00:00.000Z",
+     "also": []
+    },
+    {
+     "id": "rn49ad",
+     "title": "Snap's $350 million settlement includes increased protections from online predators",
+     "summary": "NC Attorney General Jeff Jackson provided more info on the various changes Snap will make for teen users.",
+     "more": "",
+     "url": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
+     "source": "Engadget",
+     "image": "https://www.engadget.com/img/gallery/snaps-recent-350-million-settlement-includes-increased-protections-from-online-predators/l-intro-1798838986.jpg",
+     "publishedAt": "2027-01-02T01:39:00.000Z",
+     "also": []
+    },
+    {
      "id": "byznjn",
      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
      "summary": "In quantum fluids, huge numbers of particles share a single quantum state and behave as one, which allows them to flow without any friction.",
@@ -245,50 +289,6 @@
      "source": "TechCrunch",
      "image": "",
      "publishedAt": "2027-01-01T18:00:00.000Z",
-     "also": []
-    },
-    {
-     "id": "1tyccbd",
-     "title": "Google raises Pixel 11 prices by up to $350",
-     "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life.",
-     "more": "The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099",
-     "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
-     "source": "The Verge",
-     "image": "",
-     "publishedAt": "2027-01-01T18:03:32.000Z",
-     "also": []
-    },
-    {
-     "id": "hgm9c6",
-     "title": "SPACs are back, and robot makers are lining up to use them",
-     "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
-     "more": "",
-     "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
-     "source": "TechCrunch",
-     "image": "",
-     "publishedAt": "2027-01-01T17:00:00.000Z",
-     "also": []
-    },
-    {
-     "id": "yr6367",
-     "title": "Hyte Y50 Review: A PC Case With Endless Aura",
-     "summary": "Hyte brings its iconic fishbowl design under $100 with many of the top features in tow.",
-     "more": "",
-     "url": "https://www.wired.com/review/hyte-y50/",
-     "source": "Wired",
-     "image": "https://media.wired.com/photos/6b30ba833aa86e463c042af1/master/pass/Review--Hyte-Y50-RGB-Essential-Aesthetics-Case.jpg",
-     "publishedAt": "2027-01-01T12:00:00.000Z",
-     "also": []
-    },
-    {
-     "id": "163ix4d",
-     "title": "Best Humidifier for Home, Travel & More (2026)",
-     "summary": "From a quiet-looking bedroom pick to a warm-mist model for cold nights, these are the humidifiers I’d use again.",
-     "more": "",
-     "url": "https://www.wired.com/story/best-humidifiers/",
-     "source": "Wired",
-     "image": "https://media.wired.com/photos/6b25cac6e8a605bae26b5ded/master/pass/The-Best-Humidifiers-for-Dry-Winter-Air.jpg",
-     "publishedAt": "2027-01-01T11:34:00.000Z",
      "also": []
     }
    ]
@@ -378,17 +378,6 @@
      "also": []
     },
     {
-     "id": "5ln28",
-     "title": "2026’s biggest power play",
-     "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses.",
-     "more": "Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more",
-     "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-     "source": "The Verge",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100",
-     "publishedAt": "2026-12-31T12:00:00.000Z",
-     "also": []
-    },
-    {
      "id": "188hn1z",
      "title": "2026 was the year that AI changed security forever",
      "summary": "The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise.",
@@ -397,6 +386,17 @@
      "source": "Ars Technica",
      "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/04/getty-security-illustration-1152x648.jpg",
      "publishedAt": "2026-12-28T13:00:38.000Z",
+     "also": []
+    },
+    {
+     "id": "5ln28",
+     "title": "2026’s biggest power play",
+     "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses.",
+     "more": "Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans were more",
+     "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+     "source": "The Verge",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100",
+     "publishedAt": "2026-12-31T12:00:00.000Z",
      "also": []
     },
     {
@@ -447,21 +447,26 @@
      ]
     },
     {
-     "id": "z3lbzs",
-     "title": "Energy bills rise for millions as price cap jumps by 26%",
-     "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+     "id": "109l21m",
+     "title": "Iran Has Upended How Oil Is Shipped With Attacks on Tankers",
+     "summary": "The war initially stopped exports through the Strait of Hormuz. While crude is flowing again, the region’s energy trade has changed drastically.",
      "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg",
-     "publishedAt": "2027-01-01T10:43:50.000Z",
-     "also": [
-      {
-       "source": "The Guardian",
-       "url": "https://www.theguardian.com/business/2026/dec/31/uk-rise-energy-bills-gas-electricity-price-cap",
-       "title": "Millions of households in Great Britain face ‘intolerable’ rise in energy bills"
-      }
-     ]
+     "url": "https://www.nytimes.com/2027/01/02/business/iran-war-strait-of-hormuz.html",
+     "source": "The New York Times",
+     "image": "https://static01.nyt.com/images/2027/01/02/multimedia/02biz-iran-shipping-oil-qvhz/02biz-iran-shipping-oil-qvhz-mediumSquareAt3X.jpg",
+     "publishedAt": "2027-01-02T06:35:55.000Z",
+     "also": []
+    },
+    {
+     "id": "mv7zqr",
+     "title": "Trump says the U.S. has launched airstrikes against Iran",
+     "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+     "more": "",
+     "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+     "source": "CNBC",
+     "image": "",
+     "publishedAt": "2027-01-02T01:47:44.000Z",
+     "also": []
     },
     {
      "id": "b1mmdr",
@@ -497,6 +502,17 @@
      "also": []
     },
     {
+     "id": "ec4w1u",
+     "title": "Nuclear plant could be built in south Wales without UK government signoff",
+     "summary": "Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concerns. A “micro” nuclear energy plant could be built in south Wales without UK government permission under an untested area of devolution law, raising concerns about national oversight.",
+     "more": "Plans for the privately funded plant at Llynfi, a former coal-fired power station between Bridgend and Maesteg, were announced in October 2024 by the US company Last Energy. Last year it began the first new UK licence process for nuclear energy production on a new site, rather than an existing site such as Sizewell C or Hinkley Point, in nearly 50 years.",
+     "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/c5101cd4caab4acc339b5aa583c98bbfc750cdcb/93_35_2484_1985/master/2484.jpg?width=700&quality=85&auto=format&fit=max&s=0c2ac40cb42010d9b59b9f332a6f16a5",
+     "publishedAt": "2027-01-01T13:00:20.000Z",
+     "also": []
+    },
+    {
      "id": "1ib5nhi",
      "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
      "summary": "The RAISE Act, an AI safety law passed in 2025, went into effect on Friday. Six major AI labs will have stricter safety incident reporting requirements.",
@@ -508,25 +524,14 @@
      "also": []
     },
     {
-     "id": "3xyhhi",
-     "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
-     "summary": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
+     "id": "z3lbzs",
+     "title": "Energy bills rise for millions as price cap jumps by 26%",
+     "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
      "more": "",
-     "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
-     "source": "The New York Times",
-     "image": "https://static01.nyt.com/images/2026/12/31/multimedia/31SCI-WANG-MEMO-jlgf/31SCI-WANG-MEMO-jlgf-mediumSquareAt3X.jpg",
-     "publishedAt": "2027-01-01T15:16:44.000Z",
-     "also": []
-    },
-    {
-     "id": "ec4w1u",
-     "title": "Nuclear plant could be built in south Wales without UK government signoff",
-     "summary": "Untested area of devolved planning laws in Wales means plans for ‘micro’ plant are under way despite safety concerns. A “micro” nuclear energy plant could be built in south Wales without UK government permission under an untested area of devolution law, raising concerns about national oversight.",
-     "more": "Plans for the privately funded plant at Llynfi, a former coal-fired power station between Bridgend and Maesteg, were announced in October 2024 by the US company Last Energy. Last year it began the first new UK licence process for nuclear energy production on a new site, rather than an existing site such as Sizewell C or Hinkley Point, in nearly 50 years.",
-     "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/c5101cd4caab4acc339b5aa583c98bbfc750cdcb/93_35_2484_1985/master/2484.jpg?width=700&quality=85&auto=format&fit=max&s=0c2ac40cb42010d9b59b9f332a6f16a5",
-     "publishedAt": "2027-01-01T13:00:20.000Z",
+     "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg",
+     "publishedAt": "2027-01-01T10:43:50.000Z",
      "also": []
     },
     {
@@ -539,23 +544,6 @@
      "image": "https://i.guim.co.uk/img/media/bcf148ecfd652da6411370ca4774a5431862079c/0_0_3333_2667/master/3333.jpg?width=700&quality=85&auto=format&fit=max&s=4d8910432bf191746a8e8a7278e7b5a0",
      "publishedAt": "2027-01-01T11:00:17.000Z",
      "also": []
-    },
-    {
-     "id": "11auo3o",
-     "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-     "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-     "more": "",
-     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-     "source": "CNBC",
-     "image": "https://i.guim.co.uk/img/media/44e1f5ca41311108d4f1fafb33a92ed23e9b8f9d/0_0_4688_3751/master/4688.jpg?width=700&quality=85&auto=format&fit=max&s=8e7e466a6b3553971548588c2b8da3a9",
-     "publishedAt": "2026-12-31T20:07:56.000Z",
-     "also": [
-      {
-       "source": "The Guardian",
-       "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-       "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran"
-      }
-     ]
     }
    ]
   },
@@ -567,6 +555,39 @@
    "description": "Discoveries, research and space exploration",
    "items": [
     {
+     "id": "mn325f",
+     "title": "Storm Eric brings snow and ice for parts of the UK",
+     "summary": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office said.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/160e/live/2adea0d0-0645-11f2-ab40-6b219c82c6e6.jpg",
+     "publishedAt": "2027-01-02T06:38:19.000Z",
+     "also": []
+    },
+    {
+     "id": "1t6koc0",
+     "title": "APOD: 2027 January 2 – Galaxies in Space",
+     "summary": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+     "more": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Galaxies in",
+     "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+     "source": "NASA",
+     "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/iss072e574593_DonPetit4096.jpg?w=4096&h=2731&fit=clip",
+     "publishedAt": "2027-01-02T05:05:00.000Z",
+     "also": []
+    },
+    {
+     "id": "1qph5b3",
+     "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+     "summary": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5e46/live/5c0a22c0-f7b7-11f1-be2c-e9bf5c9acdce.jpg",
+     "publishedAt": "2027-01-02T01:17:07.000Z",
+     "also": []
+    },
+    {
      "id": "10n2gxk",
      "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
      "summary": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
@@ -575,28 +596,6 @@
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7867/live/5b3e4890-04ef-11f2-b114-f7f97bf34b2c.jpg",
      "publishedAt": "2027-01-01T22:23:24.000Z",
-     "also": []
-    },
-    {
-     "id": "quw5j0",
-     "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
-     "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg",
-     "publishedAt": "2027-01-01T21:48:47.000Z",
-     "also": []
-    },
-    {
-     "id": "mn325f",
-     "title": "Storm Eric brings snow and ice for parts of the UK",
-     "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/eb3b/live/1c4d96f0-061a-11f2-9cac-438565e350c9.jpg",
-     "publishedAt": "2027-01-01T19:31:21.000Z",
      "also": []
     },
     {
@@ -630,17 +629,6 @@
      "source": "Space.com",
      "image": "https://cdn.mos.cms.futurecdn.net/4feiNjBo8P6V9gG2RPdLqi-1920-80.jpg",
      "publishedAt": "2027-01-01T16:00:00.000Z",
-     "also": []
-    },
-    {
-     "id": "19sgn90",
-     "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
-     "summary": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-     "more": "Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated An",
-     "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
-     "source": "NASA",
-     "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2027/january/atlas1.jpg?w=2900&h=1813&fit=clip",
-     "publishedAt": "2027-01-01T05:05:00.000Z",
      "also": []
     },
     {
@@ -714,14 +702,14 @@
      "also": []
     },
     {
-     "id": "3ucqh4",
-     "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
-     "summary": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation.",
-     "more": "The breakthrough could open the door to an entirely new approach to treating the disorder.",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+     "id": "xy8ak4",
+     "title": "A natural molecule could help you lose weight without losing the joy of eating",
+     "summary": "Researchers have uncovered a previously unknown appetite-regulating system that could lead to weight-loss drugs with fewer side effects than Ozempic and Wegovy.",
+     "more": "A naturally occurring peptide called BRP3 helped obese mice lose 10% of their body weight in just two weeks without making food appear less rewarding.",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261218221253.htm",
      "source": "ScienceDaily",
      "image": "",
-     "publishedAt": "2027-01-01T12:53:41.000Z",
+     "publishedAt": "2027-01-02T01:02:57.000Z",
      "also": []
     },
     {
@@ -736,6 +724,17 @@
      "also": []
     },
     {
+     "id": "3ucqh4",
+     "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+     "summary": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation.",
+     "more": "The breakthrough could open the door to an entirely new approach to treating the disorder.",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+     "source": "ScienceDaily",
+     "image": "",
+     "publishedAt": "2027-01-01T12:53:41.000Z",
+     "also": []
+    },
+    {
      "id": "1o5wed1",
      "title": "N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients",
      "summary": "Montefiore Medical Center agreed to provide transplants to people from Abu Dhabi and negotiated other deals with Middle Eastern nations, a congressional report found.",
@@ -747,6 +746,17 @@
      "also": []
     },
     {
+     "id": "15pw0i7",
+     "title": "New year flu surge possible after Christmas meet-ups, despite fall in cases",
+     "summary": "Fewer people were in hospital with flu last week in England but cases could pick up again after the festive celebrations, say experts.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/cqx220kzwj7ro?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9aad/live/83e000c0-051e-11f2-83aa-1be806eb3ef7.jpg",
+     "publishedAt": "2026-12-31T10:50:55.000Z",
+     "also": []
+    },
+    {
      "id": "xegkt4",
      "title": "A natural compound in green tea may help build muscle and fight fat",
      "summary": "Scientists have discovered that a powerful compound in green tea may activate a hidden gut-brain signaling pathway that regulates metabolism, appetite, and muscle growth.",
@@ -755,28 +765,6 @@
      "source": "ScienceDaily",
      "image": "",
      "publishedAt": "2027-01-01T15:05:26.000Z",
-     "also": []
-    },
-    {
-     "id": "17rt9rs",
-     "title": "Competing in Miss Universe was 'life-changing'",
-     "summary": "Angela Aumonier, who represents Great Britain, says the experience has given her a stronger voice.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/cmvgg80nzdwyo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5cf8/live/19eb0700-0537-11f2-99bc-6bc8f8b395ce.jpg",
-     "publishedAt": "2027-01-01T07:42:39.000Z",
-     "also": []
-    },
-    {
-     "id": "1tzt3hd",
-     "title": "Avoiding these three risk factors could mean living 13 more years without dementia",
-     "summary": "People who avoided three major risk factors in midlife (high blood pressure, diabetes, and smoking) lived nearly 13 years longer without dementia than those with all three.",
-     "more": "The findings suggest that protecting cardiovascular health could be an important strategy for extending the number of years people live with their memory and thinking abilities intact.",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261215075928.htm",
-     "source": "ScienceDaily",
-     "image": "",
-     "publishedAt": "2027-01-01T14:34:43.000Z",
      "also": []
     },
     {
@@ -824,18 +812,23 @@
        "source": "Sky Sports",
        "url": "https://www.skysports.com/football/news/12040/13629242/dominic-calvert-lewin-leeds-striker-says-goal-against-everton-was-about-more-than-football-after-death-threats",
        "title": "Calvert-Lewin: Scoring against Everton was about more than football"
+      },
+      {
+       "source": "BBC Sport",
+       "url": "https://www.bbc.co.uk/sport/football/videos/cm9wwk4nnle5o?at_medium=RSS&at_campaign=rss",
+       "title": "I'm happy to have Calvert-Lewin - Farke"
       }
      ]
     },
     {
-     "id": "66ub1i",
-     "title": "Luke Littler sets up blockbuster PDC world darts semi-final against Humphries",
-     "summary": "Littler defeats Cross as Humphries eases past Gilding. Smith and Joyce into last four for first time. Luke Littler set up a blockbuster World Darts Championship semi-final against Luke Humphries after a statement victory over Rob Cross.",
-     "more": "The back-to-back world champion is aiming to become the first man to win three successive titles at Alexandra Palace and he took another step towards that goal by seeing off Cross 5-3 in an exciting quarter-final, but his greatest rival is standing in his immediate path.",
-     "url": "https://www.theguardian.com/sport/2027/jan/01/darts-pdc-world-championships-luke-humphries-littler-rob-cross-ross-smith-ryan-joyce",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/e31fa32bb592754ce7bcfd2735714c635cc84589/168_0_4730_3784/master/4730.jpg?width=700&quality=85&auto=format&fit=max&s=f3c09a45af97a319abfb7f7bbc2d5fcb",
-     "publishedAt": "2027-01-01T23:28:28.000Z",
+     "id": "gj5i1o",
+     "title": "Littler to face Humphries in titanic semi-final tie",
+     "summary": "Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
+     "source": "BBC Sport",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/412c/live/e2c17190-062d-11f2-b35e-17ae91c042fd.jpg",
+     "publishedAt": "2027-01-02T00:03:42.000Z",
      "also": [
       {
        "source": "Sky Sports",
@@ -879,21 +872,37 @@
      ]
     },
     {
-     "id": "nzoul1",
-     "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
-     "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+     "id": "1m4d92q",
+     "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+     "summary": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
      "more": "",
-     "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+     "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss",
      "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
-     "publishedAt": "2027-01-01T19:08:26.000Z",
-     "also": [
-      {
-       "source": "The Guardian",
-       "url": "https://www.theguardian.com/football/2027/jan/01/arthur-sales-mamelodi-sundowns-dies-aged-24-training-collision-head-injury-brazilian-forward",
-       "title": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision"
-      }
-     ]
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/210a/live/9a54d460-0506-11f2-b979-8da7a3a83feb.jpg",
+     "publishedAt": "2027-01-02T06:33:31.000Z",
+     "also": []
+    },
+    {
+     "id": "1daq48a",
+     "title": "Emma Raducanu passes fitness test on return from injury in United Cup victory",
+     "summary": "Raducanu beats Diane Parry in her first match for six months. Great Britain get off to winning start against France in Sydney. Deep into her first set of competitive tennis match in six months, Emma Raducanu found herself flitting from side-to-side in desperate pursuit of the ball.",
+     "more": "A wicked angled backhand from Diane Parry forced her deep into her backhand corner, then she had to instantly change directions to chase down a forehand drop volley directed to the opposite side of the court. After months of rehab to heal the painful stress fracture in her right foot, this was an early test of Raducanu’s movement. She passed it with ease, responding to Parry’s volley with an angled forehand sliced passing shot winner. Raducanu then quickly closed out the first set before holding off a spirited fightback from Parry to finish her comeback match with an excellent 7-5, 6-4 victory, earning Great Britain the first rubber against…",
+     "url": "https://www.theguardian.com/sport/2027/jan/02/emma-raducanu-diane-parry-great-britain-v-france-united-cup-return-from-injury",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/b314c75fff14d1d77d74d04db3b5ba0e480a08a3/500_0_5000_4000/master/5000.jpg?width=700&quality=85&auto=format&fit=max&s=6c0980d2491cd255c1d1ccf3ffa1c048",
+     "publishedAt": "2027-01-02T03:59:28.000Z",
+     "also": []
+    },
+    {
+     "id": "16holsd",
+     "title": "Travis Head makes Australia captaincy call, Starc remains on track for Sydney Test",
+     "summary": "Opening batter suggests he does not want full-time job. Starc gets through nearly eight overs in nets on Saturday. Travis Head has given the strongest indication yet he does not want to be Australia’s next full-time Test captain, concerned about the extra workload of the role.",
+     "more": "The topic of Pat Cummins’ eventual successor has become a talking point again this summer, with Head and Steve Smith his current deputies.",
+     "url": "https://www.theguardian.com/sport/2027/jan/02/travis-head-makes-australia-test-captaincy-call",
+     "source": "The Guardian",
+     "image": "https://i.guim.co.uk/img/media/2f72668faf2eccb44bb3314e82fe1d2e3596e6ed/418_0_4114_3293/master/4114.jpg?width=700&quality=85&auto=format&fit=max&s=a53129aa80fdf821b4ae4c460aa11341",
+     "publishedAt": "2027-01-02T04:21:53.000Z",
+     "also": []
     },
     {
      "id": "m8k2k0",
@@ -907,17 +916,6 @@
      "also": []
     },
     {
-     "id": "c6qtoa",
-     "title": "My family received death threats - Calvert-Lewin",
-     "summary": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss",
-     "source": "BBC Sport",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/39b4/live/c743e140-0633-11f2-8527-71940bf75952.jpg",
-     "publishedAt": "2027-01-01T23:00:55.000Z",
-     "also": []
-    },
-    {
      "id": "a702x",
      "title": "Arteta: Saka closing in on Arsenal return against Ipswich",
      "summary": "Arsenal forward Bukayo Saka could return from injury when the Gunners face Ipswich on Saturday, according to manager Mikel Arteta.",
@@ -927,23 +925,6 @@
      "image": "https://e1.365dm.com/26/10/1920x1080/skysports-premier-league-arsenal_7380052.jpg?20261018171440",
      "publishedAt": "2027-01-01T22:30:00.000Z",
      "also": []
-    },
-    {
-     "id": "1hf6o4g",
-     "title": "Cheltenham left to count cost after sell-out New Year’s Day meeting abandoned",
-     "summary": "Deluge of rain followed by settling of snow on track. Attendance of 46,000 had previously been announced. Cheltenham’s sell-out New Year’s Day meeting was abandoned as a deluge that descended to waterlog the track was followed by a heavy coating of snow.",
-     "more": "With 46,000 expected through the gates, the cancellation was another costly blow to National Hunt’s headquarters, where three spring racedays were lost because of problems with the drainage system. The October and November meetings were run on drying ground but 25mm of rain descended on Friday after 5am, before then turning to snow. Large areas of standing water on the track left officials with no choice but to abandon a meeting for which all tickets had been sold.",
-     "url": "https://www.theguardian.com/sport/2027/jan/01/cheltenham-horse-racing-abandonment",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/f772d8114cd4bd16b18b8646e0fa4d40f5453561/613_0_4161_3330/master/4161.jpg?width=700&quality=85&auto=format&fit=max&s=d79a23227386a4d54113514ae415b214",
-     "publishedAt": "2027-01-01T09:50:43.000Z",
-     "also": [
-      {
-       "source": "BBC Sport",
-       "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss",
-       "title": "Cheltenham's New Year's Day meet abandoned after rain and snow"
-      }
-     ]
     },
     {
      "id": "16ok93e",
@@ -966,31 +947,53 @@
    "description": "Box office, streaming, trailers and Hollywood",
    "items": [
     {
-     "id": "u35qoi",
-     "title": "Rose Bowl Game Postponed Till Saturday Due To Heavy California Rain",
-     "summary": "This year’s Rose Bowl Game in Pasadena, originally set for tonight, has been delayed until Saturday, January 2, due to the heavy rains soaking Southern California and prompting flash flood and tornado warnings.",
-     "more": "The postponement – the first in the event’s 125-year history – was just announced in a joint statement by College Football Playoff,",
-     "url": "https://deadline.com/2027/01/rose-bowl-game-postponed-1237261235/",
+     "id": "18t0a08",
+     "title": "When and Where to Watch the 2027 Rose Parade and Rose Bowl Game After Historic Weather Delay",
+     "summary": "For the first time since the inaugural 1890 parade and 1902 game, both events were postponed due to weather.",
+     "more": "",
+     "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-rose-parade-rose-bowl-game-2027-free-saturday-jan-2-1236788285/",
+     "source": "The Hollywood Reporter",
+     "image": "",
+     "publishedAt": "2027-01-02T04:27:53.000Z",
+     "also": []
+    },
+    {
+     "id": "1mox2jf",
+     "title": "Fox 11’s Ross Palombo Interviews Hancock Park Man About Storm, Fails To Recognize He’s Talking To Thomas Lennon",
+     "summary": "Fox 11’s Ross Palombo is clearly no fan of Reno 911! While doing a live weather update from the Hancock Park area Jan. 1, he turned to ask a man waiting in his car if he witnessed the heavy flooding on nearby Rossmore Avenue.",
+     "more": "That man turned out to be actor Thomas Lennon, but Palombo",
+     "url": "https://deadline.com/2027/01/fox-11-ross-palombo-interviews-thomas-lennon-hancock-park-1237261334/",
      "source": "Deadline",
+     "image": "https://deadline.com/wp-content/uploads/2024/02/GettyImages-633610842.jpg",
+     "publishedAt": "2027-01-02T01:44:17.000Z",
+     "also": []
+    },
+    {
+     "id": "4zx9p9",
+     "title": "Rose Bowl Game Postponed to Jan. 2 Due to Severe Weather in California",
+     "summary": "Kickoff is now scheduled for 1 p.m. PT / 4 p.m. ET on Saturday.",
+     "more": "",
+     "url": "https://www.hollywoodreporter.com/tv/tv-news/rose-bowl-game-2027-postponed-severe-weather-california-1236788587/",
+     "source": "The Hollywood Reporter",
      "image": "https://deadline.com/wp-content/uploads/2027/01/GettyImages-2312517524.jpg",
-     "publishedAt": "2027-01-01T19:13:20.000Z",
+     "publishedAt": "2027-01-01T19:33:53.000Z",
      "also": [
       {
-       "source": "The Hollywood Reporter",
-       "url": "https://www.hollywoodreporter.com/tv/tv-news/rose-bowl-game-2027-postponed-severe-weather-california-1236788587/",
-       "title": "Rose Bowl Game Postponed to Jan. 2 Due to Severe Weather in California"
+       "source": "Deadline",
+       "url": "https://deadline.com/2027/01/rose-bowl-game-postponed-1237261235/",
+       "title": "Rose Bowl Game Postponed Till Saturday Due To Heavy California Rain"
       }
      ]
     },
     {
-     "id": "b4c75p",
-     "title": "Brendan Dassey’s Life Sentence Commuted; Wisconsin Man Was Featured In ‘Making a Murderer’",
-     "summary": "Wisconsin’s governor has commuted the sentence of Brendan Dassey, who was given life in prison 20 years ago for his alleged participation in the 2005 death of 25-year-old photographer Teresa Halbach.",
-     "more": "Dassey was the subject of the 2016 Netflix docuseries Making a Murderer, which went on to win four Emmys. Dassey is now eligible to",
-     "url": "https://deadline.com/2027/01/making-a-murderer-brendan-dassey-sentence-commutation-1237261263/",
+     "id": "rgmxqq",
+     "title": "‘Small Town Trouble: Texas’ Unexpectedly Pulled From Peacock, Bravo On Demand",
+     "summary": "Small Town Trouble: Texas has gone missing. The Texas-based reality series that follows a group of conservatives with supposed small-town values was reportedly pulled from Peacock and Bravo on Demand after the first season finale aired Dec. 23.",
+     "more": "No announcement of its sudden departure was made. The series debuted Nov. 18 on Bravo, and then",
+     "url": "https://deadline.com/2027/01/small-town-trouble-texas-pulled-from-peacock-bravo-1237261327/",
      "source": "Deadline",
-     "image": "https://deadline.com/wp-content/uploads/2016/08/brendan-dassey-making-a-murderer.jpg",
-     "publishedAt": "2027-01-01T23:40:54.000Z",
+     "image": "https://deadline.com/wp-content/uploads/2026/10/small-town-trouble-texas-bravo-cast-photo.jpg",
+     "publishedAt": "2027-01-02T00:53:01.000Z",
      "also": []
     },
     {
@@ -1005,31 +1008,14 @@
      "also": []
     },
     {
-     "id": "14t0i8c",
-     "title": "2027 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable",
-     "summary": "Here is Deadline’s annual list of premiere dates for new and returning TV series. Updated daily, the roster covers hundreds of broadcast, cable and streaming programs debuting in 2027, many still listed as TBA (to be announced).",
-     "more": "It includes series premieres, season debuts, shows returning from hiatus and some one-offs such as live sports and",
-     "url": "https://deadline.com/feature/2027-premiere-dates-broadcast-streaming-cable-1237260974/",
+     "id": "b4c75p",
+     "title": "Brendan Dassey’s Life Sentence Commuted; Wisconsin Man Was Featured In ‘Making a Murderer’",
+     "summary": "Wisconsin’s governor has commuted the sentence of Brendan Dassey, who was given life in prison 20 years ago for his alleged participation in the 2005 death of 25-year-old photographer Teresa Halbach.",
+     "more": "Dassey was the subject of the 2016 Netflix docuseries Making a Murderer, which went on to win four Emmys. Dassey is now eligible to",
+     "url": "https://deadline.com/2027/01/making-a-murderer-brendan-dassey-sentence-commutation-1237261263/",
      "source": "Deadline",
-     "image": "https://deadline.com/wp-content/uploads/2026/12/2027-premiere-dates-1.jpg",
-     "publishedAt": "2027-01-01T18:00:00.000Z",
-     "also": [
-      {
-       "source": "The Hollywood Reporter",
-       "url": "https://www.hollywoodreporter.com/lists/2027-tv-premiere-dates-calendar/",
-       "title": "TV Premiere Dates 2027: The Complete Guide"
-      }
-     ]
-    },
-    {
-     "id": "1bgddix",
-     "title": "The Most Anticipated Horror Movies of 2027",
-     "summary": "From major studio releases and reimagined classics to original projects from rising indie filmmakers, The Hollywood Reporter rounds up scary films debuting this year.",
-     "more": "",
-     "url": "https://www.hollywoodreporter.com/lists/2027-new-horror-movie-releases/",
-     "source": "The Hollywood Reporter",
-     "image": "",
-     "publishedAt": "2027-01-01T23:00:16.000Z",
+     "image": "https://deadline.com/wp-content/uploads/2016/08/brendan-dassey-making-a-murderer.jpg",
+     "publishedAt": "2027-01-01T23:40:54.000Z",
      "also": []
     },
     {
@@ -1041,6 +1027,17 @@
      "source": "/Film",
      "image": "https://www.slashfilm.com/img/gallery/avengers-doomsday-detail-suggests-doctor-dooms-original-plan-for-thor-failed/l-intro-1798827932.jpg",
      "publishedAt": "2027-01-01T18:30:43.000Z",
+     "also": []
+    },
+    {
+     "id": "1bgddix",
+     "title": "The Most Anticipated Horror Movies of 2027",
+     "summary": "From major studio releases and reimagined classics to original projects from rising indie filmmakers, The Hollywood Reporter rounds up scary films debuting this year.",
+     "more": "",
+     "url": "https://www.hollywoodreporter.com/lists/2027-new-horror-movie-releases/",
+     "source": "The Hollywood Reporter",
+     "image": "",
+     "publishedAt": "2027-01-01T23:00:16.000Z",
      "also": []
     },
     {
@@ -1064,28 +1061,6 @@
      "image": "https://variety.com/wp-content/uploads/2026/12/Dick-Clarks-New-Years-Rockin-Eve-with-Ryan-Seacrest-2027-Show-1000.jpg",
      "publishedAt": "2027-01-01T17:20:10.000Z",
      "also": []
-    },
-    {
-     "id": "12q2a7h",
-     "title": "Anne Hathaway on ‘The Odyssey’ Awards Buzz, What She Knows About ‘Devil Wears Prada 3’ and Adding Taylor Swift to Her Wish List of Directors",
-     "summary": "In case you missed it, Anne Hathaway had a massive 2026 at the movies. The Oscar winner’s individual box office gross surged to nearly $3 billion thanks to five movies: “The Odyssey,” “The Devil Wears Prada 2,” “Mother Mary,” “The End of Oak Street” and “Verity.”",
-     "more": "Plus, three of those five releases (“The Odyssey,” “Prada”",
-     "url": "https://variety.com/2027/film/features/anne-hathaway-the-odyssey-devil-wears-prada-3-taylor-swift-1236987303/",
-     "source": "Variety",
-     "image": "https://variety.com/wp-content/uploads/2026/12/anne-hathaway-2026-movies.jpg",
-     "publishedAt": "2027-01-01T17:00:00.000Z",
-     "also": []
-    },
-    {
-     "id": "lj9tyh",
-     "title": "Jean Grey's MCU Age Officially Confirmed By Spider-Man: Brand New Day Screenplay",
-     "summary": "Spider-Man: Brand New Day's screenplay reveals Jean Grey's age in the film, and it confirms the MCU's incoming X-Men team will start out pretty young.",
-     "more": "",
-     "url": "https://www.slashfilm.com/2361405/jean-grey-mcu-age-spider-man-brand-new-day-screenplay/",
-     "source": "/Film",
-     "image": "https://www.slashfilm.com/img/gallery/jean-greys-mcu-age-officially-confirmed-by-spider-man-brand-new-day-screenplay/l-intro-1798752169.jpg",
-     "publishedAt": "2027-01-01T15:00:00.000Z",
-     "also": []
     }
    ]
   },
@@ -1096,23 +1071,6 @@
    "color": "#ec4899",
    "description": "New releases, artists and tours",
    "items": [
-    {
-     "id": "p6t785",
-     "title": "Here’s What Anne Hathaway Said About a Potential Taylor Swift Collaboration",
-     "summary": "Anne Hathaway is expressing interest in potentially collaborating with Taylor Swift. In a wide-ranging interview with Variety, published Friday (Jan. 1), the Odyssey star was asked about her “wish list” of directors she’d like to work with and whether Swift might make the cut.",
-     "more": "Related. Anne Hathaway Says Inspiration From Taylor Swift’s Eras Tour Was ‘Like An Angel Over Our Heads’ During Filming of ‘Mother Mary’ Taylor Swift Gives An Update on Her Feature Film Writing/Directing Debut, But It’s Not the News Swifties Wanted. Taylor Swift Rings in 2027 With Surprise ‘New Year’s Rockin’ Eve’ Appearance: ‘Happy New Year!’ “Who is still left on your wish list of directors to work with? I did see you watching Taylor Swift’s “Patient Zero” music video. She’s supposed to make a movie.",
-     "url": "https://www.billboard.com/music/music-news/anne-hathaway-taylor-swift-potential-collaboration-1236415929/",
-     "source": "Billboard",
-     "image": "https://i.imgur.com/2HpFicp.png",
-     "publishedAt": "2027-01-01T20:49:29.000Z",
-     "also": [
-      {
-       "source": "Rolling Stone",
-       "url": "https://www.rollingstone.com/music/music-news/anne-hathaway-taylor-swift-collaboration-interview-1235687381/",
-       "title": "Anne Hathaway Says She’s ‘So Down’ to Collaborate With Taylor Swift"
-      }
-     ]
-    },
     {
      "id": "1nojvyb",
      "title": "Louie Pérez, Guitarist and Lyricist of Los Lobos, Dies at 73",
@@ -1127,6 +1085,23 @@
        "source": "Billboard",
        "url": "https://www.billboard.com/music/music-news/louie-perez-death-los-lobos-1236415855/",
        "title": "Louie Pérez, Los Lobos Co-Founder & Lyricist, Dies at 73"
+      }
+     ]
+    },
+    {
+     "id": "p6t785",
+     "title": "Here’s What Anne Hathaway Said About a Potential Taylor Swift Collaboration",
+     "summary": "Anne Hathaway is expressing interest in potentially collaborating with Taylor Swift. In a wide-ranging interview with Variety, published Friday (Jan. 1), the Odyssey star was asked about her “wish list” of directors she’d like to work with and whether Swift might make the cut.",
+     "more": "Related. Anne Hathaway Says Inspiration From Taylor Swift’s Eras Tour Was ‘Like An Angel Over Our Heads’ During Filming of ‘Mother Mary’ Taylor Swift Gives An Update on Her Feature Film Writing/Directing Debut, But It’s Not the News Swifties Wanted. Taylor Swift Rings in 2027 With Surprise ‘New Year’s Rockin’ Eve’ Appearance: ‘Happy New Year!’ “Who is still left on your wish list of directors to work with? I did see you watching Taylor Swift’s “Patient Zero” music video. She’s supposed to make a movie.",
+     "url": "https://www.billboard.com/music/music-news/anne-hathaway-taylor-swift-potential-collaboration-1236415929/",
+     "source": "Billboard",
+     "image": "https://i.imgur.com/2HpFicp.png",
+     "publishedAt": "2027-01-01T20:49:29.000Z",
+     "also": [
+      {
+       "source": "Rolling Stone",
+       "url": "https://www.rollingstone.com/music/music-news/anne-hathaway-taylor-swift-collaboration-interview-1235687381/",
+       "title": "Anne Hathaway Says She’s ‘So Down’ to Collaborate With Taylor Swift"
       }
      ]
     },
@@ -1148,6 +1123,17 @@
      ]
     },
     {
+     "id": "kd9dsb",
+     "title": "Ninajirachi Cancels U.S. Tour Due to Visa Issues",
+     "summary": "“This has been completely out of my control and I have literally tried everything within my power,” she wrote online.",
+     "more": "",
+     "url": "https://pitchfork.com/story/ninajirachi-cancels-us-tour-due-to-visa-issues/",
+     "source": "Pitchfork",
+     "image": "https://media.pitchfork.com/photos/6b385e7ed437dbe6f509ab5b/master/pass/GettyImages-2272024458.jpg",
+     "publishedAt": "2027-01-02T02:21:22.000Z",
+     "also": []
+    },
+    {
      "id": "1q29ve5",
      "title": "Watch Smashing Pumpkins ring in 2027 with My Chemical Romance’s Frank Iero at hometown New Year’s Eve show",
      "summary": "The guitarist stepped in for James Iha and Kiki Wong, having been a fan of the band since 1993.",
@@ -1165,6 +1151,17 @@
      ]
     },
     {
+     "id": "1jrcm0q",
+     "title": "Looking Ahead: A Release Calendar of Upcoming Albums in 2027",
+     "summary": "Jan. 21! No wait, Feb. 4! Scratch that — make it March 25! Never mind! It’s a surprise release!",
+     "more": "Whew! Keeping up with new album announcements from your favorite artists can sometimes be difficult, what with delayed release dates, unexpected announcements in which new projects drop within a matter of days, and of course, completely out of the blue surprise albums! Life is already hard enough as it is, so to help one aspect of it go just a tiny bit easier, Billboard has put together a list of some of the most notable albums set to arrive in 2027. Well before the new year was even close at hand, musicians were already teasing projects were on the way.",
+     "url": "https://www.billboard.com/lists/new-albums-2027-calendar-new-music-releases-this-year/",
+     "source": "Billboard",
+     "image": "",
+     "publishedAt": "2027-01-01T23:52:28.000Z",
+     "also": []
+    },
+    {
      "id": "e4mk0d",
      "title": "First Look at Def Leppard Documentary ‘Long Live Def Leppard’ Arrives",
      "summary": "Long Live Def Leppard’s trailer is here. The first look at the documentary — the first-ever authorized feature-length project on Def Leppard — is a 30-second teaser (seen below) of archival footage artfully edited to show the band’s ascent while remaining spoiler-free on the film’s format and storyline.",
@@ -1174,23 +1171,6 @@
      "image": "",
      "publishedAt": "2027-01-01T23:28:46.000Z",
      "also": []
-    },
-    {
-     "id": "1s0dg5a",
-     "title": "Lana Del Rey announces two new albums ‘Stove’ and ‘You’ve Got A Friend’",
-     "summary": "Both records will arrive on the same day in April, bringing an end to her four-year wait between albums.",
-     "more": "",
-     "url": "https://www.nme.com/news/music/lana-del-rey-announces-two-new-albums-stove-and-youve-got-a-friend-3980112",
-     "source": "NME",
-     "image": "https://www.nme.com/wp-content/uploads/2027/01/Lana_Del_Rey_Chuck_Grant.jpg",
-     "publishedAt": "2027-01-01T09:48:55.000Z",
-     "also": [
-      {
-       "source": "Pitchfork",
-       "url": "https://pitchfork.com/story/lana-del-rey-announces-new-albums-stove-and-youve-got-a-friend/",
-       "title": "Lana Del Rey Announces New Albums Stove and You’ve Got a Friend"
-      }
-     ]
     },
     {
      "id": "1wcgk68",
@@ -1204,25 +1184,14 @@
      "also": []
     },
     {
-     "id": "1sppddb",
-     "title": "Chappell Roan Shares Her Top 10 Looks of 2026: ‘My Year of Wigs! But Also T—s’",
-     "summary": "Chappell Roan is looking back at some of her most memorable fashion moments of 2026. In a New Year’s Eve (Dec. 31) Instagram post, the 28-year-old pop superstar shared 10 of her favorite looks from the year, including her daring outfit at the 2026 Grammy Awards and the purple ensemble she wore at Daisy Chain Fields.",
-     "more": "Related. Chappell Roan Reflects On ‘Worst Year of My Life,’ Gives Promising Update on New Album. JoJo Engaged to Jazz Pianist Emmet Cohen: 'Out: Boyfriend. In: Fiancé'. Taylor Swift Rings in 2027 With Surprise 'New Year's Rockin' Eve' Appearance: 'Happy New Year!'. “A quiet year for me but we turned it regardless,” Roan captioned the gallery. “I truly have the best styling team and they do a lot of the heavy lifting to create the classic ‘Chappell’ hair, makeup, outfits, and aesthetic that you see here.”",
-     "url": "https://www.billboard.com/music/pop/chappell-roan-top-10-looks-2026-post-1236415918/",
-     "source": "Billboard",
-     "image": "https://i.imgur.com/2HpFicp.png",
-     "publishedAt": "2027-01-01T19:15:22.000Z",
-     "also": []
-    },
-    {
-     "id": "1wa30rb",
-     "title": "Otto Benson Drops New Batch of Pocket Loops",
-     "summary": "An ambient downtempo record is 2027’s new-year release from the NYC producer.",
+     "id": "1s0dg5a",
+     "title": "Lana Del Rey announces two new albums ‘Stove’ and ‘You’ve Got A Friend’",
+     "summary": "Both records will arrive on the same day in April, bringing an end to her four-year wait between albums.",
      "more": "",
-     "url": "https://pitchfork.com/story/otto-benson-drops-new-batch-of-pocket-loops/",
-     "source": "Pitchfork",
-     "image": "https://media.pitchfork.com/photos/6b36645416aadd1c7d2f410f/master/pass/otto-b-press-pic.jpeg",
-     "publishedAt": "2027-01-01T14:26:02.000Z",
+     "url": "https://www.nme.com/news/music/lana-del-rey-announces-two-new-albums-stove-and-youve-got-a-friend-3980112",
+     "source": "NME",
+     "image": "https://www.nme.com/wp-content/uploads/2027/01/Lana_Del_Rey_Chuck_Grant.jpg",
+     "publishedAt": "2027-01-01T09:48:55.000Z",
      "also": []
     },
     {
@@ -1246,25 +1215,36 @@
    "description": "Games, consoles and esports",
    "items": [
     {
-     "id": "1s2y3t5",
-     "title": "Every Free Game on Steam Right Now (Jan. 1-7)",
-     "summary": "Every week, there are limited-time offers that allow players to enjoy games for free, whether as temporary or permanent additions to their digital libraries.",
-     "more": "Here's everything that frugal and curious gaming fans can enjoy between Jan. 1 and Jan. 7, so they can make the most of their week without spending a dime.",
-     "url": "https://www.polygon.com/free-games-right-now-steam-epic-xbox-jan-1-7/",
+     "id": "2k61sr",
+     "title": "James Cameron’s R-Rated 137-Minute Sci-Fi Action Masterpiece Officially Lands on Peacock",
+     "summary": "In an action movie, there’s nothing worse than an underwhelming final battle. While Shang-Chi and the Legend of the Ten Rings was one of the best post-Avengers: Endgame movies of the Marvel Cinematic Universe, its final battle became a disconnected CGI fest that was hard to follow.",
+     "more": "For Teenage Mutant Ninja Turtles: The Secret of the Ooze, the sequel’s fun energy was undermined when a mutated Shredder died after collapsing a dock onto himself before a fight could even begin.",
+     "url": "https://www.polygon.com/aliens-james-cameron-peacock-streaming/",
      "source": "Polygon",
-     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2025/01/payday-3-keyart.jpg",
-     "publishedAt": "2027-01-01T22:00:21.000Z",
+     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/bishop-the-android-from-aliens.jpg",
+     "publishedAt": "2027-01-02T04:47:56.000Z",
      "also": []
     },
     {
-     "id": "8t2c8o",
-     "title": "10 New Movies to Watch This Weekend on Netflix, Prime Video, and Hulu (January 1 – 3)",
-     "summary": "Happy weekend! It’s a busy month for theaters. Not only are there movies likeAvengers: Doomsdayand Dune: Part Three, but there are alsoJumanji: Open World and the very bleak Werwulf.",
-     "more": "You can’t say you don’t have choices.",
-     "url": "https://www.polygon.com/new-movies-streaming-this-weekend-netflix-january-1-3/",
+     "id": "kejxqm",
+     "title": "Ryan Gosling’s R-Rated 164-Minute Sci-Fi Flop Officially Lands on Netflix",
+     "summary": "Ridley Scott's impact on the world of movies can't be overstated. The director has defined genre storytelling for the past few decades with franchises like Gladiator and Alien, while also delivering emotional dramas like Thelma & Louise and House of Gucci.",
+     "more": "This month, one of the most beloved films he has been associated with has found a whole new life on streaming.",
+     "url": "https://www.polygon.com/blade-runner-2049-streaming-netflix-january-2027/",
      "source": "Polygon",
-     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/mcdspma_sp146.jpg",
-     "publishedAt": "2027-01-01T22:00:21.000Z",
+     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/09/blade-runner-2049-ryan-gosling.png",
+     "publishedAt": "2027-01-02T04:28:31.000Z",
+     "also": []
+    },
+    {
+     "id": "1smsu7x",
+     "title": "5 Classic Nintendo Games That Are So Good They Never Need a Remake",
+     "summary": "Nintendo's excellent The Legend of Zelda: Ocarina of Time remake stoked waves of nostalgia among Zelda fans.",
+     "more": "The original version of that game offered no shortage of spectacular moments, from the journey into the Great Deku Tree at the very beginning (Link’s first foray into a genuinely 3D dungeon), to the twisting corridors of the Forest Temple, to the shadowy ledges and false security of the Shadow Temple. And the remake provided a reason to revisit all of Ocarina's best moments.",
+     "url": "https://www.polygon.com/classic-nintendo-games-no-remakes/",
+     "source": "Polygon",
+     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/11/zelda-ocarina-4.jpg",
+     "publishedAt": "2027-01-02T04:07:17.000Z",
      "also": []
     },
     {
@@ -1276,17 +1256,6 @@
      "source": "IGN",
      "image": "https://assets-prd.ignimgs.com/2027/01/01/untitled-design-23-1798827806738.png",
      "publishedAt": "2027-01-01T19:10:00.000Z",
-     "also": []
-    },
-    {
-     "id": "a6k1f4",
-     "title": "8 New TV Shows to Watch This Weekend on Netflix, Paramount, and Peacock (January 1 – 3)",
-     "summary": "Happy weekend! It’s a weird one for TV. Following the premiere of major shows like HBO’s Harry Potter and Netflix's Emily in Paris, streaming companies are taking it easy and preparing for a big January.",
-     "more": "In the coming weeks, there will be some major drops for genre shows, from the return of 3 Body Problem to the first adaptation of William Gibson's landmark cyberpunk novel Neuromancer. In the meantime, we have a few recommendations for you to stream during the long New Year's weekend.",
-     "url": "https://www.polygon.com/new-tv-shows-streaming-this-weekend-netflix-january-1-3/",
-     "source": "Polygon",
-     "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/12/thetwin_001-d0db53cfe3758154f1d086a36ec059d6.png",
-     "publishedAt": "2027-01-01T21:00:21.000Z",
      "also": []
     },
     {
@@ -1334,17 +1303,6 @@
      "also": []
     },
     {
-     "id": "yvbytv",
-     "title": "Final Fantasy Resonance Map and Guide: Your 100% Completion Companion",
-     "summary": "If you're spending your break playing Final Fantasy Resonance, IGN's map and guide is here to help - especially if you're going for 100% completion or that coveted Platinum trophy.",
-     "more": "Our extensive coverage not only includes a complete interactive map with markers for all the important locations, but a thorough guide and walkthrough, including tier lists for the best characters and builds so you can ensure you've always got the best shot at winning your next battle, collectibles such as Visions, Tablet Shards, and Magicite, and boss strategies and walkthroughs. IGN Map Updates. Our interactive maps now include new features such as an improved search bar, heat maps, additional information on each marker, and more.",
-     "url": "https://www.ign.com/articles/final-fantasy-resonance-map-and-guide-your-100-completion-companion",
-     "source": "IGN",
-     "image": "https://assets-prd.ignimgs.com/2026/12/31/ff-resonance-guide-map-ign-1798686027736.jpg",
-     "publishedAt": "2027-01-01T14:00:00.000Z",
-     "also": []
-    },
-    {
      "id": "1r5h5bc",
      "title": "Eurogamer readers' top 50 games of 2026 - \"I really didn't want to be this basic\"",
      "summary": "That's it, the year is done, and another new one begins. Happy New Year! May 2027 bring you many pleasant surprises and the time you need to clear your gaming backlogs.",
@@ -1353,6 +1311,17 @@
      "source": "Eurogamer",
      "image": "https://assetsio.gnwcdn.com/eurogamer-readers-top-50-games-of-2026-GOTY.jpg?width=690&quality=85&format=jpg&auto=webp",
      "publishedAt": "2027-01-01T10:00:00.000Z",
+     "also": []
+    },
+    {
+     "id": "yvbytv",
+     "title": "Final Fantasy Resonance Map and Guide: Your 100% Completion Companion",
+     "summary": "If you're spending your break playing Final Fantasy Resonance, IGN's map and guide is here to help - especially if you're going for 100% completion or that coveted Platinum trophy.",
+     "more": "Our extensive coverage not only includes a complete interactive map with markers for all the important locations, but a thorough guide and walkthrough, including tier lists for the best characters and builds so you can ensure you've always got the best shot at winning your next battle, collectibles such as Visions, Tablet Shards, and Magicite, and boss strategies and walkthroughs. IGN Map Updates. Our interactive maps now include new features such as an improved search bar, heat maps, additional information on each marker, and more.",
+     "url": "https://www.ign.com/articles/final-fantasy-resonance-map-and-guide-your-100-completion-companion",
+     "source": "IGN",
+     "image": "https://assets-prd.ignimgs.com/2026/12/31/ff-resonance-guide-map-ign-1798686027736.jpg",
+     "publishedAt": "2027-01-01T14:00:00.000Z",
      "also": []
     }
    ]
@@ -1365,6 +1334,50 @@
    "description": "Runways, streetwear, drops and style",
    "items": [
     {
+     "id": "qbwrvy",
+     "title": "Nike Reworks the Air Force 1 Heel Tab Into a Wax-Sealed Envelope for Valentines Day",
+     "summary": "Name: Nike Air Force 1 Low “Valentine’s Day”Colorway: Sail/Multi-Color-Barely Grape-SailSKU: JF1977-119MSRP: TBCRelease Date: 2027Where to Buy: NikeFollowing the moody \"Black/Metallic Gold-Challenge Red\" Air Force 1 Low \"Valentine's Day,\" Nike is adding a softer, sweeter option to its 2027 holiday lineup.",
+     "more": "The women's Air Force 1 Low \"Valentine's Day\" comes in a \"Sail/Multi-Color-Barely Grape-Sail\" palette, swapping the black pair's patent shine and red heart tab for a subtle, off-white-to-pink gradient across the upper.The romantic details are small but deliberate. Tiny heart-shaped cutouts are mixed across the toe box, dotted selectively beneath the midfoot paneling. Meanwhile, glossy, off-white satin Swooshes add a delicate sheen against the matte leather, echoed by matching \"Sail\" flat laces threaded through small folded satin ribbon bows in place of traditional metal dubraes, while the padded Sail interior lining opens to reveal faint…",
+     "url": "https://hypebeast.com/2027/1/nike-air-force-1-low-valentines-day-sail-multi-color-barely-grape-sail-jf1977-119-official-images-release-info",
+     "source": "Hypebeast",
+     "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2027%2F01%2F02%2Fnike-air-force-1-low-valentines-day-sail-multi-color-barely-grape-sail-jf1977-119-official-images-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
+     "publishedAt": "2027-01-02T06:00:26.000Z",
+     "also": []
+    },
+    {
+     "id": "1k8ihq6",
+     "title": "Metallic Shoes at the Golden Globes, From Christian Louboutin to Aldo",
+     "summary": "Amanda Seyfried, Taylor Swift, Lupita Nyong'o and many more stars have embraced the shining shoe trend through the years.",
+     "more": "",
+     "url": "https://wwd.com/footwear-news/shoe-trends/metallic-shoes-golden-globes-trend-louboutin-aldo-1239504012/",
+     "source": "WWD",
+     "image": "",
+     "publishedAt": "2027-01-02T06:00:00.000Z",
+     "also": []
+    },
+    {
+     "id": "19bpfeu",
+     "title": "'Final Fantasy' Fuses Classic Japanese Art and Series Lore for Its 40th Anniversary Exhibition Collection",
+     "summary": "40 years after its 1987 debut, Square Enix's Final Fantasy celebrates with a sprawling museum capsule fusing Japanese heritage and gaming history.",
+     "more": "The collection draws heavily on ukiyo-e, the Edo-period Japanese art tradition celebrated for woodblock prints and paintings of sweeping landscapes, kabuki actors, and classic portraits.Three made-to-order sukajan jackets headline the drop. Pearl-white sleeves frame Katsushika Hokusai’s The Great Wave off Kanagawa with Final Fantasy IX, lifting a horned dragon above the boats. Crimson sleeves amplify Gilgamesh in a Toshusai Sharaku kabuki pose with calligraphy and red seals. Black satin casts Sephiroth inside Hishikawa Moronobu’s Beauty Looking Back beneath flames and gothic lettering.The broader collection reaches well beyond outerwear.",
+     "url": "https://hypebeast.com/2027/1/final-fantasy-40th-anniversary-exhibition-goods-info",
+     "source": "Hypebeast",
+     "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F30%2Ffinal-fantasy-40th-anniversary-exhibition-goods-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+     "publishedAt": "2027-01-02T04:00:17.000Z",
+     "also": []
+    },
+    {
+     "id": "136gwey",
+     "title": "The Nike Mind 001 \"Bright Crimson\" Makes Waves With Volt Foam Nodes",
+     "summary": "Name: Nike Mind 001 “Bright Crimson”Colorway: Bright Crimson/Volt-Guava IceSKU: JA7753-635MSRP: $90 USDRelease Date: Spring 2027Where to Buy: NikeThe Nike Mind 001 \"Bright Crimson\" brings a high-contrast graphic treatment to the brand's recovery slip-on.",
+     "more": "Arriving in Spring 2027, the men's colorway combines hot red and pink tones with rippling white lines and bright Volt nodes.The upper sets the tone with fine white lines that bend and spread like disturbed water. Bright Crimson and Guava Ice provide the color behind the graphic, giving the pattern enough contrast to stand out on the simple slip-on shape. The curving lines also bring a sense of motion to a shoe designed for downtime.Volt takes over at the foam nodes, the feature most closely tied to the Mind 001's identity.",
+     "url": "https://hypebeast.com/2027/1/nike-mind-001-bright-crimson-ja7753-635-release-info",
+     "source": "Hypebeast",
+     "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2FNike-Mind-001-Bright-Crimson-JA7753-635-Release-Info.jpg?w=800&cbr=1&q=90&fit=max",
+     "publishedAt": "2027-01-02T02:00:51.000Z",
+     "also": []
+    },
+    {
      "id": "yvxt94",
      "title": "I Tried Intermittent Fasting—Here’s What Happened",
      "summary": "Does intermittent fasting really work? Here are the potential benefits, drawbacks, and what it’s really like to try different methods for yourself.",
@@ -1376,14 +1389,14 @@
      "also": []
     },
     {
-     "id": "k9vvr1",
-     "title": "From Hilary Duff & Rita Ora to Chaka Khan – The Best of New Year’s Eve Footwear",
-     "summary": "Ringing in 2027, celebrities brought their footwear A-game as fireworks flashed overhead.",
-     "more": "",
-     "url": "https://wwd.com/footwear-news/shoe-trends/best-of-new-years-eve-footwear-dick-clark-1239517683/",
-     "source": "WWD",
-     "image": "",
-     "publishedAt": "2027-01-01T22:50:40.000Z",
+     "id": "1v8qvqa",
+     "title": "Penélope Cruz Narrates the Trailer for Tainy’s New Album ‘Bestia’",
+     "summary": "Tainy opened the year with a greeting, “Feliz año nuevo.” Behind that title was the trailer for Bestia, his first album since 2023’s DATA.The voice introducing the record belongs to Penélope Cruz.",
+     "more": "Pitchfork reports that the album arrives January 7 and will feature emerging artists from Latin America and Spain alongside more established names. Tainy has yet to reveal the full tracklist.For DATA, the Puerto Rican producer brought Bad Bunny, Skrillex and Four Tet into the same musical universe, then gave it a visual identity drawn from Japanese animation. In a 2023 interview with Hypebeast, he traced that fascination back to watching Studio Ghibli films as a kid.",
+     "url": "https://hypebeast.com/2027/1/tainy-bestia-album-penelope-cruz-trailer-release-date",
+     "source": "Hypebeast",
+     "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2027%2F01%2F01%2Ftainy-bestia-nyc-00.jpg?w=800&cbr=1&q=90&fit=max",
+     "publishedAt": "2027-01-02T00:31:44.000Z",
      "also": []
     },
     {
@@ -1398,14 +1411,14 @@
      "also": []
     },
     {
-     "id": "72pdx6",
-     "title": "House of Errors Celebrates Seven Years With a Whimsical Ode to Nature and Craft",
-     "summary": "Since launching House of Errors in 2020, London designer Fully has carved out a space for playful luxury outside the seasonal calendar. Now entering its seventh year, the label marks the milestone with an anniversary collection rooted in tactile craftsmanship and Mother Nature's innate whimsy.",
-     "more": "Guided by experimentation, the range unfolds across two interconnected chapters.The narrative opens in a thriving wheat field with the Knitted Lawnmower Rugby, whose woven pastoral scene echoes the landscape around it. That rural charm flows into the three-piece \"Lovers Lifetime\" set, comprising a short-sleeve polo, a rugby top, and the brand's debut windbreaker. Across each midriff, an embroidered fantasy storyboard follows a couple chasing everyday opulence beside a drifting paper airplane. On the windbreaker, a center zip splits the shell into mi-parti green and navy panels.",
-     "url": "https://hypebeast.com/2027/1/house-of-errors-7th-anniversary-collection-release-info",
-     "source": "Hypebeast",
-     "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F31%2Fhouse-of-errors-7th-anniversary-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-     "publishedAt": "2027-01-01T17:00:21.000Z",
+     "id": "k9vvr1",
+     "title": "From Hilary Duff & Rita Ora to Chaka Khan – The Best of New Year’s Eve Footwear",
+     "summary": "Ringing in 2027, celebrities brought their footwear A-game as fireworks flashed overhead.",
+     "more": "",
+     "url": "https://wwd.com/footwear-news/shoe-trends/best-of-new-years-eve-footwear-dick-clark-1239517683/",
+     "source": "WWD",
+     "image": "",
+     "publishedAt": "2027-01-01T22:50:40.000Z",
      "also": []
     },
     {
@@ -1429,50 +1442,6 @@
      "image": "",
      "publishedAt": "2027-01-01T18:05:17.000Z",
      "also": []
-    },
-    {
-     "id": "1fpslru",
-     "title": "GALLERY DEPT. Goes Solo With the Thomas Sneaker “Black Flames”",
-     "summary": "Name: GALLERY DEPT. Thomas Sneaker “Black Flames”Style Code: SNK006-BLCKPrice: $350 USDWhere to Pre-Order: GALLERY DEPT.Turn the Thomas Sneaker over and you’ll see where GALLERY DEPT. strayed from the Vans playbook.",
-     "more": "In place of the waffle tread on December’s Checkerboard Authentic 44, the Los Angeles label’s new low-top has a pebbled sole that looks like it’s already seen a few miles.Modern Notoriety reports that the Thomas is the label’s first in-house sneaker. One detail made the jump from the Vans collaboration: the red “ART THAT KILLS” lettering that wrapped around the right shoe now runs along both cream sidewalls. The name comes from founder Josué Thomas’ record label.Yellow flames lick up from the toes, fading to red as they trace the black canvas eyestays.",
-     "url": "https://hypebeast.com/2027/1/gallery-dept-thomas-sneaker-black-flames-release-info",
-     "source": "Hypebeast",
-     "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2027%2F01%2F01%2Fgallery-dept-thomas-black-flames-00.jpg?w=800&cbr=1&q=90&fit=max",
-     "publishedAt": "2027-01-01T12:09:20.000Z",
-     "also": []
-    },
-    {
-     "id": "1pjbyc0",
-     "title": "Two Looks in One: The PUMA Speedcat \"Year of the Goat\" Goes Detachable",
-     "summary": "Name: PUMA Speedcat “Year of the Goat”Colorway: Aubergine/Alpine SnowSKU: 410366-01MSRP: $110 USDRelease Date: January 1, 2027Where to Buy: PUMAThe PUMA Speedcat \"Year of the Goat\" officially kicks off Lunar New Year 2027 with a festive overhaul of the brand's motorsport silhouette.",
-     "more": "Blending rich seasonal tones with playful tactile textures, the low-profile sneaker brings bold visual flair straight to the street.Leading the design is a deep Aubergine suede upper contrasted sharply by a cream Alpine Snow Formstrip sweeping across the sides. Festive accents elevate the minimalist racing profile, highlighted by custom bead-trimmed laces that add subtle movement and texture to the forefoot.Front and center sits the pair's standout feature: a removable oversized shaggy tongue flap that can be worn as a statement piece or stripped back for a cleaner profile.",
-     "url": "https://hypebeast.com/2027/1/puma-speedcat-year-of-the-goat-410366-01-release-info",
-     "source": "Hypebeast",
-     "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F30%2Fpuma-speedcat-year-of-the-goat-410366-01-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-     "publishedAt": "2027-01-01T10:00:40.000Z",
-     "also": []
-    },
-    {
-     "id": "194n0v0",
-     "title": "Personal Style Beats Trends in Shein Survey",
-     "summary": "New consumer data from the fashion retailer reveals shoppers are ditching fleeting fads in favor of affordable basics.",
-     "more": "",
-     "url": "https://wwd.com/sourcing-journal/industry-news/personal-style-beats-fashion-trends-in-shein-survey-1239516996/",
-     "source": "WWD",
-     "image": "",
-     "publishedAt": "2027-01-01T14:00:00.000Z",
-     "also": []
-    },
-    {
-     "id": "13fyv2s",
-     "title": "Soft-power dressing and the jacket that tanked the stock market: 2026 in best looks",
-     "summary": "From Zendaya and Margot Robbie taking method dressing to new heights and Dior in Dublin, we run down the most significant fashion moments of the year. • Don’t get Fashion Statement delivered to your inbox?",
-     "more": "Sign up here. After dozens of film premieres, hundreds of red carpets and copious numbers of catwalk shows, 2026 is coming to a close. Trying to narrow down 365 days of fashion into the most memorable look of the year is always a struggle, but this year felt particularly hard. There was no end to the naked dressing, kickstarted by Jennifer Lawrence at the Golden Globes in January, wearing a sheer dress by Sarah Burton for Givenchy. Several standout high-street moments spring to mind, including Bad Bunny choosing to wear Zara for his powerful Super Bowl performance.",
-     "url": "https://www.theguardian.com/fashion/2026/dec/30/soft-power-dressing-and-the-jacket-that-tanked-the-stock-market-2026-in-best-looks",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/5b25b663854080fd53ef77b205c11a6c01cb3534/0_0_5906_4724/master/5906.jpg?width=700&quality=85&auto=format&fit=max&s=3b9d2e0baffafad826ecbaeee278e2b2",
-     "publishedAt": "2026-12-31T17:30:02.000Z",
-     "also": []
     }
    ]
   },
@@ -1484,262 +1453,230 @@
    "description": "What the world is searching for right now",
    "items": [
     {
-     "id": "17woau5",
-     "title": "Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge",
-     "summary": "Searches for “trump truth social” are spiking (500+ searches). Also making headlines: “Judge rules Trump Media’s $100,000 early access plan for president’s posts is likely unconstitutional” (CNN).",
+     "id": "1oeso8",
+     "title": "Inside the Cuban military drone facility hit by US airstrikes",
+     "summary": "Searches for “cuban drones” are spiking (5000+ searches). Also making headlines: “Read what intelligence agencies told Congress about Cuba after U.S. strikes” (PBS).",
      "more": "",
-     "url": "https://time.com/article/2026/12/30/paid-access-to-trump-s-truth-social-posts-likely-violates-constitution-rules-judge/",
-     "source": "Time Magazine",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNvPw3okSJPMLPzC-v-bAQNlb0ntJtMJLJXuhxhZcC5W3pQ9j14HqTiBu1CB0",
-     "publishedAt": "2027-01-01T23:30:00.000Z",
+     "url": "https://www.cnn.com/2027/01/01/americas/inside-cuban-drone-facility-us-airstrikes-intl-latam",
+     "source": "CNN",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjVqOJETnV-2bszuahExxrFdtPdsgnu9To-JIf9b8-1I30_QKBbNLujdBWTu4",
+     "publishedAt": "2027-01-02T06:30:00.000Z",
      "also": [
       {
-       "source": "CNN",
-       "url": "https://www.cnn.com/2026/12/29/politics/trump-truth-social-likely-unconstitutional",
-       "title": "Judge rules Trump Media’s $100,000 early access plan for president’s posts is likely unconstitutional"
-      },
-      {
-       "source": "New York Daily News",
-       "url": "https://www.nydailynews.com/2027/01/01/trumps-truth-social-grift-is-also-unconstitutional/",
-       "title": "Trump’s Truth Social grift is also unconstitutional"
-      },
-      {
-       "source": "MS NOW",
-       "url": "https://www.ms.now/opinion/trump-truth-social-cuba-public-records",
-       "title": "Opinion | Trump’s Truth Social posts aren’t perks for paying subscribers. They belong to the public."
-      }
-     ],
-     "trend": {
-      "query": "trump truth social",
-      "traffic": 500,
-      "trafficLabel": "500+"
-     }
-    },
-    {
-     "id": "h3a8ow",
-     "title": "‘The Scottish song’: Sky News presenter sparks fury over Auld Lang Syne comments",
-     "summary": "Searches for “sky news” are spiking (2000+ searches). Also making headlines: “Iran state media says explosions reported in Tehran and across country - follow live” (BBC).",
-     "more": "",
-     "url": "https://www.thenational.scot/news/26859455.sky-news-presenter-sparks-fury-auld-lang-syne-comments/",
-     "source": "The National Scot",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAujsrkpfmzEFs-qHFukgC-6GcBMJG0IEpOrsJeDNKohe38cAVcfaYTvCB7RI",
-     "publishedAt": "2027-01-01T23:30:00.000Z",
-     "also": [
-      {
-       "source": "inkl",
-       "url": "https://www.inkl.com/news/that-scottish-song-sky-news-presenter-sparks-fury-over-auld-lang-syne-comments",
-       "title": "‘The Scottish song’: Sky News presenter sparks fury over Auld Lang Syne comments"
+       "source": "PBS",
+       "url": "https://www.pbs.org/newshour/politics/read-what-intelligence-agencies-told-congress-about-cuba-after-u-s-strikes",
+       "title": "Read what intelligence agencies told Congress about Cuba after U.S. strikes"
       },
       {
        "source": "BBC",
-       "url": "https://www.bbc.co.uk/news/live/cm9wwgg2vnk9t",
-       "title": "Iran state media says explosions reported in Tehran and across country - follow live"
+       "url": "https://www.bbc.com/news/articles/c94ggked2rzjo",
+       "title": "Cuba says drones targeted in US strikes were for 'defensive' use"
       }
      ],
      "trend": {
-      "query": "sky news",
+      "query": "cuban drones",
+      "traffic": 5000,
+      "trafficLabel": "5000+"
+     }
+    },
+    {
+     "id": "7a7614",
+     "title": "P-Valley Season 3 Episode 7 Preview: Release Date, Time & Where To Watch",
+     "summary": "Searches for “how many episodes in season 3 of p valley” are spiking (10000+ searches). Also making headlines: “When is the P-Valley finale?",
+     "more": "Season 3 schedule and why there’s no episode next week” (PinkNews).",
+     "url": "https://www.thereviewgeek.com/pvalley-s3e7releasedate/",
+     "source": "The Review Geek",
+     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUZ79sdBh7O7NzGUvp2TK9q9sNRIqwzp4stcujQLgyMklIb2PEmNG07OWaFXc",
+     "publishedAt": "2027-01-02T06:20:00.000Z",
+     "also": [
+      {
+       "source": "PinkNews",
+       "url": "https://www.thepinknews.com/2027/01/01/p-valley-season-3-schedule-finale-date/",
+       "title": "When is the P-Valley finale? Season 3 schedule and why there’s no episode next week"
+      },
+      {
+       "source": "cwibc.co.id",
+       "url": "https://cwibc.co.id/en/p-valley-final-season-release",
+       "title": "P-Valley Releases Final Season With Nine Episodes on Starz"
+      }
+     ],
+     "trend": {
+      "query": "how many episodes in season 3 of p valley",
+      "traffic": 10000,
+      "trafficLabel": "10000+"
+     }
+    },
+    {
+     "id": "1mbn7mn",
+     "title": "Two arrested after man dies in Slough triple stabbing",
+     "summary": "Searches for “itv news” are spiking (2000+ searches). Also making headlines: “Murder investigation launched after Slough triple stabbing” (Sky News).",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o",
+     "source": "BBC",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRn30cJRldc9jqZ_w6kHCuqwv8qAPWJHjMpF99mc-35zpHlvpFXO_nQfE4SNs",
+     "publishedAt": "2027-01-02T06:30:00.000Z",
+     "also": [
+      {
+       "source": "Sky News",
+       "url": "https://news.sky.com/video/murder-investigation-launched-after-slough-triple-stabbing-13629056",
+       "title": "Murder investigation launched after Slough triple stabbing"
+      },
+      {
+       "source": "The Telegraph",
+       "url": "https://www.telegraph.co.uk/news/2027/01/01/man-killed-triple-stabbing/",
+       "title": "Man killed in triple stabbing"
+      }
+     ],
+     "trend": {
+      "query": "itv news",
       "traffic": 2000,
       "trafficLabel": "2000+"
      }
     },
     {
-     "id": "rkfpup",
-     "title": "Best Movies Streaming in January 2027: Primetime, Fjord, Buddy",
-     "summary": "Searches for “best movies to stream right now” are spiking (5000+ searches). Also making headlines: “Hollywood Minute: January movies bring action, drama and more” (CNN).",
+     "id": "1aygrzs",
+     "title": "Latest News",
+     "summary": "Searches for “new south wales police” are spiking (2000+ searches). Also making headlines: “Victorian authorities to investigate Jarman Impey's death on Murray River” (ABC News & Headlines – Australian Broadcasting Corporation).",
      "more": "",
-     "url": "https://variety.com/lists/best-movies-streaming-january-2027/",
-     "source": "Variety",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSWHdez-Ys5KmIol7d36sS6RROOtb6PLjaMBbBIMyoiTI9P993VMK-r1qW-Zq4",
-     "publishedAt": "2027-01-01T23:20:00.000Z",
+     "url": "https://www.police.nsw.gov.au/news/article?id=130540",
+     "source": "NSW Police",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCBVrVDZ-sUcol9I9AZFjgj9hItr2JtNGq0IpcIksPgSXrAOU47s6JU9PNmAo",
+     "publishedAt": "2027-01-02T06:20:00.000Z",
+     "also": [
+      {
+       "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+       "url": "https://www.abc.net.au/news/2027-01-01/victoria-police-to-lead-jarman-impey-investigation/107549460",
+       "title": "Victorian authorities to investigate Jarman Impey's death on Murray River"
+      },
+      {
+       "source": "Herald Sun",
+       "url": "https://www.heraldsun.com.au/entertainment/confidential/amazingly-brave-impeys-widow-reeling-after-hawks-stars-tragic-death/news-story/55eeff16108e10e9afaafad79a326aab",
+       "title": "‘Amazingly brave’: Friends rally around Impey’s widow after star Hawk’s tragic death"
+      }
+     ],
+     "trend": {
+      "query": "new south wales police",
+      "traffic": 2000,
+      "trafficLabel": "2000+"
+     }
+    },
+    {
+     "id": "d8d0x6",
+     "title": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+     "summary": "Searches for “jetblue plane crash fort lauderdale” are spiking (10000+ searches). Also making headlines: “Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport” (CNN).",
+     "more": "",
+     "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+     "source": "The New York Times",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStaFUl0IV5-wu9Vdt679W7DqlE5VgvFXwacrfDsoh-r40edMKg4-FHk-BK_v4",
+     "publishedAt": "2027-01-02T04:30:00.000Z",
      "also": [
       {
        "source": "CNN",
-       "url": "https://www.cnn.com/2027/01/01/entertainment/video/entertainment-showbiz-hollywood-minute-january-movies-artificial-children-blood-beekeeper-lords-war-tangles-iron-boy-air-bud",
-       "title": "Hollywood Minute: January movies bring action, drama and more"
+       "url": "https://www.cnn.com/2027/01/01/us/jet-blue-fort-lauderdale",
+       "title": "Several passengers injured after JetBlue flight lands without front landing gear at Fort Lauderdale airport"
       },
       {
-       "source": "The Film Stage",
-       "url": "https://thefilmstage.com/10-films-to-see-in-january-2027/",
-       "title": "10 Films to See in January"
+       "source": "NBC 6 South Florida",
+       "url": "https://www.nbcmiami.com/news/local/video-jetblue-plane-crash-land-fort-lauderdale-airport/3906440/",
+       "title": "Video shows JetBlue plane's crash-landing at Fort Lauderdale-Hollywood International Airport"
       }
      ],
      "trend": {
-      "query": "best movies to stream right now",
-      "traffic": 5000,
-      "trafficLabel": "5000+"
+      "query": "jetblue plane crash fort lauderdale",
+      "traffic": 10000,
+      "trafficLabel": "10000+"
      }
     },
     {
-     "id": "u2z56j",
-     "title": "Orlando Magic vs Detroit Pistons Prediction, Picks & Odds | NBA Friday",
-     "summary": "Searches for “magic vs pistons” are spiking (1000+ searches). Also making headlines: “Detroit Pistons Vs. Orlando Magic Injury Report: Duren In, Cunningham Out” (Yahoo Sports).",
+     "id": "1airvcs",
+     "title": "'F*** YOU!' D-day for coach set after 'disgusting' meltdown as he faces MASSIVE ban from NBL",
+     "summary": "Searches for “hawks vs taipans” are spiking (2000+ searches). Also making headlines: “NBL focused on wellbeing after foul-mouthed tirade at ref on New Year's Eve” (ABC News & Headlines – Australian Broadcasting Corporation).",
      "more": "",
-     "url": "https://www.sportsgambler.com/betting-tips/basketball/orlando-magic-vs-detroit-pistons-prediction-odds-6020081/",
-     "source": "Sportsgambler",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRKarEcPLp59jFJq6OADCo5Xk-sdV0QrIZGaI1i3ZtpsmWOemHtzu5LmXEL87w",
-     "publishedAt": "2027-01-01T23:30:00.000Z",
+     "url": "https://www.foxsports.com.au/en-AU/news/basketball/nbl-2026-dash-daniels-gamewinner-se-melbourne-vs-illawarra/oym87xscbtvd1a990rh30s030",
+     "source": "Fox Sports",
+     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqqTSycMLottHRUQOuUY6Wf9kXUmWFQzp6gG4NMA7r-jSKhcdYAJshCE3Yw3o",
+     "publishedAt": "2027-01-02T05:50:00.000Z",
      "also": [
       {
-       "source": "Yahoo Sports",
-       "url": "https://sports.yahoo.com/nba/articles/detroit-pistons-vs-orlando-magic-200034691.html",
-       "title": "Detroit Pistons Vs. Orlando Magic Injury Report: Duren In, Cunningham Out"
+       "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+       "url": "https://www.abc.net.au/news/2027-01-02/nbl-cel-david-stevenson-cairns-taipans-coach-adam-forde/107551294",
+       "title": "NBL focused on wellbeing after foul-mouthed tirade at ref on New Year's Eve"
       },
       {
-       "source": "Sports Illustrated",
-       "url": "https://www.si.com/nba/magic/onsi/duren-collins-status-for-magic-pistons-injuries-odds-how-to-watch-starters-01mb9ggf0481",
-       "title": "Duren & Collins' status for Magic-Pistons: Injuries, Odds, How to Watch & Starters"
+       "source": "NBL Australia",
+       "url": "https://www.nbl.com.au/news/nbl-now-marko-marinovic-on-sixers-surge-jokic-secrets-the-loss-driving-them",
+       "title": "NBL Now: Marinovic on Sixers' surge, Jokic secrets & the loss driving them"
       }
      ],
      "trend": {
-      "query": "magic vs pistons",
-      "traffic": 1000,
-      "trafficLabel": "1000+"
-     }
-    },
-    {
-     "id": "14gxhjv",
-     "title": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
-     "summary": "Searches for “new movies to stream” are spiking (1000+ searches). Also making headlines: “New shows & movies to watch this weekend: ‘The Twin’ on Netflix and more” (Decider).",
-     "more": "",
-     "url": "https://www.forbes.com/sites/erikkain/2027/01/01/what-to-watch-this-weekend-new-shows-and-movies-to-stream-on-netflix-hulu-prime-video-apple-tv-and-more/",
-     "source": "Forbes",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSXTss0RTeRinXmtEOHsBBsskFQB6f3zQQnaqdPDHTA1KSMxqNX7uaHUA2-9_8",
-     "publishedAt": "2027-01-01T23:30:00.000Z",
-     "also": [
-      {
-       "source": "Decider",
-       "url": "https://decider.com/2027/01/01/best-new-movies-shows-weekend-netflix-hulu-amazon-prime-hbo-january-1-2027/",
-       "title": "New shows & movies to watch this weekend: ‘The Twin’ on Netflix and more"
-      },
-      {
-       "source": "Mashable",
-       "url": "https://mashable.com/entertainment/new-to-streaming-jan-1-2027",
-       "title": "What's new to streaming this week? (Jan. 1, 2027)"
-      }
-     ],
-     "trend": {
-      "query": "new movies to stream",
-      "traffic": 1000,
-      "trafficLabel": "1000+"
-     }
-    },
-    {
-     "id": "13mp87j",
-     "title": "Live: Explosions heard in Iran as Trump reportedly weighs strike",
-     "summary": "Searches for “iran” are spiking (2000+ searches). Also making headlines: “Explosions reported in Iranian cities after Trump meets with security aides” (The Guardian).",
-     "more": "",
-     "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
-     "source": "ABC News & Headlines – Australian Broadcasting Corporation",
-     "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQqF6pNTu1dVBtmBjee9M3RXvYI9Yuq9Y_o2nNaB2Rn40Q5iTYxP1HyA_aTAEI",
-     "publishedAt": "2027-01-01T22:40:00.000Z",
-     "also": [
-      {
-       "source": "The Guardian",
-       "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-       "title": "Explosions reported in Iranian cities after Trump meets with security aides"
-      },
-      {
-       "source": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes",
-       "title": "Iran war live: Explosions heard in Tehran and Mashhad"
-      }
-     ],
-     "trend": {
-      "query": "iran",
+      "query": "hawks vs taipans",
       "traffic": 2000,
       "trafficLabel": "2000+"
      }
     },
     {
-     "id": "13wuwiw",
-     "title": "The Best Movies of 2026, According to Times Readers: ‘Club Kid,’ ‘Michael’ and More",
-     "summary": "Searches for “best movies of 2026” are spiking (5000+ searches). Also making headlines: “The Top Ten (or So!) Best Movies of 2026” (The Bulwark).",
+     "id": "rpvzs",
+     "title": "Protester Splatters Red Paint on van Gogh’s ‘The Starry Night’ at MoMA",
+     "summary": "Searches for “starry night painting” are spiking (1000+ searches). Also making headlines: “Vincent Van Gogh masterpiece vandalized at MoMA: police” (PIX11).",
      "more": "",
-     "url": "https://www.nytimes.com/2026/12/31/movies/2026-best-movies-readers-you-can-see-everything-michael.html",
+     "url": "https://www.nytimes.com/2027/01/01/arts/starry-night-paint-protest-moma.html",
      "source": "The New York Times",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRulFEzaGAKObo9qSSB35QxPphqYSkF5HpYbCnj86PJXepA3yx7Q6KAtxxWfgA",
-     "publishedAt": "2027-01-01T23:20:00.000Z",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQASri-6dyfqGwbsUuT9TOFdiFpr4X_BBoR66GqTkaoEFyt_ZQFvFSHTKf34ME",
+     "publishedAt": "2027-01-02T05:30:00.000Z",
      "also": [
       {
-       "source": "The Bulwark",
-       "url": "https://www.thebulwark.com/p/the-top-ten-or-so-best-movies-of",
-       "title": "The Top Ten (or So!) Best Movies of 2026"
+       "source": "PIX11",
+       "url": "https://pix11.com/news/local-news/vincent-van-gogh-masterpiece-vandalized-at-moma-police/",
+       "title": "Vincent Van Gogh masterpiece vandalized at MoMA: police"
       },
       {
-       "source": "Ars Technica",
-       "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
-       "title": "Film Technica: Our top picks for the best films of 2026"
+       "source": "New York Post",
+       "url": "https://nypost.com/2027/01/01/us-news/vandal-hurls-paint-at-vincent-van-goghs-iconic-starry-night-in-moma-protest/",
+       "title": "Vandal arrested after hurling paint at Vincent van Gogh’s iconic ‘Starry Night’ in bizarre anti-Israel stunt at MoMA"
       }
      ],
      "trend": {
-      "query": "best movies of 2026",
-      "traffic": 5000,
-      "trafficLabel": "5000+"
-     }
-    },
-    {
-     "id": "tnnqyl",
-     "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-     "summary": "Searches for “skynews” are spiking (500+ searches). Also making headlines: “UK withdraws embassy staff from Iran as Trump weighs major military strikes” (CNBC).",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o",
-     "source": "BBC",
-     "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhciM8pxZufbBtRGYvDivwSh9K07Cnsqc145-uz_BqkG1b8l1hT6qRVZTKwg4",
-     "publishedAt": "2027-01-01T23:20:00.000Z",
-     "also": [
-      {
-       "source": "CNBC",
-       "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
-       "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes"
-      },
-      {
-       "source": "Sky News",
-       "url": "https://news.sky.com/story/uk-staff-in-iran-temporarily-withdrawn-foreign-office-says-13629110",
-       "title": "UK staff in Iran temporarily withdrawn, Foreign Office says"
-      }
-     ],
-     "trend": {
-      "query": "skynews",
-      "traffic": 500,
-      "trafficLabel": "500+"
-     }
-    },
-    {
-     "id": "elv7xi",
-     "title": "Penguins' Evgeni Malkin won't dress vs. Wild after missed meeting",
-     "summary": "Searches for “pittsburgh penguins” are spiking (1000+ searches). Also making headlines: “Penguins forward Evgeni Malkin scheduled to be scratched for missing team meeting” (TribLIVE.com).",
-     "more": "",
-     "url": "https://www.espn.com/nhl/story/_/id/50940498/evgeni-malkin-dress-vs-wild-missed-meeting",
-     "source": "ESPN",
-     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQEz6ur7UyiYEbr39kUjsGvYIYoVTnRvpr6w5u07r7heLjv5VvqRAO0osr0aNY",
-     "publishedAt": "2027-01-01T23:20:00.000Z",
-     "also": [
-      {
-       "source": "TribLIVE.com",
-       "url": "https://triblive.com/sports/penguins-forward-evgeni-malkin-scheduled-to-be-scratched-for-missing-team-meeting/",
-       "title": "Penguins forward Evgeni Malkin scheduled to be scratched for missing team meeting"
-      },
-      {
-       "source": "Bleacher Report",
-       "url": "https://bleacherreport.com/articles/25551875-evgeni-malkin-suspended-penguins-after-missing-team-meeting-wont-play-vs-wild",
-       "title": "Evgeni Malkin Suspended by Penguins After Missing Team Meeting, Won't Play vs. Wild"
-      }
-     ],
-     "trend": {
-      "query": "pittsburgh penguins",
+      "query": "starry night painting",
       "traffic": 1000,
       "trafficLabel": "1000+"
      }
     },
     {
-     "id": "15czsb0",
-     "title": "Lightning in 'uncharted territory' without Kucherov, Hedman says",
-     "summary": "Searches for “lightning de tampa bay” are spiking (500+ searches). Also making headlines: “Three best landing spots for Nikita Kucherov” (TSN).",
+     "id": "1242k5r",
+     "title": "Star Wars: Ahsoka Season 2 - Final Trailer Revealed",
+     "summary": "Searches for “rosario dawson” are spiking (2000+ searches). Also making headlines: “Disney rings in the new year with full trailer for Ahsoka S2” (Ars Technica).",
      "more": "",
-     "url": "https://www.nhl.com/news/tampa-bay-lightning-in-uncharted-territory-without-nikita-kucherov",
+     "url": "https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce",
+     "source": "StarWars.com",
+     "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTpL0P_lDysWzM_-0lL1avtFAUOooLSOzp_WwNHK055KP15j29BPcC4M6GhWmM",
+     "publishedAt": "2027-01-02T05:30:00.000Z",
+     "also": [
+      {
+       "source": "Ars Technica",
+       "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+       "title": "Disney rings in the new year with full trailer for Ahsoka S2"
+      },
+      {
+       "source": "Gizmodo",
+       "url": "https://gizmodo.com/we-visited-a-galaxy-far-far-away-the-set-of-ahsoka-season-2-2000857296",
+       "title": "We Visited a Galaxy Far, Far, Away: The Set of ‘Ahsoka’ Season 2"
+      }
+     ],
+     "trend": {
+      "query": "rosario dawson",
+      "traffic": 2000,
+      "trafficLabel": "2000+"
+     }
+    },
+    {
+     "id": "vi2gmz",
+     "title": "Kucherov suspended without pay by Lightning, will be traded",
+     "summary": "Searches for “nikita kucherov hockey” are spiking (5000+ searches). Also making headlines: “Three best landing spots for Nikita Kucherov” (TSN).",
+     "more": "",
+     "url": "https://www.nhl.com/news/nikita-kucherov-suspended-by-tampa-bay-lightning",
      "source": "NHL.com",
-     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIp3J7X9LhlcNjA4cRte1LUhJQnwa6R72Dv9Ijk07SIWdJF3kmJyVvsiK7d8c",
-     "publishedAt": "2027-01-01T23:40:00.000Z",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5mOyeWpnl58izsVW9vJSaeiibsbfWIGEQTGlIxUe-JdnFlAvVcixos_EUads",
+     "publishedAt": "2027-01-02T04:30:00.000Z",
      "also": [
       {
        "source": "TSN",
@@ -1747,15 +1684,42 @@
        "title": "Three best landing spots for Nikita Kucherov"
       },
       {
-       "source": "Montreal Gazette",
-       "url": "https://montrealgazette.com/sports/hockey/montreal-canadiens/canadiens-wise-stay-far-away-from-nikita-kucherov/",
-       "title": "Todd: The Canadiens would be wise to stay far, far away from Nikita Kucherov"
+       "source": "Sportsnet.ca",
+       "url": "https://www.sportsnet.ca/nhl/video/what-impact-could-the-nhlpas-grievance-have-on-kucherovs-situation/",
+       "title": "What impact could the NHLPA’s grievance have on Kucherov’s situation?"
       }
      ],
      "trend": {
-      "query": "lightning de tampa bay",
-      "traffic": 500,
-      "trafficLabel": "500+"
+      "query": "nikita kucherov hockey",
+      "traffic": 5000,
+      "trafficLabel": "5000+"
+     }
+    },
+    {
+     "id": "in8uh",
+     "title": "Average US 30-year mortgage rate rises to 7.25%, the highest in six weeks",
+     "summary": "Searches for “mortgage loan rates today” are spiking (200+ searches). Also making headlines: “Highest Rates in Over a Month” (Mortgage News Daily).",
+     "more": "",
+     "url": "https://abcnews.com/Business/wireStory/average-us-30-year-mortgage-rate-rises-725-139283810",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRaOA4YoUD9suF5wOK53p9B3jcmXzuOaphuifdwgeSqnG4vlum1gim_CsG25XU",
+     "publishedAt": "2027-01-02T06:30:00.000Z",
+     "also": [
+      {
+       "source": "Mortgage News Daily",
+       "url": "https://www.mortgagenewsdaily.com/markets/mortgage-rates-12312026",
+       "title": "Highest Rates in Over a Month"
+      },
+      {
+       "source": "The Hill",
+       "url": "https://thehill.com/newsletters/business-economy/6311030-mortgage-rates-rise-to-close-out-2026/",
+       "title": "Mortgage rates rise to close out 2026"
+      }
+     ],
+     "trend": {
+      "query": "mortgage loan rates today",
+      "traffic": 200,
+      "trafficLabel": "200+"
      }
     }
    ]
@@ -1887,6 +1851,28 @@
    "description": "Climate change, energy and nature",
    "items": [
     {
+     "id": "mn325f",
+     "title": "Storm Eric brings snow and ice for parts of the UK",
+     "summary": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office said.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/160e/live/2adea0d0-0645-11f2-ab40-6b219c82c6e6.jpg",
+     "publishedAt": "2027-01-02T06:38:19.000Z",
+     "also": []
+    },
+    {
+     "id": "1qph5b3",
+     "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+     "summary": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+     "more": "",
+     "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+     "source": "BBC News",
+     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5e46/live/5c0a22c0-f7b7-11f1-be2c-e9bf5c9acdce.jpg",
+     "publishedAt": "2027-01-02T01:17:07.000Z",
+     "also": []
+    },
+    {
      "id": "10n2gxk",
      "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
      "summary": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
@@ -1906,17 +1892,6 @@
      "source": "BBC News",
      "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8c4a/live/a7952830-062a-11f2-9eb8-877b30e7c4ae.jpg",
      "publishedAt": "2027-01-01T21:48:47.000Z",
-     "also": []
-    },
-    {
-     "id": "mn325f",
-     "title": "Storm Eric brings snow and ice for parts of the UK",
-     "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-     "more": "",
-     "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-     "source": "BBC News",
-     "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/eb3b/live/1c4d96f0-061a-11f2-9cac-438565e350c9.jpg",
-     "publishedAt": "2027-01-01T19:31:21.000Z",
      "also": []
     },
     {
@@ -1975,17 +1950,6 @@
      "also": []
     },
     {
-     "id": "rhg1ga",
-     "title": "Could we fix the climate crisis by 2050? This is what it would take",
-     "summary": "Humanity could turn things around and temperatures could start falling by 2050. But what would that involve, and how could we get there? Ajit Niranjan spoke to experts to find out.",
-     "more": "Imagine it is 2050 and humanity has kicked its centuries-long addiction to fossil fuels. The planet is 1.6C hotter than in preindustrial times – less hospitable to human life than the present 1.4C but far safer than the ruinous 2.8C that current policies portend for the end of the century. With luck, we will have baked the Earth mildly enough to cool it back to 1.5C, the landmark target world leaders set at the Paris climate summit in 2015. At first glance, this victory gives little cause for celebration.",
-     "url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
-     "source": "The Guardian",
-     "image": "https://i.guim.co.uk/img/media/bd35f9fa173c12e2f1397009de9cd342ddeb7049/1911_0_5670_4536/master/5670.jpg?width=700&quality=85&auto=format&fit=max&s=c46abbf2c5db1582c69594cb9646848c",
-     "publishedAt": "2027-01-01T07:00:13.000Z",
-     "also": []
-    },
-    {
      "id": "jaykow",
      "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
      "summary": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary. Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will also serve as acting US ambassador to the United Nations.",
@@ -2004,6 +1968,7 @@
   "failed": 4
  },
  "days": [
+  "2027-01-02",
   "2027-01-01",
   "2026-12-31",
   "2026-12-30",
@@ -2017,7 +1982,6 @@
   "2026-12-22",
   "2026-12-21",
   "2026-12-20",
-  "2026-12-19",
-  "2026-12-18"
+  "2026-12-19"
  ]
 }
